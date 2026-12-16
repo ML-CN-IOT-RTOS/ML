@@ -1,0 +1,9 @@
+services:
+  specpc-api:
+    build:
+      context: ..
+      dockerfile: specpc-backend/Dockerfile
+    container_name: specpc-container
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
