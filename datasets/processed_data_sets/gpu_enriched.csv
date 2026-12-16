@@ -1,0 +1,1271 @@
+﻿manufacturer,model,core_clock_mhz,memory_clock_mhz,processing_power_gflops,tdp_watts,launch_year,gpu_full_name,gpu_clean_name,vram_gb,memory_bus_bit,shaders,tmus,rops
+Nvidia,GeForce 8100 + nForce 720a,500.0,750.0,38.4,40.0,2008.0,Nvidia GeForce 8100 + nForce 720a,nvidia geforce 8100 + nforce 720a,0.0,0.0,16.0,8.0,4.0
+Nvidia,GeForce 8200,500.0,750.0,38.4,40.0,2008.0,Nvidia GeForce 8200,nvidia geforce 8200,0.0,0.0,16.0,8.0,4.0
+Nvidia,GeForce 8300,500.0,750.0,48.0,40.0,2008.0,Nvidia GeForce 8300,nvidia geforce 8300,0.0,0.0,16.0,8.0,4.0
+Nvidia,GeForce 8300 GS,459.0,775.0,14.688,40.0,2007.0,Nvidia GeForce 8300 GS,nvidia geforce 8300 gs,0.125,64.0,8.0,8.0,4.0
+Nvidia,GeForce 8400,540.0,775.0,20.8,25.0,2007.0,Nvidia GeForce 8400,nvidia geforce 8400,0.25,64.0,8.0,4.0,4.0
+Nvidia,GeForce 8400 GS PCI,567.0,775.0,22.4,25.0,2007.0,Nvidia GeForce 8400 GS PCI,nvidia geforce 8400 gs pci,0.5,64.0,8.0,4.0,4.0
+Nvidia,GeForce 8400 GS PCI Rev.2,520.0,775.0,39.36,40.0,2007.0,Nvidia GeForce 8400 GS PCI Rev.2,nvidia geforce 8400 gs pci rev.2,0.5,64.0,16.0,8.0,4.0
+Nvidia,GeForce 8400 SE,459.0,750.0,29.376,50.0,2008.0,Nvidia GeForce 8400 SE,nvidia geforce 8400 se,0.125,64.0,16.0,8.0,4.0
+Nvidia,GeForce 8400 GS,459.0,775.0,29.376,40.0,2007.0,Nvidia GeForce 8400 GS,nvidia geforce 8400 gs,0.25,64.0,16.0,8.0,4.0
+Nvidia,GeForce 8400 GS Rev. 2,567.0,775.0,22.4,25.0,2007.0,Nvidia GeForce 8400 GS Rev. 2,nvidia geforce 8400 gs rev. 2,0.5,64.0,8.0,4.0,4.0
+Nvidia,GeForce 8400 GS Rev. 3,520.0,800.0,39.36,25.0,2010.0,Nvidia GeForce 8400 GS Rev. 3,nvidia geforce 8400 gs rev. 3,0.5,64.0,8.0,4.0,4.0
+Nvidia,GeForce 8500 GT,459.0,775.0,29.376,30.0,2007.0,Nvidia GeForce 8500 GT,nvidia geforce 8500 gt,0.25,128.0,16.0,8.0,4.0
+Nvidia,GeForce 8600 GS,540.0,775.0,38.08,47.0,2007.0,Nvidia GeForce 8600 GS,nvidia geforce 8600 gs,0.5,128.0,16.0,8.0,8.0
+Nvidia,GeForce 8600 GT,540.0,775.0,76.16,47.0,2007.0,Nvidia GeForce 8600 GT,nvidia geforce 8600 gt,0.5,128.0,32.0,16.0,8.0
+Nvidia,GeForce 8600 GT Mac Edition,600.0,775.0,92.8,47.0,2007.0,Nvidia GeForce 8600 GT Mac Edition,nvidia geforce 8600 gt mac edition,0.125,128.0,32.0,16.0,8.0
+Nvidia,GeForce 8600 GTS,675.0,775.0,92.8,60.0,2007.0,Nvidia GeForce 8600 GTS,nvidia geforce 8600 gts,0.25,128.0,32.0,16.0,8.0
+Nvidia,GeForce 8600 GTS Mac Edition,675.0,775.0,92.8,75.0,2007.0,Nvidia GeForce 8600 GTS Mac Edition,nvidia geforce 8600 gts mac edition,0.5,128.0,32.0,16.0,8.0
+Nvidia,GeForce 8800 GS,550.0,750.0,264.0,105.0,2008.0,Nvidia GeForce 8800 GS,nvidia geforce 8800 gs,0.375,192.0,96.0,48.0,12.0
+Nvidia,GeForce 8800 GT,600.0,775.0,336.0,125.0,2007.0,Nvidia GeForce 8800 GT,nvidia geforce 8800 gt,0.5,256.0,112.0,56.0,16.0
+Nvidia,GeForce 8800 GT Mac Edition,600.0,750.0,336.0,125.0,2008.0,Nvidia GeForce 8800 GT Mac Edition,nvidia geforce 8800 gt mac edition,0.5,256.0,112.0,56.0,16.0
+Nvidia,GeForce 8800 GTS 320,513.0,775.0,228.096,143.0,2007.0,Nvidia GeForce 8800 GTS 320,nvidia geforce 8800 gts 320,0.3125,320.0,96.0,24.0,20.0
+Nvidia,GeForce 8800 GTS 640,513.0,775.0,228.096,143.0,2006.0,Nvidia GeForce 8800 GTS 640,nvidia geforce 8800 gts 640,0.625,320.0,96.0,24.0,20.0
+Nvidia,GeForce 8800 GTS Core 112,500.0,775.0,268.8,150.0,2007.0,Nvidia GeForce 8800 GTS Core 112,nvidia geforce 8800 gts core 112,0.625,320.0,112.0,28.0,20.0
+Nvidia,GeForce 8800 GTS 512,650.0,775.0,416.0,135.0,2007.0,Nvidia GeForce 8800 GTS 512,nvidia geforce 8800 gts 512,0.5,256.0,128.0,64.0,16.0
+Nvidia,GeForce 8800 GTX,576.0,775.0,345.6,155.0,2006.0,Nvidia GeForce 8800 GTX,nvidia geforce 8800 gtx,0.75,384.0,128.0,32.0,24.0
+Nvidia,GeForce 8800 Ultra,612.0,775.0,387.072,171.0,2007.0,Nvidia GeForce 8800 Ultra,nvidia geforce 8800 ultra,0.75,384.0,128.0,32.0,24.0
+Nvidia,GeForce 9100,500.0,750.0,38.4,65.0,2008.0,Nvidia GeForce 9100,nvidia geforce 9100,0.0,0.0,16.0,8.0,4.0
+Nvidia,GeForce 9200,500.0,750.0,38.4,65.0,2008.0,Nvidia GeForce 9200,nvidia geforce 9200,0.0,0.0,16.0,8.0,4.0
+Nvidia,GeForce 9200 (C79 Core),450.0,750.0,35.2,65.0,2008.0,Nvidia GeForce 9200 (C79 Core),nvidia geforce 9200 (c79 core),0.5,128.0,80.0,16.0,8.0
+Nvidia,GeForce 9300 + nForce 730i,450.0,750.0,35.2,65.0,2008.0,Nvidia GeForce 9300 + nForce 730i,nvidia geforce 9300 + nforce 730i,0.0,0.0,16.0,8.0,4.0
+Nvidia,GeForce 9400,450.0,750.0,35.2,65.0,2008.0,Nvidia GeForce 9400,nvidia geforce 9400,0.0,0.0,16.0,8.0,4.0
+Nvidia,GeForce 9400 (C7A Core),580.0,750.0,44.8,65.0,2008.0,Nvidia GeForce 9400 (C7A Core),nvidia geforce 9400 (c7a core),0.5,128.0,80.0,16.0,8.0
+Nvidia,GeForce 9300 SE,540.0,750.0,20.8,25.0,2008.0,Nvidia GeForce 9300 SE,nvidia geforce 9300 se,0.25,64.0,8.0,4.0,4.0
+Nvidia,GeForce 9300 GE,540.0,750.0,20.8,50.0,2008.0,Nvidia GeForce 9300 GE,nvidia geforce 9300 ge,0.25,64.0,8.0,4.0,4.0
+Nvidia,GeForce 9300 GS,567.0,750.0,22.4,35.0,2008.0,Nvidia GeForce 9300 GS,nvidia geforce 9300 gs,0.5,64.0,8.0,4.0,4.0
+Nvidia,GeForce 9300 GS Rev. 2,589.0,3000.0,44.864,75.0,2011.0,Nvidia GeForce 9300 GS Rev. 2,nvidia geforce 9300 gs rev. 2,0.5,128.0,32.0,16.0,8.0
+Nvidia,GeForce 9400 GT (G86 Core),459.0,1600.0,29.376,50.0,2012.0,Nvidia GeForce 9400 GT (G86 Core),nvidia geforce 9400 gt (g86 core),2.0,128.0,384.0,32.0,16.0
+Nvidia,GeForce 9400 GT PCI,550.0,750.0,44.8,50.0,2008.0,Nvidia GeForce 9400 GT PCI,nvidia geforce 9400 gt pci,0.25,128.0,16.0,8.0,4.0
+Nvidia,GeForce 9400 GT,550.0,750.0,44.8,50.0,2008.0,Nvidia GeForce 9400 GT,nvidia geforce 9400 gt,0.5,128.0,16.0,8.0,4.0
+Nvidia,GeForce 9400 GT Rev. 2,550.0,750.0,44.8,50.0,2008.0,Nvidia GeForce 9400 GT Rev. 2,nvidia geforce 9400 gt rev. 2,0.5,128.0,16.0,8.0,4.0
+Nvidia,GeForce 9400 GT Rev. 3,589.0,1600.0,44.864,50.0,2012.0,Nvidia GeForce 9400 GT Rev. 3,nvidia geforce 9400 gt rev. 3,0.125,64.0,16.0,8.0,4.0
+Nvidia,GeForce 9500 GS,550.0,750.0,88.0,40.0,2008.0,Nvidia GeForce 9500 GS,nvidia geforce 9500 gs,0.5,128.0,32.0,16.0,8.0
+Nvidia,GeForce 9500 GS Rev. 2,500.0,750.0,80.0,40.0,2008.0,Nvidia GeForce 9500 GS Rev. 2,nvidia geforce 9500 gs rev. 2,0.5,128.0,32.0,16.0,8.0
+Nvidia,GeForce 9500 GT,600.0,750.0,96.0,50.0,2008.0,Nvidia GeForce 9500 GT,nvidia geforce 9500 gt,0.5,128.0,32.0,16.0,8.0
+Nvidia,GeForce 9500 GT Rev. 2,600.0,750.0,96.0,50.0,2008.0,Nvidia GeForce 9500 GT Rev. 2,nvidia geforce 9500 gt rev. 2,0.5,128.0,32.0,16.0,8.0
+Nvidia,GeForce 9500 GT Rev. 3,550.0,750.0,89.6,50.0,2008.0,Nvidia GeForce 9500 GT Rev. 3,nvidia geforce 9500 gt rev. 3,0.5,128.0,32.0,16.0,8.0
+Nvidia,GeForce 9500 GT Mac Edition,550.0,800.0,89.6,50.0,2010.0,Nvidia GeForce 9500 GT Mac Edition,nvidia geforce 9500 gt mac edition,0.5,128.0,32.0,16.0,8.0
+Nvidia,GeForce 9600 GS,500.0,750.0,120.0,65.0,2008.0,Nvidia GeForce 9600 GS,nvidia geforce 9600 gs,0.375,192.0,96.0,48.0,12.0
+Nvidia,GeForce 9600 GSO,550.0,750.0,264.0,84.0,2008.0,Nvidia GeForce 9600 GSO,nvidia geforce 9600 gso,0.375,192.0,96.0,48.0,12.0
+Nvidia,GeForce 9600 GSO 512,650.0,750.0,156.0,90.0,2008.0,Nvidia GeForce 9600 GSO 512,nvidia geforce 9600 gso 512,0.5,256.0,48.0,24.0,16.0
+Nvidia,GeForce 9600 GT Green Edition,600.0,750.0,192.0,59.0,2008.0,Nvidia GeForce 9600 GT Green Edition,nvidia geforce 9600 gt green edition,0.5,256.0,64.0,32.0,16.0
+Nvidia,GeForce 9600 GT,650.0,750.0,208.0,95.0,2008.0,Nvidia GeForce 9600 GT,nvidia geforce 9600 gt,0.5,256.0,64.0,32.0,16.0
+Nvidia,GeForce 9600 GT Rev. 2,650.0,750.0,208.0,95.0,2008.0,Nvidia GeForce 9600 GT Rev. 2,nvidia geforce 9600 gt rev. 2,0.5,128.0,16.0,8.0,4.0
+Nvidia,GeForce 9600 GT Mac Edition,600.0,750.0,192.0,95.0,2008.0,Nvidia GeForce 9600 GT Mac Edition,nvidia geforce 9600 gt mac edition,1.0,256.0,64.0,32.0,16.0
+Nvidia,GeForce 9600 GTX,580.0,800.0,278.4,140.0,2009.0,Nvidia GeForce 9600 GTX,nvidia geforce 9600 gtx,0.5,256.0,64.0,32.0,16.0
+Nvidia,GeForce 9800 GT,600.0,750.0,336.0,125.0,2008.0,Nvidia GeForce 9800 GT,nvidia geforce 9800 gt,0.5,256.0,112.0,56.0,16.0
+Nvidia,GeForce 9800 GT Rebrand,725.0,750.0,448.0,125.0,2008.0,Nvidia GeForce 9800 GT Rebrand,nvidia geforce 9800 gt rebrand,0.5,256.0,128.0,64.0,16.0
+Nvidia,GeForce 9800 GTX,675.0,750.0,432.128,140.0,2008.0,Nvidia GeForce 9800 GTX,nvidia geforce 9800 gtx,0.5,256.0,128.0,64.0,16.0
+Nvidia,GeForce 9800 GTX+,738.0,750.0,470.016,141.0,2008.0,Nvidia GeForce 9800 GTX+,nvidia geforce 9800 gtx+,0.5,256.0,128.0,64.0,16.0
+Nvidia,GeForce 9800 GX2,600.0,750.0,2.0,197.0,2008.0,Nvidia GeForce 9800 GX2,nvidia geforce 9800 gx2,0.5,256.0,128.0,64.0,16.0
+Nvidia,GeForce G 100 OEM,540.0,800.0,20.8,35.0,2009.0,Nvidia GeForce G 100 OEM,nvidia geforce g 100 oem,0.015625,32.0,2.0,4.0,2.0
+Nvidia,GeForce GT 120 OEM,738.0,800.0,117.504,50.0,2009.0,Nvidia GeForce GT 120 OEM,nvidia geforce gt 120 oem,1.0,64.0,48.0,8.0,4.0
+Nvidia,GeForce GT 120 Mac Edition,550.0,800.0,89.6,50.0,2009.0,Nvidia GeForce GT 120 Mac Edition,nvidia geforce gt 120 mac edition,0.25,128.0,32.0,16.0,8.0
+Nvidia,GeForce GT 130 OEM,500.0,800.0,120.0,75.0,2009.0,Nvidia GeForce GT 130 OEM,nvidia geforce gt 130 oem,1.0,64.0,48.0,8.0,4.0
+Nvidia,GeForce GT 130 Mac Edition,600.0,750.0,144.0,75.0,2008.0,Nvidia GeForce GT 130 Mac Edition,nvidia geforce gt 130 mac edition,0.5,192.0,48.0,24.0,12.0
+Nvidia,GeForce GT 140 OEM,650.0,800.0,208.0,105.0,2009.0,Nvidia GeForce GT 140 OEM,nvidia geforce gt 140 oem,1.0,64.0,48.0,8.0,4.0
+Nvidia,GeForce GTS 150 OEM,738.0,800.0,470.016,141.0,2009.0,Nvidia GeForce GTS 150 OEM,nvidia geforce gts 150 oem,1.5,192.0,144.0,24.0,24.0
+Nvidia,GeForce 205 OEM,589.0,800.0,44.864,30.5,2009.0,Nvidia GeForce 205 OEM,nvidia geforce 205 oem,0.5,64.0,48.0,8.0,4.0
+Nvidia,GeForce 210 PCI,475.0,800.0,35.2,30.5,2009.0,Nvidia GeForce 210 PCI,nvidia geforce 210 pci,0.25,64.0,4.0,4.0,2.0
+Nvidia,GeForce 210,520.0,800.0,39.36,30.5,2009.0,Nvidia GeForce 210,nvidia geforce 210,0.0,0.0,2.0,1.0,1.0
+Nvidia,GeForce 210 Rev. 2,520.0,800.0,39.36,30.5,2009.0,Nvidia GeForce 210 Rev. 2,nvidia geforce 210 rev. 2,0.125,64.0,4.0,4.0,4.0
+Nvidia,GeForce 210 OEM,475.0,800.0,35.2,30.5,2009.0,Nvidia GeForce 210 OEM,nvidia geforce 210 oem,1.0,128.0,48.0,8.0,4.0
+Nvidia,GeForce G210 OEM,550.0,800.0,43.2,30.5,2009.0,Nvidia GeForce G210 OEM,nvidia geforce g210 oem,1.0,128.0,48.0,8.0,4.0
+Nvidia,GeForce G210 OEM Rev. 2,589.0,800.0,44.864,30.5,2009.0,Nvidia GeForce G210 OEM Rev. 2,nvidia geforce g210 oem rev. 2,0.875,448.0,192.0,64.0,28.0
+Nvidia,GeForce GT 220,625.0,800.0,130.56,58.0,2009.0,Nvidia GeForce GT 220,nvidia geforce gt 220,1.0,64.0,96.0,16.0,4.0
+Nvidia,GeForce GT 220 OEM,506.0,800.0,97.152,58.0,2009.0,Nvidia GeForce GT 220 OEM,nvidia geforce gt 220 oem,1.0,64.0,48.0,8.0,4.0
+Nvidia,GeForce GT 230,650.0,800.0,156.0,75.0,2009.0,Nvidia GeForce GT 230,nvidia geforce gt 230,1.0,64.0,96.0,16.0,4.0
+Nvidia,GeForce GT 230 OEM,500.0,800.0,240.0,75.0,2009.0,Nvidia GeForce GT 230 OEM,nvidia geforce gt 230 oem,1.0,64.0,48.0,8.0,4.0
+Nvidia,GeForce GT 240,550.0,800.0,257.28,69.0,2009.0,Nvidia GeForce GT 240,nvidia geforce gt 240,1.0,64.0,96.0,16.0,4.0
+Nvidia,GeForce GTS 240 OEM,675.0,800.0,362.88,120.0,2009.0,Nvidia GeForce GTS 240 OEM,nvidia geforce gts 240 oem,1.5,192.0,144.0,24.0,24.0
+Nvidia,GeForce GTS 250,675.0,800.0,414.72,150.0,2009.0,Nvidia GeForce GTS 250,nvidia geforce gts 250,1.0,128.0,192.0,32.0,16.0
+Nvidia,GeForce GTX 260,576.0,750.0,476.928,182.0,2008.0,Nvidia GeForce GTX 260,nvidia geforce gtx 260,0.875,448.0,192.0,64.0,28.0
+Nvidia,GeForce GTX 260 Rev. 2,576.0,750.0,476.928,182.0,2008.0,Nvidia GeForce GTX 260 Rev. 2,nvidia geforce gtx 260 rev. 2,0.875,448.0,192.0,64.0,28.0
+Nvidia,GeForce GTX 260 Core 216,576.0,750.0,536.544,182.0,2008.0,Nvidia GeForce GTX 260 Core 216,nvidia geforce gtx 260 core 216,0.875,448.0,216.0,72.0,28.0
+Nvidia,GeForce GTX 260 Core 216 Rev. 2,576.0,750.0,536.544,171.0,2008.0,Nvidia GeForce GTX 260 Core 216 Rev. 2,nvidia geforce gtx 260 core 216 rev. 2,0.875,448.0,216.0,72.0,28.0
+Nvidia,GeForce GTX 260 OEM,518.0,800.0,414.72,150.0,2009.0,Nvidia GeForce GTX 260 OEM,nvidia geforce gtx 260 oem,1.5,192.0,1152.0,96.0,24.0
+Nvidia,GeForce GTX 275,633.0,800.0,673.92,219.0,2009.0,Nvidia GeForce GTX 275,nvidia geforce gtx 275,1.0,512.0,240.0,80.0,32.0
+Nvidia,GeForce GTX 275 PhysX Edition[a],738.0,800.0,470.016,219.0,2010.0,Nvidia GeForce GTX 275 PhysX Edition[a],nvidia geforce gtx 275 physx edition[a],0.875,448.0,240.0,80.0,28.0
+Nvidia,GeForce GTX 280,602.0,750.0,622.08,236.0,2008.0,Nvidia GeForce GTX 280,nvidia geforce gtx 280,1.0,512.0,240.0,80.0,32.0
+Nvidia,GeForce GTX 285,648.0,800.0,708.48,204.0,2009.0,Nvidia GeForce GTX 285,nvidia geforce gtx 285,1.0,512.0,240.0,80.0,32.0
+Nvidia,GeForce GTX 285 Mac Edition,648.0,800.0,708.48,204.0,2009.0,Nvidia GeForce GTX 285 Mac Edition,nvidia geforce gtx 285 mac edition,2.0,256.0,1536.0,128.0,32.0
+Nvidia,GeForce GTX 285 X2,648.0,800.0,2.0,315.0,2009.0,Nvidia GeForce GTX 285 X2,nvidia geforce gtx 285 x2,1.0,512.0,240.0,80.0,32.0
+Nvidia,GeForce GTX 295,576.0,800.0,2.0,289.0,2009.0,Nvidia GeForce GTX 295,nvidia geforce gtx 295,1.0,512.0,240.0,80.0,32.0
+Nvidia,GeForce GTX 295 Single PCB,576.0,800.0,2.0,289.0,2009.0,Nvidia GeForce GTX 295 Single PCB,nvidia geforce gtx 295 single pcb,1.0,128.0,96.0,16.0,4.0
+Nvidia,GeForce 310,589.0,800.0,44.86,31.0,2009.0,Nvidia GeForce 310,nvidia geforce 310,0.0,0.0,2.0,1.0,1.0
+Nvidia,GeForce 315,589.0,3000.0,44.86,33.0,2011.0,Nvidia GeForce 315,nvidia geforce 315,0.0,0.0,2.0,1.0,1.0
+Nvidia,GeForce GT 320,540.0,800.0,187.5,43.0,2010.0,Nvidia GeForce GT 320,nvidia geforce gt 320,1.0,128.0,24.0,8.0,8.0
+Nvidia,GeForce GT 330,540.0,800.0,250.4,75.0,2010.0,Nvidia GeForce GT 330,nvidia geforce gt 330,1.0,128.0,96.0,16.0,4.0
+Nvidia,GeForce GT 340,550.0,800.0,257.3,69.0,2010.0,Nvidia GeForce GT 340,nvidia geforce gt 340,1.0,128.0,96.0,16.0,4.0
+Nvidia,GeForce 405,589.0,800.0,44.86,25.0,2010.0,Nvidia GeForce 405,nvidia geforce 405,0.25,64.0,8.0,4.0,4.0
+Nvidia,GeForce GT 415 OEM,625.0,800.0,130.6,32.0,2010.0,Nvidia GeForce GT 415 OEM,nvidia geforce gt 415 oem,0.5,128.0,48.0,16.0,8.0
+Nvidia,GeForce GT 420 OEM,700.0,800.0,134.4,50.0,2010.0,Nvidia GeForce GT 420 OEM,nvidia geforce gt 420 oem,1.0,128.0,48.0,4.0,4.0
+Nvidia,GeForce GT 430,700.0,800.0,268.8,49.0,2010.0,Nvidia GeForce GT 430,nvidia geforce gt 430,0.5,64.0,96.0,16.0,4.0
+Nvidia,GeForce GT 430 OEM,700.0,800.0,268.8,49.0,2010.0,Nvidia GeForce GT 430 OEM,nvidia geforce gt 430 oem,2.0,128.0,96.0,16.0,4.0
+Nvidia,GeForce GT 440,810.0,3000.0,311.0,65.0,2011.0,Nvidia GeForce GT 440,nvidia geforce gt 440,2.0,128.0,384.0,32.0,16.0
+Nvidia,GeForce GT 440 Mac Edition,810.0,3000.0,311.0,65.0,2011.0,Nvidia GeForce GT 440 Mac Edition,nvidia geforce gt 440 mac edition,0.5,192.0,48.0,24.0,12.0
+Nvidia,GeForce GT 440 OEM,810.0,800.0,466.6,65.0,2010.0,Nvidia GeForce GT 440 OEM,nvidia geforce gt 440 oem,1.5,192.0,144.0,24.0,24.0
+Nvidia,GeForce GTS 450,783.0,800.0,601.3,106.0,2010.0,Nvidia GeForce GTS 450,nvidia geforce gts 450,1.0,128.0,192.0,32.0,16.0
+Nvidia,GeForce GTS 450 OEM,783.0,800.0,451.0,106.0,2010.0,Nvidia GeForce GTS 450 OEM,nvidia geforce gts 450 oem,1.5,192.0,144.0,24.0,24.0
+Nvidia,GeForce GTS 450 Rev. 2,783.0,3000.0,601.3,106.0,2011.0,Nvidia GeForce GTS 450 Rev. 2,nvidia geforce gts 450 rev. 2,1.0,128.0,144.0,24.0,16.0
+Nvidia,GeForce GTS 450 Rev. 3,783.0,1600.0,451.0,106.0,2012.0,Nvidia GeForce GTS 450 Rev. 3,nvidia geforce gts 450 rev. 3,1.0,128.0,144.0,24.0,16.0
+Nvidia,GeForce GTX 460 SE,650.0,800.0,748.8,150.0,2010.0,Nvidia GeForce GTX 460 SE,nvidia geforce gtx 460 se,1.0,256.0,288.0,48.0,32.0
+Nvidia,GeForce GTX 460 SE V2,650.0,800.0,748.8,150.0,2010.0,Nvidia GeForce GTX 460 SE V2,nvidia geforce gtx 460 se v2,0.75,192.0,288.0,48.0,24.0
+Nvidia,GeForce GTX 460,675.0,800.0,907.2,160.0,2010.0,Nvidia GeForce GTX 460,nvidia geforce gtx 460,1.0,256.0,336.0,56.0,32.0
+Nvidia,GeForce GTX 460 OEM,650.0,800.0,873.6,150.0,2010.0,Nvidia GeForce GTX 460 OEM,nvidia geforce gtx 460 oem,1.0,256.0,336.0,56.0,32.0
+Nvidia,GeForce GTX 460 V2,779.0,3000.0,1046.3,160.0,2011.0,Nvidia GeForce GTX 460 V2,nvidia geforce gtx 460 v2,0.75,192.0,288.0,48.0,24.0
+Nvidia,GeForce GTX 460 V2 E.S.,779.0,3000.0,1046.3,160.0,2011.0,Nvidia GeForce GTX 460 V2 E.S.,nvidia geforce gtx 460 v2 e.s.,0.75,192.0,288.0,48.0,24.0
+Nvidia,GeForce GTX 460 X2,701.0,3000.0,2.0,160.0,2011.0,Nvidia GeForce GTX 460 X2,nvidia geforce gtx 460 x2,2.0,256.0,1152.0,96.0,32.0
+Nvidia,GeForce GTX 465,608.0,800.0,855.4,200.0,2010.0,Nvidia GeForce GTX 465,nvidia geforce gtx 465,1.0,256.0,352.0,44.0,32.0
+Nvidia,GeForce GTX 470,608.0,800.0,1088.6,215.0,2010.0,Nvidia GeForce GTX 470,nvidia geforce gtx 470,1.25,320.0,448.0,56.0,40.0
+Nvidia,GeForce GTX 480,701.0,800.0,1345.0,250.0,2010.0,Nvidia GeForce GTX 480,nvidia geforce gtx 480,1.5,384.0,480.0,60.0,48.0
+Nvidia,GeForce 505 OEM,589.0,1546.6,44.864,25.0,2013.0,Nvidia GeForce 505 OEM,nvidia geforce 505 oem,0.5,64.0,16.0,8.0,4.0
+Nvidia,GeForce 510 OEM,523.0,3000.0,100.416,25.0,2011.0,Nvidia GeForce 510 OEM,nvidia geforce 510 oem,0.5,64.0,16.0,8.0,4.0
+Nvidia,GeForce GT 520,810.0,3000.0,155.52,29.0,2011.0,Nvidia GeForce GT 520,nvidia geforce gt 520,1.0,64.0,96.0,16.0,4.0
+Nvidia,GeForce GT 520 OEM,589.0,1600.0,134.592,29.0,2012.0,Nvidia GeForce GT 520 OEM,nvidia geforce gt 520 oem,1.0,64.0,48.0,8.0,4.0
+Nvidia,GeForce GT 530 OEM,700.0,3000.0,268.8,50.0,2011.0,Nvidia GeForce GT 530 OEM,nvidia geforce gt 530 oem,1.0,64.0,48.0,8.0,4.0
+Nvidia,GeForce GT 545,720.0,3000.0,414.72,70.0,2011.0,Nvidia GeForce GT 545,nvidia geforce gt 545,1.0,128.0,144.0,24.0,16.0
+Nvidia,GeForce GT 545 OEM,871.0,3000.0,501.408,105.0,2011.0,Nvidia GeForce GT 545 OEM,nvidia geforce gt 545 oem,1.0,192.0,288.0,48.0,24.0
+Nvidia,GeForce GTX 550 Ti,900.0,3000.0,691.2,116.0,2011.0,Nvidia GeForce GTX 550 Ti,nvidia geforce gtx 550 ti,1.0,128.0,768.0,64.0,16.0
+Nvidia,GeForce GTX 555 OEM,736.0,3000.0,847.872,150.0,2011.0,Nvidia GeForce GTX 555 OEM,nvidia geforce gtx 555 oem,1.0,128.0,576.0,48.0,16.0
+Nvidia,GeForce GTX 560 SE,736.0,1600.0,847.872,150.0,2012.0,Nvidia GeForce GTX 560 SE,nvidia geforce gtx 560 se,1.0,192.0,288.0,48.0,24.0
+Nvidia,GeForce GTX 560,810.0,3000.0,1088.64,150.0,2011.0,Nvidia GeForce GTX 560,nvidia geforce gtx 560,0.875,448.0,192.0,64.0,28.0
+Nvidia,GeForce GTX 560 OEM,552.0,3000.0,847.872,150.0,2011.0,Nvidia GeForce GTX 560 OEM,nvidia geforce gtx 560 oem,1.5,192.0,1152.0,96.0,24.0
+Nvidia,GeForce GTX 560 Ti,823.0,3000.0,1236.36,170.0,2011.0,Nvidia GeForce GTX 560 Ti,nvidia geforce gtx 560 ti,1.0,128.0,768.0,64.0,16.0
+Nvidia,GeForce GTX 560 Ti OEM,823.0,3000.0,1236.36,170.0,2011.0,Nvidia GeForce GTX 560 Ti OEM,nvidia geforce gtx 560 ti oem,2.0,256.0,1344.0,112.0,32.0
+Nvidia,GeForce GTX 560 Ti 448,732.0,3000.0,1311.744,210.0,2011.0,Nvidia GeForce GTX 560 Ti 448,nvidia geforce gtx 560 ti 448,1.0,128.0,768.0,64.0,16.0
+Nvidia,GeForce GTX 560 Ti X2,850.0,3000.0,2.0,170.0,2011.0,Nvidia GeForce GTX 560 Ti X2,nvidia geforce gtx 560 ti x2,1.0,128.0,768.0,64.0,16.0
+Nvidia,GeForce GTX 570,732.0,800.0,1405.44,219.0,2010.0,Nvidia GeForce GTX 570,nvidia geforce gtx 570,1.25,320.0,480.0,60.0,40.0
+Nvidia,GeForce GTX 570 Rev. 2,732.0,800.0,1405.44,219.0,2010.0,Nvidia GeForce GTX 570 Rev. 2,nvidia geforce gtx 570 rev. 2,1.25,320.0,480.0,60.0,40.0
+Nvidia,GeForce GTX 580,772.0,800.0,1581.056,244.0,2010.0,Nvidia GeForce GTX 580,nvidia geforce gtx 580,1.5,384.0,512.0,64.0,48.0
+Nvidia,GeForce GTX 580 Rev. 2,772.0,3000.0,1581.056,244.0,2011.0,Nvidia GeForce GTX 580 Rev. 2,nvidia geforce gtx 580 rev. 2,3.0,384.0,2304.0,192.0,48.0
+Nvidia,GeForce GTX 590,608.0,3000.0,2.0,365.0,2011.0,Nvidia GeForce GTX 590,nvidia geforce gtx 590,2.0,256.0,1536.0,128.0,32.0
+Nvidia,GeForce 605 OEM,523.0,1600.0,100.416,25.0,2012.0,Nvidia GeForce 605 OEM,nvidia geforce 605 oem,0.5,64.0,48.0,8.0,4.0
+Nvidia,GeForce GT 610,810.0,1600.0,155.52,29.0,2012.0,Nvidia GeForce GT 610,nvidia geforce gt 610,1.0,64.0,48.0,8.0,4.0
+Nvidia,GeForce GT 610 OEM,550.0,1600.0,115.2,29.0,2012.0,Nvidia GeForce GT 610 OEM,nvidia geforce gt 610 oem,1.0,64.0,48.0,8.0,4.0
+Nvidia,GeForce 615 OEM,660.0,1600.0,126.72,49.0,2012.0,Nvidia GeForce 615 OEM,nvidia geforce 615 oem,1.0,128.0,48.0,8.0,4.0
+Nvidia,GeForce GT 620,700.0,1600.0,268.8,49.0,2012.0,Nvidia GeForce GT 620,nvidia geforce gt 620,1.0,64.0,96.0,16.0,4.0
+Nvidia,GeForce GT 620 OEM,810.0,1600.0,155.52,30.0,2012.0,Nvidia GeForce GT 620 OEM,nvidia geforce gt 620 oem,0.5,64.0,48.0,8.0,4.0
+Nvidia,GeForce GT 625 OEM,874.0,1546.6,167.808,29.0,2013.0,Nvidia GeForce GT 625 OEM,nvidia geforce gt 625 oem,0.5,64.0,48.0,8.0,4.0
+Nvidia,GeForce GT 630,810.0,1600.0,311.04,65.0,2012.0,Nvidia GeForce GT 630,nvidia geforce gt 630,1.0,128.0,96.0,16.0,4.0
+Nvidia,GeForce GT 630 Rev. 2,902.0,1546.6,692.736,25.0,2013.0,Nvidia GeForce GT 630 Rev. 2,nvidia geforce gt 630 rev. 2,2.0,64.0,384.0,32.0,8.0
+Nvidia,GeForce GT 630 OEM,875.0,1600.0,336.0,50.0,2012.0,Nvidia GeForce GT 630 OEM,nvidia geforce gt 630 oem,1.0,128.0,192.0,16.0,16.0
+Nvidia,GeForce GT 635 OEM,967.0,1546.6,742.656,35.0,2013.0,Nvidia GeForce GT 635 OEM,nvidia geforce gt 635 oem,1.0,64.0,384.0,32.0,8.0
+Nvidia,GeForce GT 640,902.0,1600.0,692.736,65.0,2012.0,Nvidia GeForce GT 640,nvidia geforce gt 640,2.0,128.0,384.0,32.0,16.0
+Nvidia,GeForce GT 640 Rev. 2,1046.0,1546.6,803.328,49.0,2013.0,Nvidia GeForce GT 640 Rev. 2,nvidia geforce gt 640 rev. 2,1.0,64.0,384.0,32.0,8.0
+Nvidia,GeForce GT 640 OEM,797.0,1600.0,612.096,50.0,2012.0,Nvidia GeForce GT 640 OEM,nvidia geforce gt 640 oem,2.0,128.0,384.0,32.0,16.0
+Nvidia,GeForce GT 640 OEM Rebrand,720.0,1600.0,414.72,75.0,2012.0,Nvidia GeForce GT 640 OEM Rebrand,nvidia geforce gt 640 oem rebrand,1.5,192.0,144.0,24.0,24.0
+Nvidia,GeForce GT 645 OEM,776.0,1600.0,893.952,102.0,2012.0,Nvidia GeForce GT 645 OEM,nvidia geforce gt 645 oem,1.0,192.0,288.0,48.0,24.0
+Nvidia,GeForce GTX 645 OEM,824.0,1546.6,949.248,65.0,2013.0,Nvidia GeForce GTX 645 OEM,nvidia geforce gtx 645 oem,1.0,128.0,576.0,48.0,16.0
+Nvidia,GeForce GTX 650,1058.0,1600.0,812.554,65.0,2012.0,Nvidia GeForce GTX 650,nvidia geforce gtx 650,1.0,128.0,384.0,32.0,16.0
+Nvidia,GeForce GTX 650 Ti,928.0,1600.0,1425.408,110.0,2012.0,Nvidia GeForce GTX 650 Ti,nvidia geforce gtx 650 ti,1.0,128.0,768.0,64.0,16.0
+Nvidia,GeForce GTX 650 Ti OEM,928.0,1546.6,1425.408,110.0,2013.0,Nvidia GeForce GTX 650 Ti OEM,nvidia geforce gtx 650 ti oem,2.0,128.0,768.0,64.0,16.0
+Nvidia,GeForce GTX 650 Ti Boost,980.0,1546.6,1.0,134.0,2013.0,Nvidia GeForce GTX 650 Ti Boost,nvidia geforce gtx 650 ti boost,2.0,192.0,768.0,64.0,24.0
+Nvidia,GeForce GTX 660,980.0,1600.0,1.0,140.0,2012.0,Nvidia GeForce GTX 660,nvidia geforce gtx 660,2.0,192.0,960.0,80.0,24.0
+Nvidia,GeForce GTX 660 Rev. 2,980.0,1493.2,1.0,140.0,2014.0,Nvidia GeForce GTX 660 Rev. 2,nvidia geforce gtx 660 rev. 2,2.0,192.0,960.0,80.0,24.0
+Nvidia,GeForce GTX 660 OEM,823.0,1600.0,1.0,130.0,2012.0,Nvidia GeForce GTX 660 OEM,nvidia geforce gtx 660 oem,1.5,192.0,1152.0,96.0,24.0
+Nvidia,GeForce GTX 660 Ti,915.0,1600.0,2.0,150.0,2012.0,Nvidia GeForce GTX 660 Ti,nvidia geforce gtx 660 ti,2.0,192.0,1344.0,112.0,24.0
+Nvidia,GeForce GTX 670,915.0,1600.0,2.0,170.0,2012.0,Nvidia GeForce GTX 670,nvidia geforce gtx 670,2.0,256.0,1344.0,112.0,32.0
+Nvidia,GeForce GTX 680,1006.0,1600.0,3090.432,195.0,2012.0,Nvidia GeForce GTX 680,nvidia geforce gtx 680,2.0,256.0,1536.0,128.0,32.0
+Nvidia,GeForce GTX 680 Mac Edition[b],1006.0,1546.6,3090.432,195.0,2013.0,Nvidia GeForce GTX 680 Mac Edition[b],nvidia geforce gtx 680 mac edition[b],2.0,256.0,1536.0,128.0,32.0
+Nvidia,GeForce GTX 690,915.0,1600.0,2.0,300.0,2012.0,Nvidia GeForce GTX 690,nvidia geforce gtx 690,2.0,256.0,1536.0,128.0,32.0
+Nvidia,GeForce GT 705 OEM,874.0,1493.2,167.8,29.0,2014.0,Nvidia GeForce GT 705 OEM,nvidia geforce gt 705 oem,1.0,64.0,48.0,8.0,4.0
+Nvidia,GeForce GT 710 OEM,797.0,1493.2,306.0,75.0,2014.0,Nvidia GeForce GT 710 OEM,nvidia geforce gt 710 oem,1.0,64.0,192.0,16.0,8.0
+Nvidia,GeForce GT 710,954.0,1493.2,366.3,19.0,2014.0,Nvidia GeForce GT 710,nvidia geforce gt 710,2.0,64.0,192.0,16.0,8.0
+Nvidia,GeForce GT 720 OEM,993.0,1333.0,381.3,50.0,2017.0,Nvidia GeForce GT 720 OEM,nvidia geforce gt 720 oem,1.0,64.0,48.0,8.0,4.0
+Nvidia,GeForce GT 720,797.0,1493.2,306.0,19.0,2014.0,Nvidia GeForce GT 720,nvidia geforce gt 720,2.0,64.0,384.0,32.0,8.0
+Nvidia,GeForce GT 730 OEM,902.0,1439.8,692.7,64.0,2015.0,Nvidia GeForce GT 730 OEM,nvidia geforce gt 730 oem,1.0,64.0,384.0,32.0,8.0
+Nvidia,GeForce GT 730,902.0,1493.2,692.7,38.0,2014.0,Nvidia GeForce GT 730,nvidia geforce gt 730,2.0,128.0,96.0,16.0,4.0
+Nvidia,GeForce GT 740 OEM,1006.0,1600.0,772.6,65.0,2012.0,Nvidia GeForce GT 740 OEM,nvidia geforce gt 740 oem,1.0,128.0,384.0,32.0,16.0
+Nvidia,GeForce GT 740,993.0,1493.2,762.6,64.0,2014.0,Nvidia GeForce GT 740,nvidia geforce gt 740,1.0,128.0,384.0,32.0,16.0
+Nvidia,GeForce GTX 745 OEM,1033.0,1493.2,793.3,55.0,2014.0,Nvidia GeForce GTX 745 OEM,nvidia geforce gtx 745 oem,4.0,128.0,384.0,24.0,16.0
+Nvidia,GeForce GTX 750,1020.0,1493.2,1.0,55.0,2014.0,Nvidia GeForce GTX 750,nvidia geforce gtx 750,1.0,128.0,512.0,32.0,16.0
+Nvidia,GeForce GTX 750 Ti OEM,1033.0,1493.2,1.0,60.0,2014.0,Nvidia GeForce GTX 750 Ti OEM,nvidia geforce gtx 750 ti oem,2.0,256.0,960.0,80.0,24.0
+Nvidia,GeForce GTX 750 Ti,1020.0,1493.2,1.0,60.0,2014.0,Nvidia GeForce GTX 750 Ti,nvidia geforce gtx 750 ti,2.0,128.0,640.0,40.0,16.0
+Nvidia,GeForce GTX 760 OEM,823.0,1546.6,1.0,130.0,2013.0,Nvidia GeForce GTX 760 OEM,nvidia geforce gtx 760 oem,1.5,192.0,1152.0,96.0,24.0
+Nvidia,GeForce GTX 760 OEM (Rebrand),823.0,1546.6,1.0,130.0,2013.0,Nvidia GeForce GTX 760 OEM (Rebrand),nvidia geforce gtx 760 oem (rebrand),2.0,256.0,768.0,64.0,24.0
+Nvidia,GeForce GTX 760 OEM (Core 1344),993.0,1386.4,2000.0,170.0,2016.0,Nvidia GeForce GTX 760 OEM (Core 1344),nvidia geforce gtx 760 oem (core 1344),7.0,256.0,1856.0,116.0,32.0
+Nvidia,GeForce GTX 760,980.0,1546.6,2.0,170.0,2013.0,Nvidia GeForce GTX 760,nvidia geforce gtx 760,2.0,256.0,1152.0,96.0,32.0
+Nvidia,GeForce GTX 760 X2,1006.0,1600.0,4.0,250.0,2012.0,Nvidia GeForce GTX 760 X2,nvidia geforce gtx 760 x2,2.0,256.0,1152.0,96.0,32.0
+Nvidia,GeForce GTX 760 Ti OEM,915.0,1546.6,2.0,170.0,2013.0,Nvidia GeForce GTX 760 Ti OEM,nvidia geforce gtx 760 ti oem,2.0,256.0,1344.0,112.0,32.0
+Nvidia,GeForce GTX 760 Ti OEM (Rebrand),915.0,1546.6,2.0,170.0,2013.0,Nvidia GeForce GTX 760 Ti OEM (Rebrand),nvidia geforce gtx 760 ti oem (rebrand),2.0,256.0,1344.0,112.0,32.0
+Nvidia,GeForce GTX 770,1046.0,1546.6,3.0,230.0,2013.0,Nvidia GeForce GTX 770,nvidia geforce gtx 770,2.0,256.0,1536.0,128.0,32.0
+Nvidia,GeForce GTX 780,863.0,1546.6,3.0,250.0,2013.0,Nvidia GeForce GTX 780,nvidia geforce gtx 780,3.0,384.0,2304.0,192.0,48.0
+Nvidia,GeForce GTX 780 Rev. 2,863.0,1546.6,3.0,250.0,2013.0,Nvidia GeForce GTX 780 Rev. 2,nvidia geforce gtx 780 rev. 2,3.0,384.0,2304.0,192.0,48.0
+Nvidia,GeForce GTX 780 Ti,875.0,1546.6,5.0,250.0,2013.0,Nvidia GeForce GTX 780 Ti,nvidia geforce gtx 780 ti,3.0,384.0,2880.0,240.0,48.0
+Nvidia,GeForce GTX TITAN,836.0,1546.6,4.0,250.0,2013.0,Nvidia GeForce GTX TITAN,nvidia geforce gtx titan,6.0,384.0,2688.0,224.0,48.0
+Nvidia,GeForce GTX TITAN Black,889.0,1493.2,5.0,250.0,2014.0,Nvidia GeForce GTX TITAN Black,nvidia geforce gtx titan black,6.0,384.0,2880.0,240.0,48.0
+Nvidia,GeForce GTX TITAN Z,705.0,1493.2,8.0,375.0,2014.0,Nvidia GeForce GTX TITAN Z,nvidia geforce gtx titan z,6.0,384.0,2880.0,240.0,48.0
+Nvidia,GeForce GTX 950 Low Power,1026.0,1386.4,1000.0,75.0,2016.0,Nvidia GeForce GTX 950 Low Power,nvidia geforce gtx 950 low power,2.0,128.0,768.0,48.0,32.0
+Nvidia,GeForce GTX 950,1024.0,1439.8,1000.0,90.0,2015.0,Nvidia GeForce GTX 950,nvidia geforce gtx 950,2.0,128.0,768.0,48.0,32.0
+Nvidia,GeForce GTX 950 OEM,937.0,1600.0,1.0,60.0,2012.0,Nvidia GeForce GTX 950 OEM,nvidia geforce gtx 950 oem,4.0,128.0,1024.0,64.0,32.0
+Nvidia,GeForce GTX 960,1127.0,1439.8,2000.0,120.0,2015.0,Nvidia GeForce GTX 960,nvidia geforce gtx 960,2.0,128.0,1024.0,64.0,32.0
+Nvidia,GeForce GTX 960 OEM,1176.0,1439.8,2000.0,75.0,2015.0,Nvidia GeForce GTX 960 OEM,nvidia geforce gtx 960 oem,4.0,128.0,1024.0,64.0,32.0
+Nvidia,GeForce GTX 970,1050.0,1493.2,3.0,148.0,2014.0,Nvidia GeForce GTX 970,nvidia geforce gtx 970,4.0,256.0,1664.0,104.0,56.0
+Nvidia,GeForce GTX 980,1127.0,1493.2,4.0,165.0,2014.0,Nvidia GeForce GTX 980,nvidia geforce gtx 980,4.0,256.0,2048.0,128.0,64.0
+Nvidia,GeForce GTX 980 Ti,1000.0,1439.8,5000.0,250.0,2015.0,Nvidia GeForce GTX 980 Ti,nvidia geforce gtx 980 ti,6.0,384.0,2816.0,176.0,96.0
+Nvidia,GeForce GTX TITAN X,1000.0,1439.8,6000.0,250.0,2015.0,Nvidia GeForce GTX TITAN X,nvidia geforce gtx titan x,12.0,384.0,3072.0,192.0,96.0
+Nvidia,GeForce GT 1010 OEM,1228.0,10000.0,628.74,30.0,2021.0,Nvidia GeForce GT 1010 OEM,nvidia geforce gt 1010 oem,1.0,64.0,48.0,8.0,4.0
+Nvidia,GeForce GT 1030,1152.0,3499.75,13820.0,20.0,2018.0,Nvidia GeForce GT 1030,nvidia geforce gt 1030,2.0,64.0,256.0,16.0,8.0
+Nvidia,GeForce GTX 1050,1354.0,1386.4,27080.0,75.0,2016.0,Nvidia GeForce GTX 1050,nvidia geforce gtx 1050,2.0,128.0,640.0,40.0,32.0
+Nvidia,GeForce GTX 1050 Ti,1291.0,1386.4,30980.0,75.0,2016.0,Nvidia GeForce GTX 1050 Ti,nvidia geforce gtx 1050 ti,4.0,128.0,768.0,48.0,32.0
+Nvidia,GeForce GTX 1060,1506.0,1386.4,54220.0,120.0,2016.0,Nvidia GeForce GTX 1060,nvidia geforce gtx 1060,4.0,64.0,512.0,32.0,16.0
+Nvidia,GeForce GTX 1060 OEM,1506.0,1333.0,60240.0,120.0,2017.0,Nvidia GeForce GTX 1060 OEM,nvidia geforce gtx 1060 oem,1.5,192.0,1152.0,96.0,24.0
+Nvidia,GeForce GTX 1060 6 GB,1506.0,3499.75,60240.0,120.0,2018.0,Nvidia GeForce GTX 1060 6 GB,nvidia geforce gtx 1060 6 gb,6.0,192.0,1280.0,80.0,48.0
+Nvidia,GeForce GTX 1060 6 GB GDDR5X,1506.0,3499.75,60240.0,120.0,2018.0,Nvidia GeForce GTX 1060 6 GB GDDR5X,nvidia geforce gtx 1060 6 gb gddr5x,6.0,192.0,1280.0,80.0,48.0
+Nvidia,GeForce GTX 1060 Rev. 2,1506.0,1386.4,60240.0,120.0,2016.0,Nvidia GeForce GTX 1060 Rev. 2,nvidia geforce gtx 1060 rev. 2,6.0,192.0,1280.0,80.0,48.0
+Nvidia,GeForce GTX 1070,1506.0,1386.4,90300.0,150.0,2016.0,Nvidia GeForce GTX 1070,nvidia geforce gtx 1070,8.0,256.0,1920.0,120.0,64.0
+Nvidia,GeForce GTX 1070 GDDR5X,1506.0,3499.75,90300.0,150.0,2018.0,Nvidia GeForce GTX 1070 GDDR5X,nvidia geforce gtx 1070 gddr5x,8.0,256.0,1920.0,120.0,64.0
+Nvidia,GeForce GTX 1070 Ti,1607.0,1333.0,122.13,180.0,2017.0,Nvidia GeForce GTX 1070 Ti,nvidia geforce gtx 1070 ti,4.0,128.0,768.0,48.0,32.0
+Nvidia,GeForce GTX 1080,1607.0,1386.4,128.56,180.0,2016.0,Nvidia GeForce GTX 1080,nvidia geforce gtx 1080,8.0,256.0,2560.0,160.0,64.0
+Nvidia,GeForce GTX 1080 Ti,1481.0,1333.0,165.87,250.0,2017.0,Nvidia GeForce GTX 1080 Ti,nvidia geforce gtx 1080 ti,4.0,128.0,768.0,48.0,32.0
+Nvidia,TITAN X Pascal,1417.0,1386.4,158.7,250.0,2016.0,Nvidia TITAN X Pascal,nvidia titan x pascal,12.0,384.0,3584.0,224.0,96.0
+Nvidia,TITAN Xp,1405.0,1333.0,168.6,250.0,2017.0,Nvidia TITAN Xp,nvidia titan xp,2.75,128.0,768.0,48.0,28.0
+Nvidia,Nvidia Titan V,1200.0,1333.0,24580.0,250.0,2017.0,Nvidia Nvidia Titan V,nvidia nvidia titan v,2.75,128.0,768.0,48.0,28.0
+Nvidia,Nvidia Titan V (CEO Edition),1200.0,3499.75,24580.0,250.0,2018.0,Nvidia Nvidia Titan V (CEO Edition),nvidia nvidia titan v (ceo edition),32.0,4096.0,5120.0,320.0,128.0
+Nvidia,GeForce GTX 1630,1740.0,8033.25,3564.0,75.0,2022.0,Nvidia GeForce GTX 1630,nvidia geforce gtx 1630,4.0,64.0,512.0,32.0,16.0
+Nvidia,GeForce GTX 1650,1485.0,5666.5,5322.0,75.0,2019.0,Nvidia GeForce GTX 1650,nvidia geforce gtx 1650,1.0,128.0,384.0,32.0,16.0
+Nvidia,GeForce GTX 1650 Super,1530.0,5666.5,7834.0,100.0,2019.0,Nvidia GeForce GTX 1650 Super,nvidia geforce gtx 1650 super,1.0,192.0,288.0,48.0,24.0
+Nvidia,GeForce GTX 1660,1530.0,5666.5,8617.0,120.0,2019.0,Nvidia GeForce GTX 1660,nvidia geforce gtx 1660,2.0,192.0,960.0,80.0,24.0
+Nvidia,GeForce GTX 1660 Super,1530.0,5666.5,8617.0,125.0,2019.0,Nvidia GeForce GTX 1660 Super,nvidia geforce gtx 1660 super,1.0,192.0,288.0,48.0,24.0
+Nvidia,GeForce GTX 1660 Ti,1500.0,5666.5,9216.0,120.0,2019.0,Nvidia GeForce GTX 1660 Ti,nvidia geforce gtx 1660 ti,2.0,192.0,1344.0,112.0,24.0
+Nvidia,GeForce RTX 2060,1365.0,5666.5,10480.0,160.0,2019.0,Nvidia GeForce RTX 2060,nvidia geforce rtx 2060,8.0,256.0,2304.0,144.0,64.0
+Nvidia,GeForce RTX 2060 SUPER,1470.0,5666.5,12795.0,175.0,2019.0,Nvidia GeForce RTX 2060 SUPER,nvidia geforce rtx 2060 super,8.0,256.0,2560.0,160.0,64.0
+Nvidia,GeForce RTX 2070,1410.0,3499.75,12995.0,175.0,2018.0,Nvidia GeForce RTX 2070,nvidia geforce rtx 2070,8.0,256.0,2304.0,144.0,64.0
+Nvidia,GeForce RTX 2070 SUPER,1605.0,5666.5,16440.0,215.0,2019.0,Nvidia GeForce RTX 2070 SUPER,nvidia geforce rtx 2070 super,8.0,256.0,2560.0,160.0,64.0
+Nvidia,GeForce RTX 2080,1515.0,3499.75,17840.0,215.0,2018.0,Nvidia GeForce RTX 2080,nvidia geforce rtx 2080,8.0,256.0,2944.0,184.0,64.0
+Nvidia,GeForce RTX 2080 SUPER,1650.0,5666.5,20275.0,250.0,2019.0,Nvidia GeForce RTX 2080 SUPER,nvidia geforce rtx 2080 super,8.0,256.0,3072.0,192.0,64.0
+Nvidia,GeForce RTX 2080 Ti,1350.0,3499.75,23501.0,250.0,2018.0,Nvidia GeForce RTX 2080 Ti,nvidia geforce rtx 2080 ti,11.0,352.0,4352.0,272.0,88.0
+Nvidia,Titan RTX,1350.0,3499.75,24883.0,280.0,2018.0,Nvidia Titan RTX,nvidia titan rtx,24.0,384.0,4608.0,288.0,96.0
+Nvidia,GeForce RTX 3050 6 GB,1042.0,4099.75,4802.0,70.0,2024.0,Nvidia GeForce RTX 3050 6 GB,nvidia geforce rtx 3050 6 gb,4.0,128.0,2304.0,72.0,32.0
+Nvidia,GeForce RTX 3050,1552.0,8033.25,7946.0,115.0,2022.0,Nvidia GeForce RTX 3050,nvidia geforce rtx 3050,8.0,256.0,5888.0,184.0,96.0
+Nvidia,GeForce RTX 3050 OEM,1515.0,8033.25,6981.0,130.0,2022.0,Nvidia GeForce RTX 3050 OEM,nvidia geforce rtx 3050 oem,8.0,128.0,2304.0,72.0,32.0
+Nvidia,GeForce RTX 3060,1320.0,8033.25,9462.0,170.0,2022.0,Nvidia GeForce RTX 3060,nvidia geforce rtx 3060,12.0,192.0,3584.0,112.0,48.0
+Nvidia,GeForce RTX 3060 12 GB,1320.0,10000.0,9462.0,170.0,2021.0,Nvidia GeForce RTX 3060 12 GB,nvidia geforce rtx 3060 12 gb,12.0,192.0,2176.0,136.0,48.0
+Nvidia,GeForce RTX 3060 OEM,1627.0,10000.0,12395.0,185.0,2021.0,Nvidia GeForce RTX 3060 OEM,nvidia geforce rtx 3060 oem,8.0,128.0,2304.0,72.0,32.0
+Nvidia,GeForce RTX 3060 Ti,1410.0,7833.25,13716.0,200.0,2020.0,Nvidia GeForce RTX 3060 Ti,nvidia geforce rtx 3060 ti,8.0,256.0,4864.0,152.0,80.0
+Nvidia,GeForce RTX 3060 Ti GDDR6X,1410.0,8033.25,13716.0,225.0,2022.0,Nvidia GeForce RTX 3060 Ti GDDR6X,nvidia geforce rtx 3060 ti gddr6x,8.0,256.0,4864.0,152.0,80.0
+Nvidia,GeForce RTX 3070,1500.0,7833.25,17664.0,220.0,2020.0,Nvidia GeForce RTX 3070,nvidia geforce rtx 3070,8.0,256.0,5888.0,184.0,96.0
+Nvidia,GeForce RTX 3070 Ti,1575.0,10000.0,19354.0,290.0,2021.0,Nvidia GeForce RTX 3070 Ti,nvidia geforce rtx 3070 ti,8.0,256.0,6144.0,192.0,96.0
+Nvidia,GeForce RTX 3080,1440.0,7833.25,25068.0,320.0,2020.0,Nvidia GeForce RTX 3080,nvidia geforce rtx 3080,10.0,320.0,8704.0,272.0,96.0
+Nvidia,GeForce RTX 3080 12 GB,1260.0,8033.25,22579.0,350.0,2022.0,Nvidia GeForce RTX 3080 12 GB,nvidia geforce rtx 3080 12 gb,12.0,384.0,8960.0,280.0,96.0
+Nvidia,GeForce RTX 3080 Ti,1365.0,10000.0,27955.0,350.0,2021.0,Nvidia GeForce RTX 3080 Ti,nvidia geforce rtx 3080 ti,12.0,384.0,10240.0,320.0,112.0
+Nvidia,GeForce RTX 3080 Ti 20 GB,1335.0,1600.0,27341.0,350.0,2012.0,Nvidia GeForce RTX 3080 Ti 20 GB,nvidia geforce rtx 3080 ti 20 gb,20.0,320.0,10240.0,320.0,112.0
+Nvidia,GeForce RTX 3090,1395.0,7833.25,29284.0,350.0,2020.0,Nvidia GeForce RTX 3090,nvidia geforce rtx 3090,24.0,384.0,10496.0,328.0,112.0
+Nvidia,GeForce RTX 3090 Ti,1560.0,8033.25,33546.0,450.0,2022.0,Nvidia GeForce RTX 3090 Ti,nvidia geforce rtx 3090 ti,24.0,384.0,10752.0,336.0,112.0
+Nvidia,GeForce RTX 4060,1830.0,6066.5,11244.0,115.0,2023.0,Nvidia GeForce RTX 4060,nvidia geforce rtx 4060,8.0,128.0,3840.0,120.0,48.0
+Nvidia,GeForce RTX 4060 Ti,2310.0,6066.5,20106.0,160.0,2023.0,Nvidia GeForce RTX 4060 Ti,nvidia geforce rtx 4060 ti,8.0,128.0,4352.0,128.0,64.0
+Nvidia,GeForce RTX 4060 Ti 16 GB,2310.0,6066.5,20106.0,165.0,2023.0,Nvidia GeForce RTX 4060 Ti 16 GB,nvidia geforce rtx 4060 ti 16 gb,16.0,256.0,6144.0,192.0,96.0
+Nvidia,GeForce RTX 4070 GDDR6,1920.0,4099.75,22610.0,200.0,2024.0,Nvidia GeForce RTX 4070 GDDR6,nvidia geforce rtx 4070 gddr6,8.0,256.0,1920.0,120.0,64.0
+Nvidia,GeForce RTX 4070,1920.0,6066.5,22610.0,200.0,2023.0,Nvidia GeForce RTX 4070,nvidia geforce rtx 4070,12.0,192.0,5888.0,184.0,64.0
+Nvidia,GeForce RTX 4070 Super,1980.0,4099.75,28385.0,220.0,2024.0,Nvidia GeForce RTX 4070 Super,nvidia geforce rtx 4070 super,12.0,192.0,5888.0,184.0,64.0
+Nvidia,GeForce RTX 4070 Ti,2310.0,6066.5,35482.0,285.0,2023.0,Nvidia GeForce RTX 4070 Ti,nvidia geforce rtx 4070 ti,12.0,192.0,7680.0,240.0,80.0
+Nvidia,GeForce RTX 4070 Ti Super,2340.0,4099.75,39537.0,285.0,2024.0,Nvidia GeForce RTX 4070 Ti Super,nvidia geforce rtx 4070 ti super,12.0,192.0,7680.0,240.0,80.0
+Nvidia,GeForce RTX 4080,2205.0,8033.25,42900.0,320.0,2022.0,Nvidia GeForce RTX 4080,nvidia geforce rtx 4080,16.0,256.0,9728.0,304.0,112.0
+Nvidia,GeForce RTX 4080 Super,2295.0,4099.75,47002.0,320.0,2024.0,Nvidia GeForce RTX 4080 Super,nvidia geforce rtx 4080 super,16.0,256.0,9728.0,304.0,112.0
+Nvidia,GeForce RTX 4090 D,2280.0,6066.5,66540.0,425.0,2023.0,Nvidia GeForce RTX 4090 D,nvidia geforce rtx 4090 d,24.0,384.0,16384.0,512.0,176.0
+Nvidia,GeForce RTX 4090,2235.0,8033.25,73236.0,450.0,2022.0,Nvidia GeForce RTX 4090,nvidia geforce rtx 4090,24.0,384.0,16384.0,512.0,176.0
+Nvidia,GeForce RTX 5050,2317.0,2133.0,11863.0,130.0,2025.0,Nvidia GeForce RTX 5050,nvidia geforce rtx 5050,8.0,128.0,2560.0,80.0,32.0
+Nvidia,GeForce RTX 5060,2280.0,2133.0,17510.0,145.0,2025.0,Nvidia GeForce RTX 5060,nvidia geforce rtx 5060,12.0,192.0,3584.0,112.0,48.0
+Nvidia,GeForce RTX 5060 Ti,2407.0,2133.0,22183.0,180.0,2025.0,Nvidia GeForce RTX 5060 Ti,nvidia geforce rtx 5060 ti,8.0,256.0,4864.0,152.0,80.0
+Nvidia,GeForce RTX 5060 Ti 16 GB,2407.0,2133.0,22183.0,180.0,2025.0,Nvidia GeForce RTX 5060 Ti 16 GB,nvidia geforce rtx 5060 ti 16 gb,16.0,256.0,6144.0,192.0,96.0
+Nvidia,GeForce RTX 5070,2325.0,2133.0,28430.0,250.0,2025.0,Nvidia GeForce RTX 5070,nvidia geforce rtx 5070,8.0,256.0,2304.0,144.0,64.0
+Nvidia,GeForce RTX 5070 Ti,2295.0,2133.0,41126.0,300.0,2025.0,Nvidia GeForce RTX 5070 Ti,nvidia geforce rtx 5070 ti,8.0,256.0,6144.0,192.0,96.0
+Nvidia,GeForce RTX 5080,2295.0,2133.0,49352.0,360.0,2025.0,Nvidia GeForce RTX 5080,nvidia geforce rtx 5080,8.0,256.0,2944.0,184.0,64.0
+Nvidia,GeForce RTX 5090 D,2017.0,2133.0,87780.0,575.0,2025.0,Nvidia GeForce RTX 5090 D,nvidia geforce rtx 5090 d,24.0,384.0,10496.0,328.0,112.0
+Nvidia,GeForce RTX 5090 D V2,2017.0,2133.0,87780.0,575.0,2025.0,Nvidia GeForce RTX 5090 D V2,nvidia geforce rtx 5090 d v2,24.0,384.0,10496.0,328.0,112.0
+Nvidia,GeForce RTX 5090,2017.0,2133.0,87780.0,575.0,2025.0,Nvidia GeForce RTX 5090,nvidia geforce rtx 5090,24.0,384.0,10496.0,328.0,112.0
+Nvidia,GeForce 8200M G,780.0,1600.0,19.2,60.0,2012.0,Nvidia GeForce 8200M G,nvidia geforce 8200m g,0.25,64.0,8.0,8.0,4.0
+Nvidia,GeForce 8400M GS,780.0,1600.0,38.4,11.0,2012.0,Nvidia GeForce 8400M GS,nvidia geforce 8400m gs,0.25,64.0,16.0,8.0,4.0
+Nvidia,GeForce 8400M GT,780.0,1600.0,43.2,14.0,2012.0,Nvidia GeForce 8400M GT,nvidia geforce 8400m gt,0.5,128.0,16.0,8.0,4.0
+Nvidia,GeForce 8600M GS,780.0,1600.0,57.6,20.0,2012.0,Nvidia GeForce 8600M GS,nvidia geforce 8600m gs,0.5,128.0,16.0,8.0,4.0
+Nvidia,GeForce 8600M GT,780.0,1600.0,91.2,20.0,2012.0,Nvidia GeForce 8600M GT,nvidia geforce 8600m gt,0.5,128.0,32.0,16.0,8.0
+Nvidia,GeForce 8700M GT,780.0,1600.0,120.0,29.0,2012.0,Nvidia GeForce 8700M GT,nvidia geforce 8700m gt,0.5,128.0,32.0,16.0,8.0
+Nvidia,GeForce 8800M GTS,780.0,1600.0,240.0,50.0,2012.0,Nvidia GeForce 8800M GTS,nvidia geforce 8800m gts,0.5,256.0,64.0,32.0,16.0
+Nvidia,GeForce 8800M GTX,780.0,1600.0,360.0,65.0,2012.0,Nvidia GeForce 8800M GTX,nvidia geforce 8800m gtx,0.5,256.0,96.0,48.0,16.0
+Nvidia,GeForce 9100M G mGPU,780.0,1600.0,26.4,12.0,2012.0,Nvidia GeForce 9100M G mGPU,nvidia geforce 9100m g mgpu,0.0,0.0,16.0,4.0,4.0
+Nvidia,GeForce 9200M GS,780.0,1600.0,31.2,13.0,2012.0,Nvidia GeForce 9200M GS,nvidia geforce 9200m gs,0.25,64.0,8.0,4.0,4.0
+Nvidia,GeForce 9300M G,780.0,1600.0,38.4,13.0,2012.0,Nvidia GeForce 9300M G,nvidia geforce 9300m g,0.25,64.0,16.0,8.0,4.0
+Nvidia,GeForce 9300M GS,780.0,1600.0,33.6,13.0,2012.0,Nvidia GeForce 9300M GS,nvidia geforce 9300m gs,0.5,64.0,8.0,4.0,4.0
+Nvidia,GeForce 9400M G,600.0,750.0,54.0,12.0,2008.0,Nvidia GeForce 9400M G,nvidia geforce 9400m g,0.0,0.0,16.0,8.0,4.0
+Nvidia,GeForce 9500M G,780.0,1600.0,60.0,20.0,2012.0,Nvidia GeForce 9500M G,nvidia geforce 9500m g,0.5,128.0,16.0,8.0,8.0
+Nvidia,GeForce 9500M GS,780.0,1600.0,91.2,20.0,2012.0,Nvidia GeForce 9500M GS,nvidia geforce 9500m gs,0.5,128.0,32.0,16.0,8.0
+Nvidia,GeForce 9600M GS,780.0,1600.0,103.2,20.0,2012.0,Nvidia GeForce 9600M GS,nvidia geforce 9600m gs,1.0,128.0,32.0,16.0,8.0
+Nvidia,GeForce 9600M GT,780.0,1600.0,120.0,23.0,2012.0,Nvidia GeForce 9600M GT,nvidia geforce 9600m gt,0.5,128.0,32.0,16.0,8.0
+Nvidia,GeForce 9650M GS,780.0,1600.0,120.0,29.0,2012.0,Nvidia GeForce 9650M GS,nvidia geforce 9650m gs,0.5,128.0,32.0,16.0,8.0
+Nvidia,GeForce 9650M GT,780.0,1600.0,127.2,23.0,2012.0,Nvidia GeForce 9650M GT,nvidia geforce 9650m gt,1.0,128.0,32.0,16.0,8.0
+Nvidia,GeForce 9700M GT,600.0,750.0,148.8,45.0,2008.0,Nvidia GeForce 9700M GT,nvidia geforce 9700m gt,0.5,128.0,32.0,16.0,8.0
+Nvidia,GeForce 9700M GTS,600.0,750.0,190.8,60.0,2008.0,Nvidia GeForce 9700M GTS,nvidia geforce 9700m gts,0.5,256.0,48.0,24.0,16.0
+Nvidia,GeForce 9800M GS,780.0,1600.0,254.0,60.0,2012.0,Nvidia GeForce 9800M GS,nvidia geforce 9800m gs,0.5,256.0,64.0,32.0,16.0
+Nvidia,GeForce 9800M GTS,600.0,750.0,288.0,75.0,2008.0,Nvidia GeForce 9800M GTS,nvidia geforce 9800m gts,0.5,256.0,64.0,32.0,16.0
+Nvidia,GeForce 9800M GT,600.0,750.0,360.0,65.0,2008.0,Nvidia GeForce 9800M GT,nvidia geforce 9800m gt,0.5,256.0,96.0,48.0,16.0
+Nvidia,GeForce 9800M GTX,600.0,750.0,420.0,75.0,2008.0,Nvidia GeForce 9800M GTX,nvidia geforce 9800m gtx,1.0,256.0,112.0,56.0,16.0
+Nvidia,GeForce G 102M,591.5,800.0,48.0,14.0,2009.0,Nvidia GeForce G 102M,nvidia geforce g 102m,1.0,64.0,192.0,16.0,8.0
+Nvidia,GeForce G 103M,591.5,800.0,38.0,14.0,2009.0,Nvidia GeForce G 103M,nvidia geforce g 103m,1.0,64.0,192.0,16.0,8.0
+Nvidia,GeForce G 105M,591.5,800.0,38.0,14.0,2009.0,Nvidia GeForce G 105M,nvidia geforce g 105m,1.0,64.0,48.0,8.0,4.0
+Nvidia,GeForce G 110M,591.5,800.0,48.0,14.0,2009.0,Nvidia GeForce G 110M,nvidia geforce g 110m,1.0,64.0,192.0,16.0,8.0
+Nvidia,GeForce GT 120M,591.5,800.0,110.0,23.0,2009.0,Nvidia GeForce GT 120M,nvidia geforce gt 120m,1.0,128.0,96.0,16.0,4.0
+Nvidia,GeForce GT 130M,591.5,800.0,144.0,23.0,2009.0,Nvidia GeForce GT 130M,nvidia geforce gt 130m,1.0,64.0,96.0,16.0,4.0
+Nvidia,GeForce GTS 150M,591.5,800.0,192.0,50.5,2009.0,Nvidia GeForce GTS 150M,nvidia geforce gts 150m,1.0,128.0,144.0,24.0,16.0
+Nvidia,GeForce GTS 160M,591.5,800.0,288.0,60.0,2009.0,Nvidia GeForce GTS 160M,nvidia geforce gts 160m,1.0,128.0,96.0,16.0,4.0
+Nvidia,GeForce G210M,591.5,800.0,72.0,14.0,2009.0,Nvidia GeForce G210M,nvidia geforce g210m,1.0,64.0,96.0,16.0,8.0
+Nvidia,GeForce GT 220M,780.0,1600.0,120.0,14.0,2012.0,Nvidia GeForce GT 220M,nvidia geforce gt 220m,1.0,128.0,96.0,16.0,4.0
+Nvidia,GeForce GT 230M,591.5,800.0,158.0,23.0,2009.0,Nvidia GeForce GT 230M,nvidia geforce gt 230m,1.0,128.0,96.0,16.0,4.0
+Nvidia,GeForce GT 240M,591.5,800.0,174.0,23.0,2009.0,Nvidia GeForce GT 240M,nvidia geforce gt 240m,1.0,128.0,96.0,16.0,4.0
+Nvidia,GeForce GTS 250M,591.5,800.0,360.0,28.0,2009.0,Nvidia GeForce GTS 250M,nvidia geforce gts 250m,1.0,128.0,144.0,24.0,16.0
+Nvidia,GeForce GTS 260M,591.5,800.0,396.0,38.0,2009.0,Nvidia GeForce GTS 260M,nvidia geforce gts 260m,0.875,448.0,192.0,64.0,28.0
+Nvidia,GeForce GTX 260M,591.5,800.0,462.0,65.0,2009.0,Nvidia GeForce GTX 260M,nvidia geforce gtx 260m,0.875,448.0,192.0,64.0,28.0
+Nvidia,GeForce GTX 280M,591.5,800.0,562.0,75.0,2009.0,Nvidia GeForce GTX 280M,nvidia geforce gtx 280m,1.0,512.0,240.0,80.0,32.0
+Nvidia,GeForce GTX 285M,780.0,1600.0,576.0,75.0,2012.0,Nvidia GeForce GTX 285M,nvidia geforce gtx 285m,1.0,512.0,240.0,80.0,32.0
+Nvidia,GeForce 305M,650.0,800.0,55.0,14.0,2010.0,Nvidia GeForce 305M,nvidia geforce 305m,1.0,64.0,48.0,8.0,4.0
+Nvidia,GeForce 310M,650.0,800.0,73.0,14.0,2010.0,Nvidia GeForce 310M,nvidia geforce 310m,1.0,64.0,192.0,16.0,8.0
+Nvidia,GeForce 315M,725.0,3000.0,58.18,14.0,2011.0,Nvidia GeForce 315M,nvidia geforce 315m,0.0,0.0,2.0,1.0,1.0
+Nvidia,GeForce 320M,650.0,800.0,136.8,20.0,2010.0,Nvidia GeForce 320M,nvidia geforce 320m,0.0,0.0,48.0,16.0,8.0
+Nvidia,GeForce GT 320M,650.0,800.0,90.0,14.0,2010.0,Nvidia GeForce GT 320M,nvidia geforce gt 320m,1.0,128.0,24.0,8.0,8.0
+Nvidia,GeForce GT 325M,650.0,800.0,142.0,23.0,2010.0,Nvidia GeForce GT 325M,nvidia geforce gt 325m,2.0,64.0,96.0,16.0,4.0
+Nvidia,GeForce GT 330M,650.0,800.0,182.0,23.0,2010.0,Nvidia GeForce GT 330M,nvidia geforce gt 330m,1.0,64.0,96.0,16.0,4.0
+Nvidia,GeForce GT 335M,650.0,800.0,233.0,28.0,2010.0,Nvidia GeForce GT 335M,nvidia geforce gt 335m,2.0,128.0,144.0,24.0,16.0
+Nvidia,GeForce GTS 350M,650.0,800.0,360.0,28.0,2010.0,Nvidia GeForce GTS 350M,nvidia geforce gts 350m,1.0,128.0,144.0,24.0,16.0
+Nvidia,GeForce GTS 360M,650.0,800.0,413.0,38.0,2010.0,Nvidia GeForce GTS 360M,nvidia geforce gts 360m,1.0,128.0,96.0,16.0,4.0
+Nvidia,GeForce 410M,725.0,3000.0,110.4,12.0,2011.0,Nvidia GeForce 410M,nvidia geforce 410m,1.0,64.0,192.0,16.0,8.0
+Nvidia,GeForce GT 415M,650.0,800.0,96.0,12.0,2010.0,Nvidia GeForce GT 415M,nvidia geforce gt 415m,2.0,128.0,384.0,32.0,16.0
+Nvidia,GeForce GT 420M,650.0,800.0,192.0,10.0,2010.0,Nvidia GeForce GT 420M,nvidia geforce gt 420m,1.0,128.0,96.0,16.0,4.0
+Nvidia,GeForce GT 425M,650.0,800.0,215.04,20.0,2010.0,Nvidia GeForce GT 425M,nvidia geforce gt 425m,1.0,128.0,96.0,16.0,4.0
+Nvidia,GeForce GT 435M,650.0,800.0,249.6,32.0,2010.0,Nvidia GeForce GT 435M,nvidia geforce gt 435m,2.0,128.0,96.0,16.0,4.0
+Nvidia,GeForce GT 445M,650.0,800.0,339.84,30.0,2010.0,Nvidia GeForce GT 445M,nvidia geforce gt 445m,3.0,192.0,144.0,24.0,24.0
+Nvidia,GeForce GTX 460M,650.0,800.0,518.4,45.0,2010.0,Nvidia GeForce GTX 460M,nvidia geforce gtx 460m,1.5,192.0,192.0,32.0,24.0
+Nvidia,GeForce GTX 470M,650.0,800.0,633.6,45.0,2010.0,Nvidia GeForce GTX 470M,nvidia geforce gtx 470m,1.5,192.0,288.0,48.0,24.0
+Nvidia,GeForce GTX 480M,650.0,800.0,598.4,100.0,2010.0,Nvidia GeForce GTX 480M,nvidia geforce gtx 480m,2.0,256.0,352.0,44.0,32.0
+Nvidia,GeForce GTX 485M,725.0,3000.0,883.2,100.0,2011.0,Nvidia GeForce GTX 485M,nvidia geforce gtx 485m,2.0,128.0,640.0,40.0,16.0
+Nvidia,GeForce GT 520M,725.0,3000.0,142.08,12.0,2011.0,Nvidia GeForce GT 520M,nvidia geforce gt 520m,1.0,128.0,144.0,24.0,16.0
+Nvidia,GeForce GT 520MX,725.0,3000.0,172.8,20.0,2011.0,Nvidia GeForce GT 520MX,nvidia geforce gt 520mx,1.0,128.0,144.0,24.0,16.0
+Nvidia,GeForce GT 525M,725.0,3000.0,230.4,20.0,2011.0,Nvidia GeForce GT 525M,nvidia geforce gt 525m,1.0,128.0,144.0,24.0,16.0
+Nvidia,GeForce GT 540M,725.0,3000.0,258.048,32.0,2011.0,Nvidia GeForce GT 540M,nvidia geforce gt 540m,1.0,128.0,144.0,24.0,16.0
+Nvidia,GeForce GT 550M,725.0,3000.0,284.16,32.0,2011.0,Nvidia GeForce GT 550M,nvidia geforce gt 550m,1.0,128.0,144.0,24.0,16.0
+Nvidia,GeForce GT 555M,725.0,3000.0,339.84,30.0,2011.0,Nvidia GeForce GT 555M,nvidia geforce gt 555m,1.0,128.0,144.0,24.0,16.0
+Nvidia,GeForce GTX 560M,725.0,3000.0,595.2,75.0,2011.0,Nvidia GeForce GTX 560M,nvidia geforce gtx 560m,1.5,192.0,336.0,56.0,24.0
+Nvidia,GeForce GTX 570M,725.0,3000.0,772.8,75.0,2011.0,Nvidia GeForce GTX 570M,nvidia geforce gtx 570m,1.25,320.0,480.0,60.0,40.0
+Nvidia,GeForce GTX 580M,725.0,3000.0,952.3,100.0,2011.0,Nvidia GeForce GTX 580M,nvidia geforce gtx 580m,1.5,384.0,512.0,64.0,48.0
+Nvidia,GeForce 610M,780.0,1600.0,142.08,12.0,2012.0,Nvidia GeForce 610M,nvidia geforce 610m,0.0,0.0,2.0,1.0,1.0
+Nvidia,GeForce GT 620M,780.0,1600.0,240.0,15.0,2012.0,Nvidia GeForce GT 620M,nvidia geforce gt 620m,1.0,128.0,96.0,16.0,4.0
+Nvidia,GeForce GT 630M,780.0,1600.0,258.0,33.0,2012.0,Nvidia GeForce GT 630M,nvidia geforce gt 630m,1.0,64.0,96.0,16.0,4.0
+Nvidia,GeForce GT 635M,780.0,1600.0,289.2,35.0,2012.0,Nvidia GeForce GT 635M,nvidia geforce gt 635m,2.0,128.0,144.0,24.0,16.0
+Nvidia,GeForce GT 640M LE,780.0,1600.0,292.6,32.0,2012.0,Nvidia GeForce GT 640M LE,nvidia geforce gt 640m le,2.0,128.0,96.0,16.0,4.0
+Nvidia,GeForce GT 640M,780.0,1600.0,480.0,32.0,2012.0,Nvidia GeForce GT 640M,nvidia geforce gt 640m,2.0,128.0,384.0,32.0,16.0
+Nvidia,GeForce GT 645M,780.0,1600.0,545.0,32.0,2012.0,Nvidia GeForce GT 645M,nvidia geforce gt 645m,2.0,128.0,384.0,32.0,16.0
+Nvidia,GeForce GT 650M,780.0,1600.0,729.6,45.0,2012.0,Nvidia GeForce GT 650M,nvidia geforce gt 650m,1.0,128.0,384.0,32.0,16.0
+Nvidia,GeForce GTX 660M,780.0,1600.0,729.6,50.0,2012.0,Nvidia GeForce GTX 660M,nvidia geforce gtx 660m,2.0,128.0,384.0,32.0,16.0
+Nvidia,GeForce GTX 670M,780.0,1600.0,833.0,75.0,2012.0,Nvidia GeForce GTX 670M,nvidia geforce gtx 670m,1.5,192.0,336.0,56.0,24.0
+Nvidia,GeForce GTX 670MX,780.0,1600.0,1181.0,75.0,2012.0,Nvidia GeForce GTX 670MX,nvidia geforce gtx 670mx,3.0,192.0,960.0,80.0,24.0
+Nvidia,GeForce GTX 675M,780.0,1600.0,972.0,100.0,2012.0,Nvidia GeForce GTX 675M,nvidia geforce gtx 675m,2.0,256.0,384.0,64.0,32.0
+Nvidia,GeForce GTX 675MX,780.0,1600.0,1281.0,100.0,2012.0,Nvidia GeForce GTX 675MX,nvidia geforce gtx 675mx,2.0,256.0,960.0,80.0,32.0
+Nvidia,GeForce GTX 680M,780.0,1600.0,1933.0,100.0,2012.0,Nvidia GeForce GTX 680M,nvidia geforce gtx 680m,4.0,256.0,1344.0,112.0,32.0
+Nvidia,GeForce GTX 680MX,780.0,1600.0,2209.0,122.0,2012.0,Nvidia GeForce GTX 680MX,nvidia geforce gtx 680mx,4.0,256.0,1344.0,112.0,32.0
+Nvidia,GeForce 710M,780.0,1600.0,307.2,12.0,2012.0,Nvidia GeForce 710M,nvidia geforce 710m,1.0,64.0,192.0,16.0,8.0
+Nvidia,GeForce GT 720M,875.0,1546.6,360.19,47.0,2013.0,Nvidia GeForce GT 720M,nvidia geforce gt 720m,2.0,64.0,192.0,16.0,8.0
+Nvidia,GeForce GT 730M,780.0,1600.0,552.2,33.0,2012.0,Nvidia GeForce GT 730M,nvidia geforce gt 730m,2.0,64.0,384.0,32.0,8.0
+Nvidia,GeForce GT 735M,875.0,1546.6,682.8,47.0,2013.0,Nvidia GeForce GT 735M,nvidia geforce gt 735m,2.0,64.0,384.0,32.0,8.0
+Nvidia,GeForce GT 740M,875.0,1546.6,752.6,47.0,2013.0,Nvidia GeForce GT 740M,nvidia geforce gt 740m,2.0,64.0,384.0,32.0,8.0
+Nvidia,GeForce GT 745M,875.0,1546.6,642.8,45.0,2013.0,Nvidia GeForce GT 745M,nvidia geforce gt 745m,2.0,128.0,384.0,32.0,16.0
+Nvidia,GeForce GT 750M,875.0,1546.6,742.7,50.0,2013.0,Nvidia GeForce GT 750M,nvidia geforce gt 750m,0.5,256.0,24.0,24.0,16.0
+Nvidia,GeForce GT 755M,780.0,1600.0,783.0,50.0,2012.0,Nvidia GeForce GT 755M,nvidia geforce gt 755m,2.0,128.0,384.0,32.0,16.0
+Nvidia,GeForce GTX 760M,780.0,1600.0,1104.0,55.0,2012.0,Nvidia GeForce GTX 760M,nvidia geforce gtx 760m,2.0,128.0,768.0,64.0,16.0
+Nvidia,GeForce GTX 765M,780.0,1600.0,1326.0,65.0,2012.0,Nvidia GeForce GTX 765M,nvidia geforce gtx 765m,2.0,128.0,768.0,64.0,16.0
+Nvidia,GeForce GTX 770M,780.0,1600.0,1530.0,75.0,2012.0,Nvidia GeForce GTX 770M,nvidia geforce gtx 770m,3.0,192.0,960.0,80.0,24.0
+Nvidia,GeForce GTX 780M,780.0,1600.0,2448.0,122.0,2012.0,Nvidia GeForce GTX 780M,nvidia geforce gtx 780m,4.0,256.0,1536.0,128.0,32.0
+Nvidia,GeForce 810M,780.0,1600.0,141.7,15.0,2012.0,Nvidia GeForce 810M,nvidia geforce 810m,1.0,64.0,48.0,8.0,8.0
+Nvidia,GeForce 820M,780.0,1600.0,276.1,15.0,2012.0,Nvidia GeForce 820M,nvidia geforce 820m,1.0,64.0,96.0,16.0,8.0
+Nvidia,GeForce 825M,900.0,1493.2,652.8,33.0,2014.0,Nvidia GeForce 825M,nvidia geforce 825m,1.0,64.0,384.0,32.0,8.0
+Nvidia,GeForce 830M,900.0,1493.2,526.8,25.0,2014.0,Nvidia GeForce 830M,nvidia geforce 830m,2.0,64.0,256.0,16.0,8.0
+Nvidia,GeForce 840M,900.0,1493.2,790.3,30.0,2014.0,Nvidia GeForce 840M,nvidia geforce 840m,2.0,64.0,384.0,16.0,8.0
+Nvidia,GeForce 845M,780.0,1600.0,903.2,33.0,2012.0,Nvidia GeForce 845M,nvidia geforce 845m,2.0,64.0,384.0,32.0,16.0
+Nvidia,GeForce GTX 850M,900.0,1493.2,1121.3,40.0,2014.0,Nvidia GeForce GTX 850M,nvidia geforce gtx 850m,2.0,128.0,640.0,40.0,16.0
+Nvidia,GeForce GTX 860M,900.0,1493.2,1389.0,40.0,2014.0,Nvidia GeForce GTX 860M,nvidia geforce gtx 860m,2.0,128.0,1152.0,96.0,16.0
+Nvidia,GeForce GTX 870M,900.0,1493.2,2599.0,110.0,2014.0,Nvidia GeForce GTX 870M,nvidia geforce gtx 870m,3.0,192.0,1344.0,112.0,24.0
+Nvidia,GeForce GTX 880M,900.0,1493.2,3104.0,130.0,2014.0,Nvidia GeForce GTX 880M,nvidia geforce gtx 880m,8.0,256.0,1536.0,128.0,32.0
+Nvidia,GeForce 910M,1000.0,1439.8,492.3,33.0,2015.0,Nvidia GeForce 910M,nvidia geforce 910m,2.0,64.0,384.0,32.0,8.0
+Nvidia,GeForce 920M,1000.0,1439.8,733.0,33.0,2015.0,Nvidia GeForce 920M,nvidia geforce 920m,2.0,64.0,384.0,32.0,8.0
+Nvidia,GeForce 930M,1000.0,1439.8,713.0,29.0,2015.0,Nvidia GeForce 930M,nvidia geforce 930m,2.0,64.0,384.0,24.0,8.0
+Nvidia,GeForce 940M,1000.0,1439.8,823.0,36.0,2015.0,Nvidia GeForce 940M,nvidia geforce 940m,2.0,64.0,512.0,32.0,16.0
+Nvidia,GeForce 940MX,780.0,1600.0,954.0,23.0,2012.0,Nvidia GeForce 940MX,nvidia geforce 940mx,2.0,64.0,384.0,24.0,8.0
+Nvidia,GeForce GTX 950M,1000.0,1439.8,1170.0,75.0,2015.0,Nvidia GeForce GTX 950M,nvidia geforce gtx 950m,4.0,128.0,640.0,40.0,16.0
+Nvidia,GeForce GTX 960M,1000.0,1439.8,1403.0,65.0,2015.0,Nvidia GeForce GTX 960M,nvidia geforce gtx 960m,4.0,128.0,640.0,40.0,16.0
+Nvidia,GeForce GTX 965M,1000.0,1439.8,1933.0,60.0,2015.0,Nvidia GeForce GTX 965M,nvidia geforce gtx 965m,2.0,128.0,1024.0,64.0,32.0
+Nvidia,GeForce GTX 970M,900.0,1493.2,2365.0,75.0,2014.0,Nvidia GeForce GTX 970M,nvidia geforce gtx 970m,6.0,192.0,1280.0,80.0,48.0
+Nvidia,GeForce GTX 980M,900.0,1493.2,3189.0,100.0,2014.0,Nvidia GeForce GTX 980M,nvidia geforce gtx 980m,8.0,256.0,1536.0,96.0,64.0
+Nvidia,GeForce GTX 1050 (Notebook),1124.0,1333.0,14000.0,53.0,2017.0,Nvidia GeForce GTX 1050 (Notebook),nvidia geforce gtx 1050 (notebook),2.75,128.0,768.0,48.0,28.0
+Nvidia,GeForce GTX 1050 Ti (Notebook),1124.0,1333.0,18000.0,64.0,2017.0,Nvidia GeForce GTX 1050 Ti (Notebook),nvidia geforce gtx 1050 ti (notebook),2.75,128.0,768.0,48.0,28.0
+Nvidia,GeForce GTX 1060 (Notebook),1267.0,1386.4,56000.0,80.0,2016.0,Nvidia GeForce GTX 1060 (Notebook),nvidia geforce gtx 1060 (notebook),7.0,256.0,1856.0,116.0,32.0
+Nvidia,GeForce GTX 1060 Max-Q,780.0,1600.0,59200.0,80.0,2012.0,Nvidia GeForce GTX 1060 Max-Q,nvidia geforce gtx 1060 max-q,4.0,128.0,640.0,40.0,16.0
+Nvidia,GeForce GTX 1070 (Notebook),1267.0,1386.4,92000.0,115.0,2016.0,Nvidia GeForce GTX 1070 (Notebook),nvidia geforce gtx 1070 (notebook),7.0,256.0,1856.0,116.0,32.0
+Nvidia,GeForce GTX 1070 Max-Q,780.0,1600.0,88260.0,60.0,2012.0,Nvidia GeForce GTX 1070 Max-Q,nvidia geforce gtx 1070 max-q,4.0,128.0,640.0,40.0,16.0
+Nvidia,GeForce GTX 1080 (Notebook),1267.0,1386.4,124.0,150.0,2016.0,Nvidia GeForce GTX 1080 (Notebook),nvidia geforce gtx 1080 (notebook),7.0,256.0,1856.0,116.0,32.0
+Nvidia,GeForce GTX 1080 Max-Q,780.0,1600.0,117.4,60.0,2012.0,Nvidia GeForce GTX 1080 Max-Q,nvidia geforce gtx 1080 max-q,4.0,128.0,640.0,40.0,16.0
+Nvidia,Geforce GTX 1630,780.0,1600.0,3656.0,75.0,2012.0,Nvidia Geforce GTX 1630,nvidia geforce gtx 1630,4.0,64.0,512.0,32.0,16.0
+Nvidia,GeForce GTX 1650 (Laptop),1380.0,5666.5,6390.0,50.0,2019.0,Nvidia GeForce GTX 1650 (Laptop),nvidia geforce gtx 1650 (laptop),6.0,192.0,1920.0,120.0,48.0
+Nvidia,GeForce GTX 1650 Max-Q,1380.0,5666.5,5100.0,30.0,2019.0,Nvidia GeForce GTX 1650 Max-Q,nvidia geforce gtx 1650 max-q,4.0,128.0,1024.0,64.0,32.0
+Nvidia,GeForce GTX 1650 Ti Max-Q,1470.0,7833.25,4915.0,35.0,2020.0,Nvidia GeForce GTX 1650 Ti Max-Q,nvidia geforce gtx 1650 ti max-q,4.0,128.0,1024.0,64.0,32.0
+Nvidia,GeForce GTX 1650 Ti,1470.0,7833.25,6083.0,55.0,2020.0,Nvidia GeForce GTX 1650 Ti,nvidia geforce gtx 1650 ti,1.0,128.0,768.0,64.0,16.0
+Nvidia,GeForce GTX 1660 (Laptop),780.0,1600.0,8141.0,60.0,2012.0,Nvidia GeForce GTX 1660 (Laptop),nvidia geforce gtx 1660 (laptop),2.0,128.0,384.0,32.0,16.0
+Nvidia,GeForce GTX 1660 Ti Max-Q,1380.0,5666.5,8202.0,60.0,2019.0,Nvidia GeForce GTX 1660 Ti Max-Q,nvidia geforce gtx 1660 ti max-q,4.0,128.0,1024.0,64.0,32.0
+Nvidia,GeForce GTX 1660 Ti (Laptop),1380.0,5666.5,9769.0,80.0,2019.0,Nvidia GeForce GTX 1660 Ti (Laptop),nvidia geforce gtx 1660 ti (laptop),6.0,192.0,1920.0,120.0,48.0
+Nvidia,GeForce RTX 2060 Max-Q,1380.0,5666.5,9101.0,65.0,2019.0,Nvidia GeForce RTX 2060 Max-Q,nvidia geforce rtx 2060 max-q,6.0,192.0,1920.0,120.0,48.0
+Nvidia,GeForce RTX 2070 Max-Q,1380.0,5666.5,10920.0,80.0,2019.0,Nvidia GeForce RTX 2070 Max-Q,nvidia geforce rtx 2070 max-q,6.0,192.0,1920.0,120.0,48.0
+Nvidia,GeForce RTX 2070 Super,1470.0,7833.25,14130.0,115.0,2020.0,Nvidia GeForce RTX 2070 Super,nvidia geforce rtx 2070 super,8.0,256.0,2560.0,160.0,64.0
+Nvidia,GeForce RTX 2070 Super Max-Q,1470.0,7833.25,11060.0,80.0,2020.0,Nvidia GeForce RTX 2070 Super Max-Q,nvidia geforce rtx 2070 super max-q,8.0,256.0,2560.0,160.0,64.0
+Nvidia,GeForce RTX 2080 Max-Q,1380.0,5666.5,12890.0,80.0,2019.0,Nvidia GeForce RTX 2080 Max-Q,nvidia geforce rtx 2080 max-q,6.0,192.0,1920.0,120.0,48.0
+Nvidia,GeForce RTX 2080 Super,1470.0,7833.25,19170.0,150.0,2020.0,Nvidia GeForce RTX 2080 Super,nvidia geforce rtx 2080 super,8.0,256.0,3072.0,192.0,64.0
+Nvidia,GeForce RTX 2080 Super Max-Q,1470.0,7833.25,13270.0,80.0,2020.0,Nvidia GeForce RTX 2080 Super Max-Q,nvidia geforce rtx 2080 super max-q,8.0,256.0,3072.0,192.0,64.0
+Nvidia,GeForce RTX 3050 Mobile/ Laptop,1320.0,10000.0,2920.0,35.0,2021.0,Nvidia GeForce RTX 3050 Mobile/ Laptop,nvidia geforce rtx 3050 mobile/ laptop,4.0,128.0,2048.0,64.0,32.0
+Nvidia,GeForce RTX 3050 Ti Mobile/ Laptop,1320.0,10000.0,3760.0,80.0,2021.0,Nvidia GeForce RTX 3050 Ti Mobile/ Laptop,nvidia geforce rtx 3050 ti mobile/ laptop,4.0,128.0,2560.0,80.0,48.0
+Nvidia,GeForce RTX 3060 Mobile/ Laptop,1320.0,10000.0,6270.0,60.0,2021.0,Nvidia GeForce RTX 3060 Mobile/ Laptop,nvidia geforce rtx 3060 mobile/ laptop,6.0,192.0,3840.0,120.0,48.0
+Nvidia,GeForce RTX 3070 Mobile/ Laptop,1320.0,10000.0,7990.0,80.0,2021.0,Nvidia GeForce RTX 3070 Mobile/ Laptop,nvidia geforce rtx 3070 mobile/ laptop,8.0,256.0,5120.0,160.0,80.0
+Nvidia,GeForce RTX 3070 Ti Mobile/ Laptop,1533.5,8033.25,6010.0,262.5,2022.0,Nvidia GeForce RTX 3070 Ti Mobile/ Laptop,nvidia geforce rtx 3070 ti mobile/ laptop,8.0,256.0,5888.0,184.0,96.0
+Nvidia,GeForce RTX 3080 Mobile/ Laptop,1320.0,10000.0,9590.0,80.0,2021.0,Nvidia GeForce RTX 3080 Mobile/ Laptop,nvidia geforce rtx 3080 mobile/ laptop,8.0,256.0,6144.0,192.0,96.0
+Nvidia,GeForce RTX 3080 Ti Mobile/ Laptop,1533.5,8033.25,8680.0,262.5,2022.0,Nvidia GeForce RTX 3080 Ti Mobile/ Laptop,nvidia geforce rtx 3080 ti mobile/ laptop,16.0,256.0,7424.0,232.0,96.0
+Nvidia,GeForce RTX 4050 Mobile/ Laptop,2310.0,6066.5,5830.0,35.0,2023.0,Nvidia GeForce RTX 4050 Mobile/ Laptop,nvidia geforce rtx 4050 mobile/ laptop,6.0,96.0,2560.0,80.0,32.0
+Nvidia,GeForce RTX 4060 Mobile/ Laptop,2310.0,6066.5,7000.0,35.0,2023.0,Nvidia GeForce RTX 4060 Mobile/ Laptop,nvidia geforce rtx 4060 mobile/ laptop,8.0,128.0,3072.0,96.0,32.0
+Nvidia,GeForce RTX 4070 Mobile/ Laptop,2310.0,6066.5,6770.0,35.0,2023.0,Nvidia GeForce RTX 4070 Mobile/ Laptop,nvidia geforce rtx 4070 mobile/ laptop,8.0,128.0,4608.0,144.0,48.0
+Nvidia,GeForce RTX 4080 Mobile/ Laptop,2310.0,6066.5,11800.0,60.0,2023.0,Nvidia GeForce RTX 4080 Mobile/ Laptop,nvidia geforce rtx 4080 mobile/ laptop,12.0,192.0,7424.0,232.0,80.0
+Nvidia,GeForce RTX 4090 Mobile/ Laptop,2310.0,6066.5,18000.0,80.0,2023.0,Nvidia GeForce RTX 4090 Mobile/ Laptop,nvidia geforce rtx 4090 mobile/ laptop,16.0,256.0,9728.0,304.0,112.0
+Nvidia,GeForce MX150 (Pascal),1124.0,1333.0,11240.0,10.0,2017.0,Nvidia GeForce MX150 (Pascal),nvidia geforce mx150 (pascal),2.75,128.0,768.0,48.0,28.0
+Nvidia,GeForce MX230 (Pascal),780.0,1600.0,12.66,10.0,2012.0,Nvidia GeForce MX230 (Pascal),nvidia geforce mx230 (pascal),2.0,128.0,384.0,32.0,16.0
+Nvidia,GeForce MX250 (Pascal),780.0,1600.0,12.46,10.0,2012.0,Nvidia GeForce MX250 (Pascal),nvidia geforce mx250 (pascal),2.0,128.0,384.0,32.0,16.0
+Nvidia,GeForce MX330 (Pascal),780.0,1600.0,19.13,10.0,2012.0,Nvidia GeForce MX330 (Pascal),nvidia geforce mx330 (pascal),2.0,128.0,384.0,32.0,16.0
+Nvidia,GeForce MX350 (Pascal),780.0,1600.0,29.36,15.0,2012.0,Nvidia GeForce MX350 (Pascal),nvidia geforce mx350 (pascal),2.0,128.0,384.0,32.0,16.0
+Nvidia,GeForce MX450 (Turing),780.0,1600.0,2581.0,10.0,2012.0,Nvidia GeForce MX450 (Turing),nvidia geforce mx450 (turing),2.0,128.0,384.0,32.0,16.0
+Nvidia,GeForce MX550 (Turing),780.0,1600.0,2703.0,15.0,2012.0,Nvidia GeForce MX550 (Turing),nvidia geforce mx550 (turing),2.0,128.0,384.0,32.0,16.0
+Nvidia,GeForce MX570 (Ampere),780.0,1600.0,4731.0,15.0,2012.0,Nvidia GeForce MX570 (Ampere),nvidia geforce mx570 (ampere),2.0,64.0,2048.0,64.0,40.0
+Nvidia,NVS 290,460.0,800.0,44.16,21.0,2012.0,Nvidia NVS 290,nvidia nvs 290,2.0,128.0,384.0,32.0,16.0
+Nvidia,NVS 295,550.0,1400.0,31.2,23.0,2009.0,Nvidia NVS 295,nvidia nvs 295,1.0,128.0,96.0,16.0,4.0
+Nvidia,NVS 300,589.0,1580.0,67.3,17.5,2012.0,Nvidia NVS 300,nvidia nvs 300,0.5,64.0,48.0,8.0,4.0
+Nvidia,NVS 310,523.0,1750.0,100.4,19.5,2012.0,Nvidia NVS 310,nvidia nvs 310,0.5,64.0,48.0,8.0,4.0
+Nvidia,NVS 400,220.0,332.0,2.0,18.0,2012.0,Nvidia NVS 400,nvidia nvs 400,2.0,128.0,96.0,16.0,4.0
+Nvidia,NVS 420,550.0,1400.0,2.0,40.0,2012.0,Nvidia NVS 420,nvidia nvs 420,2.0,128.0,384.0,32.0,16.0
+Nvidia,NVS 450,550.0,1400.0,2.0,35.0,2012.0,Nvidia NVS 450,nvidia nvs 450,2.0,128.0,192.0,16.0,16.0
+Nvidia,NVS 510,797.0,1782.0,306.0,35.0,2012.0,Nvidia NVS 510,nvidia nvs 510,2.0,128.0,192.0,16.0,16.0
+Nvidia,NVS 810,1033.0,1800.0,1058.0,68.0,2012.0,Nvidia NVS 810,nvidia nvs 810,2.0,64.0,512.0,32.0,16.0
+Nvidia,Quadro NVS 130M,400.0,700.0,19.2,10.0,2007.0,Nvidia Quadro NVS 130M,nvidia quadro nvs 130m,0.25,64.0,8.0,8.0,4.0
+Nvidia,Quadro NVS 135M,400.0,1188.0,38.4,10.0,2007.0,Nvidia Quadro NVS 135M,nvidia quadro nvs 135m,0.25,64.0,16.0,8.0,4.0
+Nvidia,Quadro NVS 140M,400.0,1200.0,38.4,10.0,2007.0,Nvidia Quadro NVS 140M,nvidia quadro nvs 140m,0.5,64.0,16.0,8.0,4.0
+Nvidia,Quadro NVS 150M,530.0,1400.0,31.2,10.0,2012.0,Nvidia Quadro NVS 150M,nvidia quadro nvs 150m,0.25,64.0,8.0,4.0,4.0
+Nvidia,Quadro NVS 160M,580.0,1400.0,34.8,12.0,2012.0,Nvidia Quadro NVS 160M,nvidia quadro nvs 160m,0.25,64.0,8.0,4.0,4.0
+Nvidia,Quadro NVS 320M,575.0,1400.0,110.4,20.0,2012.0,Nvidia Quadro NVS 320M,nvidia quadro nvs 320m,0.5,128.0,32.0,16.0,8.0
+Nvidia,NVS 2100M,535.0,1600.0,59.04,14.0,2012.0,Nvidia NVS 2100M,nvidia nvs 2100m,1.0,64.0,96.0,16.0,4.0
+Nvidia,NVS 3100M,600.0,1600.0,70.56,14.0,2012.0,Nvidia NVS 3100M,nvidia nvs 3100m,0.5,64.0,48.0,8.0,4.0
+Nvidia,NVS 4200M,810.0,1600.0,155.52,25.0,2012.0,Nvidia NVS 4200M,nvidia nvs 4200m,1.0,64.0,96.0,16.0,4.0
+Nvidia,NVS 5100M,550.0,1600.0,174.24,35.0,2012.0,Nvidia NVS 5100M,nvidia nvs 5100m,1.0,64.0,96.0,16.0,4.0
+Nvidia,NVS 5200M,625.0,1800.0,240.0,35.0,2012.0,Nvidia NVS 5200M,nvidia nvs 5200m,1.0,64.0,96.0,16.0,4.0
+Nvidia,NVS 5400M,660.0,1800.0,253.44,35.0,2012.0,Nvidia NVS 5400M,nvidia nvs 5400m,2.0,128.0,96.0,16.0,4.0
+Nvidia,Quadro FX 46002,500.0,1400.0,345.0,134.0,2012.0,Nvidia Quadro FX 46002,nvidia quadro fx 46002,0.75,384.0,96.0,24.0,24.0
+Nvidia,Quadro FX 4600 SDI2,500.0,1400.0,345.0,154.0,2012.0,Nvidia Quadro FX 4600 SDI2,nvidia quadro fx 4600 sdi2,0.75,384.0,96.0,24.0,24.0
+Nvidia,Quadro FX 56002,600.0,1600.0,518.4,171.0,2012.0,Nvidia Quadro FX 56002,nvidia quadro fx 56002,1.5,384.0,128.0,32.0,24.0
+Nvidia,Quadro FX 360M,400.0,1200.0,38.4,17.0,2007.0,Nvidia Quadro FX 360M,nvidia quadro fx 360m,0.25,64.0,16.0,8.0,4.0
+Nvidia,Quadro FX 1600M,625.0,1600.0,120.0,50.0,2012.0,Nvidia Quadro FX 1600M,nvidia quadro fx 1600m,0.5,128.0,32.0,16.0,8.0
+Nvidia,Quadro FX 3600M,500.0,1600.0,240.0,70.0,2012.0,Nvidia Quadro FX 3600M,nvidia quadro fx 3600m,0.5,256.0,64.0,32.0,16.0
+Nvidia,Quadro FX 370,360.0,800.0,34.56,35.0,2012.0,Nvidia Quadro FX 370,nvidia quadro fx 370,0.25,64.0,16.0,8.0,4.0
+Nvidia,Quadro FX 370 LP,540.0,1000.0,25.92,25.0,2012.0,Nvidia Quadro FX 370 LP,nvidia quadro fx 370 lp,0.25,64.0,8.0,4.0,4.0
+Nvidia,Quadro FX 470,580.0,800.0,67.2,30.0,2012.0,Nvidia Quadro FX 470,nvidia quadro fx 470,0.0,0.0,16.0,8.0,4.0
+Nvidia,Quadro FX 570,460.0,800.0,44.1,38.0,2012.0,Nvidia Quadro FX 570,nvidia quadro fx 570,0.25,128.0,16.0,8.0,8.0
+Nvidia,Quadro FX 1700,460.0,800.0,88.32,42.0,2012.0,Nvidia Quadro FX 1700,nvidia quadro fx 1700,0.5,256.0,32.0,16.0,8.0
+Nvidia,Quadro FX 3700,500.0,1600.0,420.0,78.0,2012.0,Nvidia Quadro FX 3700,nvidia quadro fx 3700,0.5,256.0,112.0,56.0,16.0
+Nvidia,Quadro FX 4700X2,600.0,1600.0,2.0,226.0,2012.0,Nvidia Quadro FX 4700X2,nvidia quadro fx 4700x2,0.125,128.0,4.0,8.0,4.0
+Nvidia,Quadro VX 200,450.0,1600.0,324.0,75.0,2012.0,Nvidia Quadro VX 200,nvidia quadro vx 200,0.5,256.0,112.0,56.0,16.0
+Nvidia,Quadro FX 370M,550.0,1200.0,33.6,20.0,2012.0,Nvidia Quadro FX 370M,nvidia quadro fx 370m,0.25,64.0,8.0,4.0,4.0
+Nvidia,Quadro FX 570M,475.0,1400.0,91.2,45.0,2012.0,Nvidia Quadro FX 570M,nvidia quadro fx 570m,0.5,128.0,32.0,16.0,8.0
+Nvidia,Quadro FX 770M,500.0,1600.0,119.0,35.0,2012.0,Nvidia Quadro FX 770M,nvidia quadro fx 770m,0.5,128.0,32.0,16.0,8.0
+Nvidia,Quadro FX 1700M,625.0,1600.0,148.8,50.0,2012.0,Nvidia Quadro FX 1700M,nvidia quadro fx 1700m,0.5,128.0,32.0,16.0,8.0
+Nvidia,Quadro FX 2700M,530.0,1600.0,190.8,65.0,2012.0,Nvidia Quadro FX 2700M,nvidia quadro fx 2700m,0.5,256.0,48.0,24.0,16.0
+Nvidia,Quadro FX 3700M,530.0,1600.0,528.0,75.0,2012.0,Nvidia Quadro FX 3700M,nvidia quadro fx 3700m,1.0,256.0,128.0,64.0,16.0
+Nvidia,Quadro FX 380,450.0,1400.0,52.8,34.0,2012.0,Nvidia Quadro FX 380,nvidia quadro fx 380,1.0,256.0,128.0,64.0,16.0
+Nvidia,Quadro FX 380 LP,589.0,1600.0,67.296,28.0,2012.0,Nvidia Quadro FX 380 LP,nvidia quadro fx 380 lp,0.25,64.0,8.0,4.0,4.0
+Nvidia,Quadro FX 580,450.0,1600.0,108.0,40.0,2012.0,Nvidia Quadro FX 580,nvidia quadro fx 580,4.0,512.0,240.0,80.0,32.0
+Nvidia,Quadro FX 1800,550.0,1600.0,264.0,59.0,2012.0,Nvidia Quadro FX 1800,nvidia quadro fx 1800,0.125,128.0,4.0,4.0,4.0
+Nvidia,Quadro FX 3800,600.0,1600.0,691.2,108.0,2012.0,Nvidia Quadro FX 3800,nvidia quadro fx 3800,1.0,256.0,128.0,64.0,16.0
+Nvidia,Quadro FX 4800,602.0,1600.0,693.504,150.0,2012.0,Nvidia Quadro FX 4800,nvidia quadro fx 4800,1.5,384.0,192.0,64.0,24.0
+Nvidia,Quadro FX 5800,610.0,1600.0,878.4,189.0,2012.0,Nvidia Quadro FX 5800,nvidia quadro fx 5800,4.0,512.0,240.0,80.0,32.0
+Nvidia,Quadro CX,602.0,1600.0,693.504,150.0,2012.0,Nvidia Quadro CX,nvidia quadro cx,1.5,384.0,192.0,64.0,24.0
+Nvidia,Quadro FX 380M,625.0,1600.0,73.44,25.0,2012.0,Nvidia Quadro FX 380M,nvidia quadro fx 380m,1.0,256.0,128.0,64.0,16.0
+Nvidia,Quadro FX 880M,550.0,1600.0,174.24,35.0,2012.0,Nvidia Quadro FX 880M,nvidia quadro fx 880m,1.0,256.0,128.0,64.0,16.0
+Nvidia,Quadro FX 1800M,450.0,1600.0,233.28,45.0,2012.0,Nvidia Quadro FX 1800M,nvidia quadro fx 1800m,0.5,256.0,20.0,20.0,16.0
+Nvidia,Quadro FX 2800M,500.0,2000.0,360.0,75.0,2012.0,Nvidia Quadro FX 2800M,nvidia quadro fx 2800m,0.5,256.0,24.0,24.0,16.0
+Nvidia,Quadro FX 3800M,675.0,2000.0,648.192,100.0,2012.0,Nvidia Quadro FX 3800M,nvidia quadro fx 3800m,1.0,256.0,128.0,64.0,16.0
+Nvidia,Quadro 400,450.0,1540.0,108.0,32.0,2012.0,Nvidia Quadro 400,nvidia quadro 400,2.0,256.0,1344.0,112.0,32.0
+Nvidia,Quadro 600,640.0,1600.0,245.76,40.0,2012.0,Nvidia Quadro 600,nvidia quadro 600,1.0,128.0,96.0,16.0,8.0
+Nvidia,Quadro 2000,625.0,2600.0,480.0,62.0,2012.0,Nvidia Quadro 2000,nvidia quadro 2000,1.0,128.0,192.0,32.0,16.0
+Nvidia,Quadro 4000,475.0,2800.0,486.4,142.0,2012.0,Nvidia Quadro 4000,nvidia quadro 4000,2.0,256.0,256.0,32.0,32.0
+Nvidia,Quadro 5000,513.0,3000.0,722.304,152.0,2012.0,Nvidia Quadro 5000,nvidia quadro 5000,4.0,256.0,1536.0,128.0,32.0
+Nvidia,Quadro 6000,574.0,3000.0,1028.608,204.0,2012.0,Nvidia Quadro 6000,nvidia quadro 6000,6.0,384.0,448.0,56.0,48.0
+Nvidia,Quadro 7000,651.0,3696.0,1332.0,204.0,2012.0,Nvidia Quadro 7000,nvidia quadro 7000,6.0,384.0,512.0,64.0,48.0
+Nvidia,Quadro Plex 7000,574.0,3000.0,2.0,600.0,2011.0,Nvidia Quadro Plex 7000,nvidia quadro plex 7000,0.125,128.0,4.0,8.0,4.0
+Nvidia,Quadro 500M,700.0,1800.0,268.8,35.0,2012.0,Nvidia Quadro 500M,nvidia quadro 500m,1.0,64.0,192.0,16.0,8.0
+Nvidia,Quadro 2000M,550.0,1800.0,422.4,55.0,2012.0,Nvidia Quadro 2000M,nvidia quadro 2000m,2.0,128.0,384.0,32.0,16.0
+Nvidia,Quadro 3000M,450.0,2500.0,432.0,75.0,2012.0,Nvidia Quadro 3000M,nvidia quadro 3000m,2.0,256.0,576.0,48.0,32.0
+Nvidia,Quadro 4000M,475.0,2500.0,638.4,100.0,2012.0,Nvidia Quadro 4000M,nvidia quadro 4000m,4.0,256.0,960.0,80.0,32.0
+Nvidia,Quadro 5000M,405.0,2400.0,518.4,100.0,2012.0,Nvidia Quadro 5000M,nvidia quadro 5000m,2.0,256.0,320.0,40.0,32.0
+Nvidia,Quadro 5010M,450.0,2600.0,691.2,100.0,2012.0,Nvidia Quadro 5010M,nvidia quadro 5010m,1.0,64.0,192.0,16.0,8.0
+Nvidia,Quadro 410,706.0,1800.0,271.1,38.0,2012.0,Nvidia Quadro 410,nvidia quadro 410,0.5,64.0,192.0,16.0,8.0
+Nvidia,Quadro K600,876.0,891.0,336.4,41.0,2012.0,Nvidia Quadro K600,nvidia quadro k600,12.0,384.0,2880.0,240.0,48.0
+Nvidia,Quadro K2000,954.0,1000.0,732.7,51.0,2012.0,Nvidia Quadro K2000,nvidia quadro k2000,2.0,128.0,384.0,32.0,16.0
+Nvidia,Quadro K2000D,954.0,1000.0,732.7,51.0,2012.0,Nvidia Quadro K2000D,nvidia quadro k2000d,2.0,128.0,384.0,32.0,16.0
+Nvidia,Quadro K4000,810.5,1404.0,1245.0,80.0,2012.0,Nvidia Quadro K4000,nvidia quadro k4000,3.0,192.0,768.0,64.0,24.0
+Nvidia,Quadro K5000,706.0,1350.0,2169.0,122.0,2012.0,Nvidia Quadro K5000,nvidia quadro k5000,4.0,256.0,1536.0,128.0,32.0
+Nvidia,Quadro K6000,901.5,1502.0,5196.0,225.0,2012.0,Nvidia Quadro K6000,nvidia quadro k6000,12.0,384.0,2880.0,240.0,48.0
+Nvidia,Quadro K420,780.0,1800.0,299.52,41.0,2012.0,Nvidia Quadro K420,nvidia quadro k420,1.0,128.0,192.0,16.0,16.0
+Nvidia,Quadro K620,1000.0,900.0,768.0,45.0,2012.0,Nvidia Quadro K620,nvidia quadro k620,2.0,128.0,384.0,24.0,16.0
+Nvidia,Quadro K1200,954.0,1253.0,1083.0,45.0,2012.0,Nvidia Quadro K1200,nvidia quadro k1200,4.0,128.0,512.0,32.0,16.0
+Nvidia,Quadro K2200,1046.0,1253.0,1338.9,68.0,2012.0,Nvidia Quadro K2200,nvidia quadro k2200,4.0,128.0,640.0,40.0,16.0
+Nvidia,Quadro K4200,780.0,1350.0,2096.64,105.0,2012.0,Nvidia Quadro K4200,nvidia quadro k4200,4.0,256.0,1344.0,112.0,32.0
+Nvidia,Quadro K5200,650.0,1500.0,2995.2,150.0,2012.0,Nvidia Quadro K5200,nvidia quadro k5200,8.0,256.0,2304.0,192.0,48.0
+Nvidia,Quadro K500M,850.0,1600.0,326.4,35.0,2012.0,Nvidia Quadro K500M,nvidia quadro k500m,1.0,64.0,192.0,16.0,8.0
+Nvidia,Quadro K1000M,850.0,1800.0,326.4,45.0,2012.0,Nvidia Quadro K1000M,nvidia quadro k1000m,2.0,128.0,192.0,16.0,16.0
+Nvidia,Quadro K2000M,745.0,1800.0,572.16,55.0,2012.0,Nvidia Quadro K2000M,nvidia quadro k2000m,2.0,128.0,384.0,32.0,16.0
+Nvidia,Quadro K3000M,654.0,2800.0,753.41,75.0,2012.0,Nvidia Quadro K3000M,nvidia quadro k3000m,2.0,256.0,576.0,48.0,32.0
+Nvidia,Quadro K4000M,600.0,2800.0,1152.0,100.0,2012.0,Nvidia Quadro K4000M,nvidia quadro k4000m,4.0,256.0,960.0,80.0,32.0
+Nvidia,Quadro K5000M,706.0,3000.0,1897.73,100.0,2012.0,Nvidia Quadro K5000M,nvidia quadro k5000m,4.0,256.0,1344.0,112.0,32.0
+Nvidia,Quadro K510M,850.0,1200.0,326.4,30.0,2012.0,Nvidia Quadro K510M,nvidia quadro k510m,1.0,64.0,192.0,16.0,8.0
+Nvidia,Quadro K610M,980.0,1300.0,376.32,30.0,2012.0,Nvidia Quadro K610M,nvidia quadro k610m,1.0,64.0,192.0,16.0,8.0
+Nvidia,Quadro K1100M,716.0,1400.0,549.89,45.0,2012.0,Nvidia Quadro K1100M,nvidia quadro k1100m,2.0,128.0,384.0,32.0,16.0
+Nvidia,Quadro K2100M,654.0,1500.0,753.41,55.0,2012.0,Nvidia Quadro K2100M,nvidia quadro k2100m,2.0,128.0,576.0,48.0,16.0
+Nvidia,Quadro K3100M,680.0,800.0,1044.48,75.0,2012.0,Nvidia Quadro K3100M,nvidia quadro k3100m,4.0,256.0,768.0,64.0,32.0
+Nvidia,Quadro K4100M,706.0,800.0,1626.624,100.0,2012.0,Nvidia Quadro K4100M,nvidia quadro k4100m,4.0,256.0,1152.0,96.0,32.0
+Nvidia,Quadro K5100M,771.0,900.0,2368.51,100.0,2012.0,Nvidia Quadro K5100M,nvidia quadro k5100m,8.0,256.0,1536.0,128.0,32.0
+Nvidia,Quadro K2200M,1150.0,1253.0,1472.0,65.0,2012.0,Nvidia Quadro K2200M,nvidia quadro k2200m,2.0,128.0,640.0,40.0,16.0
+Nvidia,Quadro M2000,796.0,1653.0,1812.5,75.0,2012.0,Nvidia Quadro M2000,nvidia quadro m2000,4.0,128.0,768.0,48.0,32.0
+Nvidia,Quadro M4000,773.0,1503.0,2662.4,120.0,2012.0,Nvidia Quadro M4000,nvidia quadro m4000,8.0,256.0,1664.0,104.0,64.0
+Nvidia,Quadro M5000,861.0,1653.0,4300.8,150.0,2012.0,Nvidia Quadro M5000,nvidia quadro m5000,8.0,256.0,2048.0,128.0,64.0
+Nvidia,Quadro M6000,988.0,1653.0,6070.0,250.0,2012.0,Nvidia Quadro M6000,nvidia quadro m6000,12.0,384.0,3072.0,192.0,96.0
+Nvidia,Quadro M500M,1029.0,900.0,863.2,25.0,2012.0,Nvidia Quadro M500M,nvidia quadro m500m,2.0,64.0,384.0,16.0,8.0
+Nvidia,Quadro M600M,837.0,1253.0,672.8,30.0,2012.0,Nvidia Quadro M600M,nvidia quadro m600m,2.0,128.0,384.0,16.0,8.0
+Nvidia,Quadro M1000M,993.0,1253.0,1017.0,40.0,2012.0,Nvidia Quadro M1000M,nvidia quadro m1000m,2.0,128.0,512.0,32.0,16.0
+Nvidia,Quadro M2000M,1029.0,1253.0,1405.0,55.0,2012.0,Nvidia Quadro M2000M,nvidia quadro m2000m,4.0,128.0,640.0,40.0,16.0
+Nvidia,Quadro M3000M,1050.0,1253.0,2150.0,75.0,2012.0,Nvidia Quadro M3000M,nvidia quadro m3000m,4.0,256.0,1024.0,64.0,32.0
+Nvidia,Quadro M4000M,975.0,1253.0,2496.0,100.0,2012.0,Nvidia Quadro M4000M,nvidia quadro m4000m,4.0,256.0,1280.0,80.0,64.0
+Nvidia,Quadro M5000M,962.0,1253.0,2955.3,100.0,2012.0,Nvidia Quadro M5000M,nvidia quadro m5000m,8.0,256.0,1536.0,96.0,64.0
+Nvidia,Quadro M520 Mobile,965.0,5000.0,840.0,25.0,2012.0,Nvidia Quadro M520 Mobile,nvidia quadro m520 mobile,8.0,256.0,2048.0,128.0,64.0
+Nvidia,Quadro M620 Mobile,756.0,5012.0,1000.0,30.0,2012.0,Nvidia Quadro M620 Mobile,nvidia quadro m620 mobile,8.0,256.0,2048.0,128.0,64.0
+Nvidia,Quadro M1200 Mobile,991.0,5012.0,1400.0,45.0,2012.0,Nvidia Quadro M1200 Mobile,nvidia quadro m1200 mobile,8.0,256.0,2048.0,128.0,64.0
+Nvidia,Quadro M2200 Mobile,695.0,5508.0,2100.0,55.0,2012.0,Nvidia Quadro M2200 Mobile,nvidia quadro m2200 mobile,8.0,256.0,2048.0,128.0,64.0
+Nvidia,Quadro M5500 Mobile,861.0,6606.0,4669.0,150.0,2012.0,Nvidia Quadro M5500 Mobile,nvidia quadro m5500 mobile,8.0,256.0,2048.0,128.0,64.0
+Nvidia,Quadro P400,1228.0,1003.0,641.0,30.0,2012.0,Nvidia Quadro P400,nvidia quadro p400,2.0,256.0,1344.0,112.0,32.0
+Nvidia,Quadro P600,1329.0,1003.0,1195.0,40.0,2012.0,Nvidia Quadro P600,nvidia quadro p600,24.0,384.0,3840.0,240.0,96.0
+Nvidia,Quadro P620,1266.0,1003.0,1490.0,40.0,2012.0,Nvidia Quadro P620,nvidia quadro p620,2.0,128.0,512.0,32.0,16.0
+Nvidia,Quadro P1000,1266.0,1752.0,1894.0,47.0,2012.0,Nvidia Quadro P1000,nvidia quadro p1000,16.0,4096.0,3584.0,224.0,96.0
+Nvidia,Quadro P2000,1076.0,2002.0,3010.0,75.0,2012.0,Nvidia Quadro P2000,nvidia quadro p2000,1.0,128.0,192.0,32.0,16.0
+Nvidia,Quadro P2200,1000.0,1251.0,3822.0,75.0,2012.0,Nvidia Quadro P2200,nvidia quadro p2200,4.0,128.0,640.0,40.0,16.0
+Nvidia,Quadro P4000,1202.0,1901.0,5300.0,105.0,2012.0,Nvidia Quadro P4000,nvidia quadro p4000,2.0,256.0,256.0,32.0,32.0
+Nvidia,Quadro P5000,1607.0,1126.0,8873.0,180.0,2012.0,Nvidia Quadro P5000,nvidia quadro p5000,16.0,256.0,2560.0,160.0,64.0
+Nvidia,Quadro P6000,1506.0,1126.0,10882.0,250.0,2012.0,Nvidia Quadro P6000,nvidia quadro p6000,24.0,384.0,3840.0,240.0,96.0
+Nvidia,Quadro GP100,1304.0,703.0,10336.0,235.0,2012.0,Nvidia Quadro GP100,nvidia quadro gp100,16.0,4096.0,3584.0,224.0,96.0
+Nvidia,Quadro P500 Mobile,1455.0,1253.0,750.0,18.0,2012.0,Nvidia Quadro P500 Mobile,nvidia quadro p500 mobile,2.0,64.0,256.0,16.0,16.0
+Nvidia,Quadro P600 Mobile,1430.0,1252.0,1200.0,25.0,2012.0,Nvidia Quadro P600 Mobile,nvidia quadro p600 mobile,2.0,64.0,256.0,16.0,16.0
+Nvidia,Quadro P1000 Mobile,1493.0,1502.0,1600.0,40.0,2012.0,Nvidia Quadro P1000 Mobile,nvidia quadro p1000 mobile,2.0,64.0,256.0,16.0,16.0
+Nvidia,Quadro P2000 Mobile,1557.0,1502.0,2400.0,50.0,2012.0,Nvidia Quadro P2000 Mobile,nvidia quadro p2000 mobile,6.0,192.0,1792.0,112.0,64.0
+Nvidia,Quadro P3000 Mobile,1088.0,1752.0,3098.0,75.0,2012.0,Nvidia Quadro P3000 Mobile,nvidia quadro p3000 mobile,6.0,192.0,1792.0,112.0,64.0
+Nvidia,Quadro P4000 Mobile,1202.0,1500.0,4398.0,100.0,2012.0,Nvidia Quadro P4000 Mobile,nvidia quadro p4000 mobile,8.0,256.0,2304.0,144.0,64.0
+Nvidia,Quadro P5000 Mobile,1164.0,1500.0,6197.0,100.0,2012.0,Nvidia Quadro P5000 Mobile,nvidia quadro p5000 mobile,2.0,64.0,256.0,16.0,16.0
+Nvidia,Quadro P3200 Mobile,1328.0,1752.0,5530.0,75.0,2012.0,Nvidia Quadro P3200 Mobile,nvidia quadro p3200 mobile,6.0,192.0,1792.0,112.0,64.0
+Nvidia,Quadro P4200 Mobile,1418.0,1753.0,7345.0,100.0,2012.0,Nvidia Quadro P4200 Mobile,nvidia quadro p4200 mobile,8.0,256.0,2304.0,144.0,64.0
+Nvidia,Quadro P4200 Max-Q,1215.0,1753.0,6820.0,100.0,2012.0,Nvidia Quadro P4200 Max-Q,nvidia quadro p4200 max-q,8.0,256.0,2304.0,144.0,64.0
+Nvidia,Quadro P5200 Mobile,1582.0,1804.0,9006.0,100.0,2012.0,Nvidia Quadro P5200 Mobile,nvidia quadro p5200 mobile,16.0,256.0,2560.0,160.0,64.0
+Nvidia,Quadro P5200 Max-Q,1240.0,1804.0,7578.0,100.0,2012.0,Nvidia Quadro P5200 Max-Q,nvidia quadro p5200 max-q,16.0,256.0,2560.0,160.0,64.0
+Nvidia,Quadro GV100,1132.0,848.0,14.8,250.0,2012.0,Nvidia Quadro GV100,nvidia quadro gv100,32.0,4096.0,5120.0,320.0,128.0
+Nvidia,Quadro RTX 4000,1005.0,1625.0,7119.0,100.0,2012.0,Nvidia Quadro RTX 4000,nvidia quadro rtx 4000,8.0,256.0,2304.0,144.0,64.0
+Nvidia,Quadro RTX 5000,1620.0,1750.0,11150.0,125.0,2012.0,Nvidia Quadro RTX 5000,nvidia quadro rtx 5000,16.0,256.0,3072.0,192.0,64.0
+Nvidia,Quadro RTX 6000,1440.0,1750.0,16309.999999999998,100.0,2012.0,Nvidia Quadro RTX 6000,nvidia quadro rtx 6000,24.0,384.0,4608.0,288.0,96.0
+Nvidia,Quadro RTX 8000,1395.0,1750.0,16309.999999999998,100.0,2012.0,Nvidia Quadro RTX 8000,nvidia quadro rtx 8000,48.0,384.0,4608.0,288.0,96.0
+Nvidia,NVIDIA T400,420.0,10000.0,1090.0,30.0,2021.0,Nvidia NVIDIA T400,nvidia nvidia t400,2.0,64.0,384.0,24.0,16.0
+Nvidia,NVIDIA T600,735.0,10000.0,1.7,40.0,2012.0,Nvidia NVIDIA T600,nvidia nvidia t600,4.0,128.0,640.0,40.0,32.0
+Nvidia,NVIDIA T1000,1065.0,10000.0,2500.0,50.0,2021.0,Nvidia NVIDIA T1000,nvidia nvidia t1000,4.0,128.0,896.0,56.0,32.0
+Nvidia,Quadro T500 Mobile,1365.0,1600.0,5.591,25.0,2012.0,Nvidia Quadro T500 Mobile,nvidia quadro t500 mobile,4.0,128.0,1024.0,64.0,32.0
+Nvidia,Quadro T550 Mobile,1065.0,1600.0,6.82,23.0,2012.0,Nvidia Quadro T550 Mobile,nvidia quadro t550 mobile,4.0,128.0,1024.0,64.0,32.0
+Nvidia,Quadro T600 Mobile,780.0,1600.0,5.053,40.0,2012.0,Nvidia Quadro T600 Mobile,nvidia quadro t600 mobile,4.0,128.0,1024.0,64.0,32.0
+Nvidia,Quadro T1000 Mobile,1395.0,5666.5,5215.0,40.0,2019.0,Nvidia Quadro T1000 Mobile,nvidia quadro t1000 mobile,4.0,128.0,1024.0,64.0,32.0
+Nvidia,Quadro T1200 Mobile,1515.0,1600.0,7.311,18.0,2012.0,Nvidia Quadro T1200 Mobile,nvidia quadro t1200 mobile,4.0,128.0,1024.0,64.0,32.0
+Nvidia,Quadro T2000 Mobile,1575.0,5666.5,7311.0,60.0,2019.0,Nvidia Quadro T2000 Mobile,nvidia quadro t2000 mobile,4.0,128.0,1024.0,64.0,32.0
+Nvidia,Quadro T2000 Max-Q,1035.0,5666.5,5714.0,40.0,2019.0,Nvidia Quadro T2000 Max-Q,nvidia quadro t2000 max-q,4.0,128.0,1024.0,64.0,32.0
+Nvidia,Quadro RTX 3000 Mobile,945.0,5666.5,12720.0,60.0,2019.0,Nvidia Quadro RTX 3000 Mobile,nvidia quadro rtx 3000 mobile,24.0,384.0,4608.0,288.0,96.0
+Nvidia,Quadro RTX 3000 Max-Q,600.0,5666.5,11200.0,60.0,2019.0,Nvidia Quadro RTX 3000 Max-Q,nvidia quadro rtx 3000 max-q,6.0,192.0,1920.0,120.0,48.0
+Nvidia,Quadro RTX 4000 Mobile,1110.0,5666.5,15970.0,110.0,2019.0,Nvidia Quadro RTX 4000 Mobile,nvidia quadro rtx 4000 mobile,24.0,384.0,4608.0,288.0,96.0
+Nvidia,Quadro RTX 4000 Max-Q,780.0,5666.5,14130.0,80.0,2019.0,Nvidia Quadro RTX 4000 Max-Q,nvidia quadro rtx 4000 max-q,8.0,256.0,2304.0,144.0,64.0
+Nvidia,Quadro RTX 5000 Mobile,1035.0,5666.5,18980.0,110.0,2019.0,Nvidia Quadro RTX 5000 Mobile,nvidia quadro rtx 5000 mobile,24.0,384.0,4608.0,288.0,96.0
+Nvidia,Quadro RTX 5000 Max-Q,600.0,5666.5,16590.0,80.0,2019.0,Nvidia Quadro RTX 5000 Max-Q,nvidia quadro rtx 5000 max-q,16.0,256.0,3072.0,192.0,64.0
+Nvidia,Quadro RTX 6000 Mobile,1275.0,1600.0,26820.0,200.0,2012.0,Nvidia Quadro RTX 6000 Mobile,nvidia quadro rtx 6000 mobile,24.0,384.0,4608.0,288.0,96.0
+Nvidia,RTX A400,727.0,1500.0,2706.0,50.0,2012.0,Nvidia RTX A400,nvidia rtx a400,16.0,256.0,6144.0,192.0,96.0
+Nvidia,RTX A1000,727.0,1500.0,6737.0,50.0,2012.0,Nvidia RTX A1000,nvidia rtx a1000,48.0,384.0,10752.0,336.0,112.0
+Nvidia,RTX A2000,562.0,1500.0,7987.0,70.0,2012.0,Nvidia RTX A2000,nvidia rtx a2000,6.0,192.0,3328.0,104.0,48.0
+Nvidia,RTX A4000,735.0,1750.0,19170.0,140.0,2012.0,Nvidia RTX A4000,nvidia rtx a4000,16.0,256.0,6144.0,192.0,96.0
+Nvidia,RTX A4500,1050.0,2000.0,23660.0,200.0,2012.0,Nvidia RTX A4500,nvidia rtx a4500,20.0,320.0,7168.0,224.0,96.0
+Nvidia,RTX A5000,1170.0,2000.0,27770.0,230.0,2012.0,Nvidia RTX A5000,nvidia rtx a5000,24.0,384.0,8192.0,256.0,96.0
+Nvidia,RTX A5500,1080.0,2000.0,34100.0,230.0,2012.0,Nvidia RTX A5500,nvidia rtx a5500,24.0,384.0,10240.0,320.0,96.0
+Nvidia,RTX A6000,1410.0,2000.0,38710.0,300.0,2012.0,Nvidia RTX A6000,nvidia rtx a6000,48.0,384.0,10752.0,336.0,112.0
+Nvidia,RTX A500 Mobile,832.0,1600.0,6296.0,60.0,2012.0,Nvidia RTX A500 Mobile,nvidia rtx a500 mobile,4.0,64.0,2048.0,64.0,48.0
+Nvidia,RTX A1000 Mobile,630.0,1600.0,4669.0,60.0,2012.0,Nvidia RTX A1000 Mobile,nvidia rtx a1000 mobile,4.0,128.0,2048.0,64.0,48.0
+Nvidia,RTX A1000 Mobile 6 GB,652.0,1600.0,5837.0,95.0,2012.0,Nvidia RTX A1000 Mobile 6 GB,nvidia rtx a1000 mobile 6 gb,12.0,192.0,4096.0,128.0,64.0
+Nvidia,RTX A2000 Mobile,1215.0,1600.0,8637.0,95.0,2012.0,Nvidia RTX A2000 Mobile,nvidia rtx a2000 mobile,4.0,128.0,2560.0,80.0,48.0
+Nvidia,RTX A3000 Mobile,600.0,1600.0,10080.0,70.0,2012.0,Nvidia RTX A3000 Mobile,nvidia rtx a3000 mobile,6.0,192.0,4096.0,128.0,64.0
+Nvidia,RTX A3000 Mobile 12 GB,855.0,1600.0,11800.0,115.0,2012.0,Nvidia RTX A3000 Mobile 12 GB,nvidia rtx a3000 mobile 12 gb,12.0,192.0,4096.0,128.0,64.0
+Nvidia,RTX A4000 Mobile,1140.0,1600.0,17200.0,140.0,2012.0,Nvidia RTX A4000 Mobile,nvidia rtx a4000 mobile,8.0,256.0,5120.0,160.0,80.0
+Nvidia,RTX A4500 Mobile,930.0,1600.0,17660.0,140.0,2012.0,Nvidia RTX A4500 Mobile,nvidia rtx a4500 mobile,16.0,256.0,5888.0,184.0,96.0
+Nvidia,RTX A5000 Mobile,900.0,1600.0,19350.0,150.0,2012.0,Nvidia RTX A5000 Mobile,nvidia rtx a5000 mobile,16.0,256.0,6144.0,192.0,96.0
+Nvidia,RTX A5500 Mobile,975.0,1600.0,22270.0,165.0,2012.0,Nvidia RTX A5500 Mobile,nvidia rtx a5500 mobile,16.0,256.0,7424.0,232.0,96.0
+Nvidia,RTX 2000 Ada Generation,1620.0,2000.0,12000.0,70.0,2012.0,Nvidia RTX 2000 Ada Generation,nvidia rtx 2000 ada generation,2.0,128.0,384.0,32.0,16.0
+Nvidia,RTX 4000 SFF Ada Generation,720.0,1750.0,19230.0,70.0,2012.0,Nvidia RTX 4000 SFF Ada Generation,nvidia rtx 4000 sff ada generation,2.0,128.0,384.0,32.0,16.0
+Nvidia,RTX 4000 Ada Generation,1500.0,1750.0,26730.0,130.0,2012.0,Nvidia RTX 4000 Ada Generation,nvidia rtx 4000 ada generation,2.0,128.0,384.0,32.0,16.0
+Nvidia,RTX 4500 Ada Generation,2070.0,2250.0,39630.0,210.0,2012.0,Nvidia RTX 4500 Ada Generation,nvidia rtx 4500 ada generation,2.0,128.0,384.0,32.0,16.0
+Nvidia,RTX 5000 Ada Generation,1155.0,2250.0,65280.0,250.0,2012.0,Nvidia RTX 5000 Ada Generation,nvidia rtx 5000 ada generation,2.0,128.0,384.0,32.0,16.0
+Nvidia,RTX 5880 Ada Generation,975.0,2500.0,69270.0,285.0,2012.0,Nvidia RTX 5880 Ada Generation,nvidia rtx 5880 ada generation,2.0,128.0,384.0,32.0,16.0
+Nvidia,RTX 6000 Ada Generation,915.0,2500.0,91060.0,300.0,2012.0,Nvidia RTX 6000 Ada Generation,nvidia rtx 6000 ada generation,2.0,128.0,384.0,32.0,16.0
+Nvidia,RTX 500 Mobile Ada Generation,1485.0,1600.0,8294.0,35.0,2012.0,Nvidia RTX 500 Mobile Ada Generation,nvidia rtx 500 mobile ada generation,2.0,128.0,384.0,32.0,16.0
+Nvidia,RTX 1000 Mobile Ada Generation,1485.0,1600.0,10370.0,35.0,2012.0,Nvidia RTX 1000 Mobile Ada Generation,nvidia rtx 1000 mobile ada generation,2.0,128.0,384.0,32.0,16.0
+Nvidia,RTX 2000 Mobile Ada Generation,1635.0,1600.0,12990.0,35.0,2012.0,Nvidia RTX 2000 Mobile Ada Generation,nvidia rtx 2000 mobile ada generation,2.0,128.0,384.0,32.0,16.0
+Nvidia,RTX 3000 Mobile Ada Generation,1395.0,1600.0,15620.0,35.0,2012.0,Nvidia RTX 3000 Mobile Ada Generation,nvidia rtx 3000 mobile ada generation,2.0,128.0,384.0,32.0,16.0
+Nvidia,RTX 3500 Mobile Ada Generation,1110.0,1600.0,15820.0,60.0,2012.0,Nvidia RTX 3500 Mobile Ada Generation,nvidia rtx 3500 mobile ada generation,2.0,128.0,384.0,32.0,16.0
+Nvidia,RTX 4000 Mobile Ada Generation,1290.0,1600.0,24720.0,60.0,2012.0,Nvidia RTX 4000 Mobile Ada Generation,nvidia rtx 4000 mobile ada generation,2.0,128.0,384.0,32.0,16.0
+Nvidia,RTX 5000 Mobile Ada Generation,1425.0,1600.0,41150.0,60.0,2012.0,Nvidia RTX 5000 Mobile Ada Generation,nvidia rtx 5000 mobile ada generation,2.0,128.0,384.0,32.0,16.0
+Nvidia,RTX PRO 2000 Blackwell,982.0,1125.0,17030.0,70.0,2012.0,Nvidia RTX PRO 2000 Blackwell,nvidia rtx pro 2000 blackwell,2.0,128.0,384.0,32.0,16.0
+Nvidia,RTX PRO 4000 Blackwell,1590.0,1750.0,46900.0,140.0,2012.0,Nvidia RTX PRO 4000 Blackwell,nvidia rtx pro 4000 blackwell,2.0,128.0,384.0,32.0,16.0
+Nvidia,RTX PRO 4500 Blackwell,1590.0,1750.0,54940.0,200.0,2012.0,Nvidia RTX PRO 4500 Blackwell,nvidia rtx pro 4500 blackwell,2.0,128.0,384.0,32.0,16.0
+Nvidia,RTX PRO 5000 Blackwell,1590.0,1750.0,73690.0,300.0,2012.0,Nvidia RTX PRO 5000 Blackwell,nvidia rtx pro 5000 blackwell,2.0,128.0,384.0,32.0,16.0
+Nvidia,RTX PRO 6000 Blackwell Max-Q Workstation Edition,1590.0,1750.0,110.1,300.0,2012.0,Nvidia RTX PRO 6000 Blackwell Max-Q Workstation Edition,nvidia rtx pro 6000 blackwell max-q workstation edition,2.0,128.0,384.0,32.0,16.0
+Nvidia,RTX PRO 6000 Blackwell Workstation Edition,1590.0,1750.0,126.0,600.0,2012.0,Nvidia RTX PRO 6000 Blackwell Workstation Edition,nvidia rtx pro 6000 blackwell workstation edition,2.0,128.0,384.0,32.0,16.0
+Nvidia,RTX PRO 500 Blackwell Mobile,2235.0,1750.0,9032.0,35.0,2012.0,Nvidia RTX PRO 500 Blackwell Mobile,nvidia rtx pro 500 blackwell mobile,2.0,128.0,384.0,32.0,16.0
+Nvidia,RTX PRO 1000 Blackwell Mobile,2235.0,1750.0,12900.0,35.0,2012.0,Nvidia RTX PRO 1000 Blackwell Mobile,nvidia rtx pro 1000 blackwell mobile,2.0,128.0,384.0,32.0,16.0
+Nvidia,RTX PRO 2000 Blackwell Mobile,952.0,1750.0,9684.0,45.0,2012.0,Nvidia RTX PRO 2000 Blackwell Mobile,nvidia rtx pro 2000 blackwell mobile,2.0,128.0,384.0,32.0,16.0
+Nvidia,RTX PRO 3000 Blackwell Mobile,847.0,1750.0,17040.0,60.0,2012.0,Nvidia RTX PRO 3000 Blackwell Mobile,nvidia rtx pro 3000 blackwell mobile,2.0,128.0,384.0,32.0,16.0
+Nvidia,RTX PRO 4000 Blackwell Mobile,975.0,1750.0,23040.0,80.0,2012.0,Nvidia RTX PRO 4000 Blackwell Mobile,nvidia rtx pro 4000 blackwell mobile,2.0,128.0,384.0,32.0,16.0
+Nvidia,RTX PRO 5000 Blackwell Mobile,990.0,1750.0,31800.0,95.0,2012.0,Nvidia RTX PRO 5000 Blackwell Mobile,nvidia rtx pro 5000 blackwell mobile,2.0,128.0,384.0,32.0,16.0
+Nvidia,V100 GPU accelerator (mezzanine),1124.0,1333.0,119.2,300.0,2017.0,Nvidia V100 GPU accelerator (mezzanine),nvidia v100 gpu accelerator (mezzanine),2.75,128.0,768.0,48.0,28.0
+Nvidia,V100 GPU accelerator (PCIe card),1124.0,1333.0,112.2,250.0,2017.0,Nvidia V100 GPU accelerator (PCIe card),nvidia v100 gpu accelerator (pcie card),2.75,128.0,768.0,48.0,28.0
+Nvidia,V100 GPU accelerator (PCIe FHHL card),1410.0,3499.75,105.7,250.0,2018.0,Nvidia V100 GPU accelerator (PCIe FHHL card),nvidia v100 gpu accelerator (pcie fhhl card),8.0,256.0,2304.0,144.0,64.0
+Nvidia,T4 GPU accelerator (PCIe card),1410.0,3499.75,64800.0,70.0,2018.0,Nvidia T4 GPU accelerator (PCIe card),nvidia t4 gpu accelerator (pcie card),8.0,256.0,2304.0,144.0,64.0
+Nvidia,A2 GPU accelerator (PCIe card),1320.0,10000.0,18120.0,40.0,2021.0,Nvidia A2 GPU accelerator (PCIe card),nvidia a2 gpu accelerator (pcie card),7.0,160.0,2432.0,100.0,48.0
+Nvidia,A10 GPU accelerator (PCIe card),1320.0,10000.0,125.0,150.0,2021.0,Nvidia A10 GPU accelerator (PCIe card),nvidia a10 gpu accelerator (pcie card),7.0,160.0,2432.0,100.0,48.0
+Nvidia,A16 GPU accelerator (PCIe card),1320.0,10000.0,4000.0,250.0,2021.0,Nvidia A16 GPU accelerator (PCIe card),nvidia a16 gpu accelerator (pcie card),7.0,160.0,2432.0,100.0,48.0
+Nvidia,A30 GPU accelerator (PCIe card),1320.0,10000.0,165.1,165.0,2021.0,Nvidia A30 GPU accelerator (PCIe card),nvidia a30 gpu accelerator (pcie card),7.0,160.0,2432.0,100.0,48.0
+Nvidia,A40 GPU accelerator (PCIe card),1470.0,7833.25,149.7,300.0,2020.0,Nvidia A40 GPU accelerator (PCIe card),nvidia a40 gpu accelerator (pcie card),8.0,256.0,3072.0,172.0,64.0
+Nvidia,A100 GPU accelerator (PCIe card),780.0,1600.0,312.0,250.0,2012.0,Nvidia A100 GPU accelerator (PCIe card),nvidia a100 gpu accelerator (pcie card),2.0,128.0,384.0,32.0,16.0
+Nvidia,H100 GPU accelerator (PCIe card),780.0,1600.0,756.4,350.0,2012.0,Nvidia H100 GPU accelerator (PCIe card),nvidia h100 gpu accelerator (pcie card),2.0,128.0,384.0,32.0,16.0
+Nvidia,H100 GPU accelerator (SXM card),780.0,1600.0,989.4,700.0,2012.0,Nvidia H100 GPU accelerator (SXM card),nvidia h100 gpu accelerator (sxm card),2.0,128.0,384.0,32.0,16.0
+Nvidia,H200 GPU accelerator (PCIe card),780.0,1600.0,835.0,600.0,2012.0,Nvidia H200 GPU accelerator (PCIe card),nvidia h200 gpu accelerator (pcie card),2.0,128.0,384.0,32.0,16.0
+Nvidia,H200 GPU accelerator (SXM card),780.0,1600.0,989.0,700.0,2012.0,Nvidia H200 GPU accelerator (SXM card),nvidia h200 gpu accelerator (sxm card),2.0,128.0,384.0,32.0,16.0
+Nvidia,L40 GPU accelerator,1533.5,8033.25,362.1,300.0,2022.0,Nvidia L40 GPU accelerator,nvidia l40 gpu accelerator,12.0,256.0,5888.0,184.0,96.0
+Nvidia,L4 GPU accelerator,780.0,1600.0,121.0,72.0,2012.0,Nvidia L4 GPU accelerator,nvidia l4 gpu accelerator,2.0,128.0,384.0,32.0,16.0
+Nvidia,B100 GPU accelerator,780.0,1600.0,131.8,1000.0,2012.0,Nvidia B100 GPU accelerator,nvidia b100 gpu accelerator,2.0,128.0,384.0,32.0,16.0
+Nvidia,B200 GPU accelerator,780.0,1600.0,1191.2,1000.0,2012.0,Nvidia B200 GPU accelerator,nvidia b200 gpu accelerator,2.0,128.0,384.0,32.0,16.0
+Nvidia,B300 GPU accelerator,780.0,1600.0,1231.8,1400.0,2012.0,Nvidia B300 GPU accelerator,nvidia b300 gpu accelerator,2.0,128.0,384.0,32.0,16.0
+Nvidia,NX-SoC (Nintendo Switch),384.0,1333.0,393.2,51.5,2017.0,Nvidia NX-SoC (Nintendo Switch),nvidia nx-soc (nintendo switch),2.75,128.0,768.0,48.0,28.0
+Nvidia,Drake (Nintendo Switch 2),561.0,2133.0,3000.0,275.0,2025.0,Nvidia Drake (Nintendo Switch 2),nvidia drake (nintendo switch 2),10.0,256.0,5504.0,188.0,88.0
+AMD,Radeon HD 2350,525.0,775.0,42.0,20.0,2007.0,AMD Radeon HD 2350,amd radeon hd 2350,0.25,64.0,40.0,4.0,4.0
+AMD,Radeon HD 2400 PRO,525.0,775.0,42.0,20.0,2007.0,AMD Radeon HD 2400 PRO,amd radeon hd 2400 pro,0.25,64.0,40.0,4.0,4.0
+AMD,Radeon HD 2400 XT,650.0,775.0,52.0,25.0,2007.0,AMD Radeon HD 2400 XT,amd radeon hd 2400 xt,0.25,64.0,40.0,4.0,4.0
+AMD,Radeon HD 2600 PRO,600.0,775.0,144.0,35.0,2007.0,AMD Radeon HD 2600 PRO,amd radeon hd 2600 pro,0.25,128.0,120.0,8.0,4.0
+AMD,Radeon HD 2600 XT,800.0,775.0,192.0,45.0,2007.0,AMD Radeon HD 2600 XT,amd radeon hd 2600 xt,0.25,128.0,120.0,8.0,4.0
+AMD,Radeon HD 2900 GT,601.0,775.0,288.5,150.0,2007.0,AMD Radeon HD 2900 GT,amd radeon hd 2900 gt,0.25,256.0,240.0,12.0,12.0
+AMD,Radeon HD 2900 PRO,600.0,775.0,384.0,200.0,2007.0,AMD Radeon HD 2900 PRO,amd radeon hd 2900 pro,0.5,256.0,320.0,16.0,16.0
+AMD,Radeon HD 2900 XT,743.0,775.0,475.5,215.0,2007.0,AMD Radeon HD 2900 XT,amd radeon hd 2900 xt,0.5,512.0,320.0,16.0,16.0
+AMD,Radeon HD 3410,519.0,800.0,41.52,20.0,2009.0,AMD Radeon HD 3410,amd radeon hd 3410,0.25,64.0,40.0,4.0,4.0
+AMD,Radeon HD 3450,600.0,750.0,48.0,25.0,2008.0,AMD Radeon HD 3450,amd radeon hd 3450,0.25,64.0,40.0,4.0,4.0
+AMD,Radeon HD 3470,800.0,750.0,64.0,30.0,2008.0,AMD Radeon HD 3470,amd radeon hd 3470,0.25,64.0,40.0,4.0,4.0
+AMD,Radeon HD 3550,594.0,750.0,47.52,30.0,2008.0,AMD Radeon HD 3550,amd radeon hd 3550,0.5,64.0,40.0,4.0,4.0
+AMD,Radeon HD 3570,796.0,800.0,63.68,30.0,2010.0,AMD Radeon HD 3570,amd radeon hd 3570,0.5,64.0,40.0,4.0,4.0
+AMD,Radeon HD 3610,594.0,800.0,142.6,35.0,2009.0,AMD Radeon HD 3610,amd radeon hd 3610,0.25,128.0,120.0,8.0,4.0
+AMD,Radeon HD 3650,725.0,750.0,174.0,65.0,2008.0,AMD Radeon HD 3650,amd radeon hd 3650,0.25,128.0,120.0,8.0,4.0
+AMD,Radeon HD 3730,722.0,750.0,173.3,65.0,2008.0,AMD Radeon HD 3730,amd radeon hd 3730,0.5,128.0,120.0,8.0,4.0
+AMD,Radeon HD 3750,796.0,750.0,191.0,65.0,2008.0,AMD Radeon HD 3750,amd radeon hd 3750,0.5,128.0,120.0,8.0,4.0
+AMD,Radeon HD 3830,668.0,750.0,427.5,75.0,2008.0,AMD Radeon HD 3830,amd radeon hd 3830,0.25,128.0,320.0,16.0,16.0
+AMD,Radeon HD 3850,668.0,775.0,427.5,75.0,2007.0,AMD Radeon HD 3850,amd radeon hd 3850,0.5,256.0,320.0,16.0,16.0
+AMD,Radeon HD 3870,777.0,775.0,497.3,106.0,2007.0,AMD Radeon HD 3870,amd radeon hd 3870,0.5,256.0,320.0,16.0,16.0
+AMD,Radeon HD 3850 X2,668.0,750.0,428.2,140.0,2008.0,AMD Radeon HD 3850 X2,amd radeon hd 3850 x2,0.5,256.0,320.0,16.0,16.0
+AMD,Radeon HD 3870 X2,825.0,750.0,528.0,165.0,2008.0,AMD Radeon HD 3870 X2,amd radeon hd 3870 x2,0.5,256.0,320.0,16.0,16.0
+AMD,Radeon 3000 Graphics (760G Chipset),350.0,800.0,28.0,50.5,2009.0,AMD Radeon 3000 Graphics (760G Chipset),amd radeon 3000 graphics (760g chipset),1.0,128.0,96.0,16.0,4.0
+AMD,Radeon 3100 Graphics (780V Chipset),350.0,1600.0,28.0,60.0,2012.0,AMD Radeon 3100 Graphics (780V Chipset),amd radeon 3100 graphics (780v chipset),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 3200 Graphics (780G Chipset),500.0,1600.0,40.0,60.0,2012.0,AMD Radeon HD 3200 Graphics (780G Chipset),amd radeon hd 3200 graphics (780g chipset),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 3300 Graphics (790GX Chipset),700.0,750.0,56.0,65.0,2008.0,AMD Radeon HD 3300 Graphics (790GX Chipset),amd radeon hd 3300 graphics (790gx chipset),0.5,128.0,80.0,16.0,8.0
+AMD,All-in-Wonder HD 3650,725.0,1200.0,174.0,26.0,2008.0,AMD All-in-Wonder HD 3650,amd all-in-wonder hd 3650,0.5,128.0,120.0,8.0,4.0
+AMD,Radeon HD 4350,600.0,750.0,92.0,20.0,2008.0,AMD Radeon HD 4350,amd radeon hd 4350,0.5,64.0,80.0,8.0,4.0
+AMD,Radeon HD 4550,600.0,750.0,96.0,25.0,2008.0,AMD Radeon HD 4550,amd radeon hd 4550,0.25,64.0,80.0,8.0,4.0
+AMD,Radeon HD 4570,650.0,750.0,104.0,25.0,2008.0,AMD Radeon HD 4570,amd radeon hd 4570,1.0,64.0,80.0,8.0,4.0
+AMD,Radeon HD 4580,796.0,3000.0,191.0,65.0,2011.0,AMD Radeon HD 4580,amd radeon hd 4580,0.25,64.0,40.0,4.0,4.0
+AMD,Radeon HD 4650,600.0,750.0,384.0,48.0,2008.0,AMD Radeon HD 4650,amd radeon hd 4650,0.25,128.0,320.0,32.0,8.0
+AMD,Radeon HD 4670,750.0,750.0,480.0,59.0,2008.0,AMD Radeon HD 4670,amd radeon hd 4670,0.5,128.0,320.0,32.0,8.0
+AMD,Radeon HD 4730,700.0,800.0,896.0,110.0,2009.0,AMD Radeon HD 4730,amd radeon hd 4730,0.25,64.0,40.0,4.0,4.0
+AMD,Radeon HD 4750,730.0,800.0,934.4,80.0,2009.0,AMD Radeon HD 4750,amd radeon hd 4750,0.25,64.0,40.0,4.0,4.0
+AMD,Radeon HD 4770,750.0,800.0,960.0,80.0,2009.0,AMD Radeon HD 4770,amd radeon hd 4770,0.25,64.0,40.0,4.0,4.0
+AMD,Radeon HD 4810,625.0,800.0,800.0,95.0,2009.0,AMD Radeon HD 4810,amd radeon hd 4810,1.0,128.0,320.0,32.0,8.0
+AMD,Radeon HD 4830,575.0,750.0,736.0,95.0,2008.0,AMD Radeon HD 4830,amd radeon hd 4830,0.5,256.0,640.0,32.0,16.0
+AMD,Radeon HD 4850,625.0,750.0,1000.0,110.0,2008.0,AMD Radeon HD 4850,amd radeon hd 4850,0.5,256.0,800.0,40.0,16.0
+AMD,Radeon HD 4860,700.0,800.0,896.0,130.0,2009.0,AMD Radeon HD 4860,amd radeon hd 4860,0.25,128.0,320.0,32.0,8.0
+AMD,Radeon HD 4870,750.0,750.0,1200.0,150.0,2008.0,AMD Radeon HD 4870,amd radeon hd 4870,0.5,256.0,800.0,40.0,16.0
+AMD,Radeon HD 4890,850.0,800.0,1360.0,190.0,2009.0,AMD Radeon HD 4890,amd radeon hd 4890,0.5,256.0,640.0,32.0,16.0
+AMD,Radeon HD 4850 X2,625.0,750.0,2000.0,250.0,2008.0,AMD Radeon HD 4850 X2,amd radeon hd 4850 x2,0.5,256.0,800.0,40.0,16.0
+AMD,Radeon HD 4870 X2,750.0,750.0,2400.0,286.0,2008.0,AMD Radeon HD 4870 X2,amd radeon hd 4870 x2,1.0,256.0,800.0,40.0,16.0
+AMD,Radeon HD 4200 Graphics (785G Chipset),591.5,800.0,40.0,50.5,2009.0,AMD Radeon HD 4200 Graphics (785G Chipset),amd radeon hd 4200 graphics (785g chipset),1.0,128.0,96.0,16.0,4.0
+AMD,Radeon HD 4250 Graphics (880G Chipset),650.0,800.0,44.8,31.0,2010.0,AMD Radeon HD 4250 Graphics (880G Chipset),amd radeon hd 4250 graphics (880g chipset),1.0,128.0,144.0,20.0,8.0
+AMD,Radeon HD 4290 Graphics (890GX Chipset),650.0,800.0,56.0,31.0,2010.0,AMD Radeon HD 4290 Graphics (890GX Chipset),amd radeon hd 4290 graphics (890gx chipset),1.0,128.0,144.0,20.0,8.0
+AMD,Radeon HD 5450,650.0,800.0,104.0,6.4,2010.0,AMD Radeon HD 5450,amd radeon hd 5450,0.5,64.0,80.0,8.0,4.0
+AMD,Radeon HD 5550,550.0,800.0,352.0,10.0,2010.0,AMD Radeon HD 5550,amd radeon hd 5550,0.5,128.0,320.0,16.0,8.0
+AMD,Radeon HD 5570,650.0,800.0,520.0,10.0,2010.0,AMD Radeon HD 5570,amd radeon hd 5570,1.0,128.0,400.0,20.0,8.0
+AMD,Radeon HD 5610,650.0,3000.0,520.0,75.0,2011.0,AMD Radeon HD 5610,amd radeon hd 5610,1.0,128.0,400.0,20.0,8.0
+AMD,Radeon HD 5670,775.0,800.0,620.0,15.0,2010.0,AMD Radeon HD 5670,amd radeon hd 5670,1.0,64.0,80.0,8.0,4.0
+AMD,Radeon HD 5750,700.0,800.0,1008.0,16.0,2009.0,AMD Radeon HD 5750,amd radeon hd 5750,0.5,64.0,40.0,4.0,4.0
+AMD,Radeon HD 5770,850.0,800.0,1360.0,18.0,2009.0,AMD Radeon HD 5770,amd radeon hd 5770,1.0,64.0,80.0,8.0,4.0
+AMD,Radeon HD 5830,800.0,800.0,1792.0,25.0,2010.0,AMD Radeon HD 5830,amd radeon hd 5830,1.0,256.0,1120.0,56.0,16.0
+AMD,Radeon HD 5850,725.0,800.0,2088.0,27.0,2009.0,AMD Radeon HD 5850,amd radeon hd 5850,0.5,256.0,320.0,16.0,16.0
+AMD,Radeon HD 5870,850.0,800.0,2720.0,27.0,2009.0,AMD Radeon HD 5870,amd radeon hd 5870,0.5,256.0,320.0,16.0,16.0
+AMD,Radeon HD 5870 Eyefinity Edition[c],850.0,800.0,2720.0,27.0,2010.0,AMD Radeon HD 5870 Eyefinity Edition[c],amd radeon hd 5870 eyefinity edition[c],2.0,256.0,1600.0,80.0,32.0
+AMD,Radeon HD 5970,725.0,800.0,4640.0,51.0,2009.0,AMD Radeon HD 5970,amd radeon hd 5970,1.0,64.0,80.0,8.0,4.0
+AMD,Radeon HD 6350 (Cedar),780.0,1600.0,104.0,6.4,2012.0,AMD Radeon HD 6350 (Cedar),amd radeon hd 6350 (cedar),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 6450 (Caicos),780.0,1600.0,200.0,9.0,2012.0,AMD Radeon HD 6450 (Caicos),amd radeon hd 6450 (caicos),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 6570 (Turks Pro),780.0,1600.0,624.0,10.0,2012.0,AMD Radeon HD 6570 (Turks Pro),amd radeon hd 6570 (turks pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 6670 (Turks XT),780.0,1600.0,768.0,12.0,2012.0,AMD Radeon HD 6670 (Turks XT),amd radeon hd 6670 (turks xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 6750 (Juniper Pro),780.0,1600.0,1008.0,16.0,2012.0,AMD Radeon HD 6750 (Juniper Pro),amd radeon hd 6750 (juniper pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 6770 (Juniper XT),780.0,1600.0,1360.0,18.0,2012.0,AMD Radeon HD 6770 (Juniper XT),amd radeon hd 6770 (juniper xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 6790 (Barts LE),780.0,1600.0,1344.0,19.0,2012.0,AMD Radeon HD 6790 (Barts LE),amd radeon hd 6790 (barts le),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 6850 (Barts Pro),780.0,1600.0,1488.0,19.0,2012.0,AMD Radeon HD 6850 (Barts Pro),amd radeon hd 6850 (barts pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 6870 (Barts XT),780.0,1600.0,2016.0,19.0,2012.0,AMD Radeon HD 6870 (Barts XT),amd radeon hd 6870 (barts xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 6930 (Cayman CE),780.0,1600.0,1920.0,18.0,2012.0,AMD Radeon HD 6930 (Cayman CE),amd radeon hd 6930 (cayman ce),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 6950 (Cayman Pro),780.0,1600.0,2253.0,20.0,2012.0,AMD Radeon HD 6950 (Cayman Pro),amd radeon hd 6950 (cayman pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 6970 (Cayman XT),780.0,1600.0,2703.0,20.0,2012.0,AMD Radeon HD 6970 (Cayman XT),amd radeon hd 6970 (cayman xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 6990 (Antilles XT),780.0,1600.0,5099.0,37.0,2012.0,AMD Radeon HD 6990 (Antilles XT),amd radeon hd 6990 (antilles xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 6370D,443.0,3000.0,142.0,75.0,2011.0,AMD Radeon HD 6370D,amd radeon hd 6370d,1.0,64.0,80.0,8.0,4.0
+AMD,Radeon HD 6410D,443.0,3000.0,142.0,75.0,2011.0,AMD Radeon HD 6410D,amd radeon hd 6410d,1.0,128.0,320.0,32.0,8.0
+AMD,Radeon HD 6530D,443.0,3000.0,284.0,75.0,2011.0,AMD Radeon HD 6530D,amd radeon hd 6530d,1.0,128.0,400.0,20.0,8.0
+AMD,Radeon HD 6550D,600.0,3000.0,480.0,75.0,2011.0,AMD Radeon HD 6550D,amd radeon hd 6550d,1.0,128.0,400.0,20.0,8.0
+AMD,Radeon HD 7350 (Cedar),780.0,1600.0,104.0,6.4,2012.0,AMD Radeon HD 7350 (Cedar),amd radeon hd 7350 (cedar),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7450 (Caicos),780.0,1600.0,200.0,9.0,2012.0,AMD Radeon HD 7450 (Caicos),amd radeon hd 7450 (caicos),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7470 (Caicos),780.0,1600.0,200.0,9.0,2012.0,AMD Radeon HD 7470 (Caicos),amd radeon hd 7470 (caicos),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7510 (Turks LE),875.0,1546.6,416.0,47.0,2013.0,AMD Radeon HD 7510 (Turks LE),amd radeon hd 7510 (turks le),2.0,256.0,768.0,64.0,24.0
+AMD,Radeon HD 7570 (Turks Pro-L),780.0,1600.0,624.0,10.0,2012.0,AMD Radeon HD 7570 (Turks Pro-L),amd radeon hd 7570 (turks pro-l),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7670 (Turks XT),780.0,1600.0,768.0,12.0,2012.0,AMD Radeon HD 7670 (Turks XT),amd radeon hd 7670 (turks xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7730 (Cape Verde LE),875.0,1546.6,614.4,10.0,2013.0,AMD Radeon HD 7730 (Cape Verde LE),amd radeon hd 7730 (cape verde le),2.0,256.0,768.0,64.0,24.0
+AMD,Radeon HD 7750 (Cape Verde Pro),780.0,1600.0,819.2,10.0,2012.0,AMD Radeon HD 7750 (Cape Verde Pro),amd radeon hd 7750 (cape verde pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7770 GHz Edition (Cape Verde XT),780.0,1600.0,1280.0,10.0,2012.0,AMD Radeon HD 7770 GHz Edition (Cape Verde XT),amd radeon hd 7770 ghz edition (cape verde xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7790 (Bonaire XT),875.0,1546.6,1792.0,10.0,2013.0,AMD Radeon HD 7790 (Bonaire XT),amd radeon hd 7790 (bonaire xt),2.0,256.0,768.0,64.0,24.0
+AMD,Radeon HD 7850 (Pitcairn Pro),780.0,1600.0,1761.28,10.0,2012.0,AMD Radeon HD 7850 (Pitcairn Pro),amd radeon hd 7850 (pitcairn pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7870 GHz Edition (Pitcairn XT),780.0,1600.0,2560.0,10.0,2012.0,AMD Radeon HD 7870 GHz Edition (Pitcairn XT),amd radeon hd 7870 ghz edition (pitcairn xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7870 XT (Tahiti LE),780.0,1600.0,2841.6,15.0,2012.0,AMD Radeon HD 7870 XT (Tahiti LE),amd radeon hd 7870 xt (tahiti le),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7950 (Tahiti Pro),780.0,1600.0,2867.2,15.0,2012.0,AMD Radeon HD 7950 (Tahiti Pro),amd radeon hd 7950 (tahiti pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7950 Boost (Tahiti Pro2),780.0,1600.0,3046.4,15.0,2012.0,AMD Radeon HD 7950 Boost (Tahiti Pro2),amd radeon hd 7950 boost (tahiti pro2),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7970 (Tahiti XT),725.0,3000.0,3788.8,15.0,2011.0,AMD Radeon HD 7970 (Tahiti XT),amd radeon hd 7970 (tahiti xt),1.0,128.0,288.0,24.0,16.0
+AMD,Radeon HD 7970 GHz Edition (Tahiti XT2),780.0,1600.0,4096.0,15.0,2012.0,AMD Radeon HD 7970 GHz Edition (Tahiti XT2),amd radeon hd 7970 ghz edition (tahiti xt2),3.0,384.0,2048.0,128.0,32.0
+AMD,Radeon HD 7990 (New Zealand),875.0,1546.6,7782.4,15.0,2013.0,AMD Radeon HD 7990 (New Zealand),amd radeon hd 7990 (new zealand),2.0,256.0,768.0,64.0,24.0
+AMD,Radeon HD 7310,500.0,1600.0,80.0,18.0,2012.0,AMD Radeon HD 7310,amd radeon hd 7310,0.5,128.0,120.0,8.0,4.0
+AMD,Radeon HD 7340,523.0,1600.0,83.6,18.0,2012.0,AMD Radeon HD 7340,amd radeon hd 7340,0.25,64.0,40.0,4.0,4.0
+AMD,Radeon HD 7480D,723.0,1600.0,185.0,65.0,2012.0,AMD Radeon HD 7480D,amd radeon hd 7480d,0.5,256.0,640.0,32.0,16.0
+AMD,Radeon HD 7540D,760.0,1600.0,292.0,65.0,2012.0,AMD Radeon HD 7540D,amd radeon hd 7540d,0.5,128.0,120.0,8.0,4.0
+AMD,Radeon HD 7560D,760.0,1600.0,389.0,65.0,2012.0,AMD Radeon HD 7560D,amd radeon hd 7560d,0.5,128.0,120.0,8.0,4.0
+AMD,Radeon HD 7660D,760.0,1600.0,584.0,65.0,2012.0,AMD Radeon HD 7660D,amd radeon hd 7660d,1.0,128.0,400.0,20.0,8.0
+AMD,Radeon HD 8350 (Cedar),875.0,1546.6,104.0,6.4,2013.0,AMD Radeon HD 8350 (Cedar),amd radeon hd 8350 (cedar),2.0,256.0,768.0,64.0,24.0
+AMD,Radeon HD 8450 (Caicos),875.0,1546.6,200.0,9.0,2013.0,AMD Radeon HD 8450 (Caicos),amd radeon hd 8450 (caicos),2.0,256.0,768.0,64.0,24.0
+AMD,Radeon HD 8470 (Caicos),875.0,1546.6,240.0,9.0,2013.0,AMD Radeon HD 8470 (Caicos),amd radeon hd 8470 (caicos),2.0,256.0,768.0,64.0,24.0
+AMD,Radeon HD 8490 (Caicos),875.0,1546.6,280.0,9.0,2013.0,AMD Radeon HD 8490 (Caicos),amd radeon hd 8490 (caicos),2.0,256.0,768.0,64.0,24.0
+AMD,Radeon HD 8570 (Oland),875.0,1546.6,560.0,12.0,2013.0,AMD Radeon HD 8570 (Oland),amd radeon hd 8570 (oland),2.0,256.0,768.0,64.0,24.0
+AMD,Radeon HD 8670 (Oland),875.0,1546.6,768.0,16.0,2013.0,AMD Radeon HD 8670 (Oland),amd radeon hd 8670 (oland),2.0,256.0,768.0,64.0,24.0
+AMD,Radeon HD 8730 (Cape Verde LE),875.0,1546.6,614.4,10.0,2013.0,AMD Radeon HD 8730 (Cape Verde LE),amd radeon hd 8730 (cape verde le),2.0,256.0,768.0,64.0,24.0
+AMD,Radeon HD 8760 (Cape Verde XT),875.0,1546.6,1280.0,16.0,2013.0,AMD Radeon HD 8760 (Cape Verde XT),amd radeon hd 8760 (cape verde xt),2.0,256.0,768.0,64.0,24.0
+AMD,Radeon HD 8770 (Bonaire XT),875.0,1546.6,1792.0,10.0,2013.0,AMD Radeon HD 8770 (Bonaire XT),amd radeon hd 8770 (bonaire xt),2.0,256.0,768.0,64.0,24.0
+AMD,Radeon HD 8870 (Pitcairn XT),875.0,1546.6,2560.0,15.0,2013.0,AMD Radeon HD 8870 (Pitcairn XT),amd radeon hd 8870 (pitcairn xt),2.0,256.0,768.0,64.0,24.0
+AMD,Radeon HD 8950 (Tahiti Pro),875.0,1546.6,3046.4,15.0,2013.0,AMD Radeon HD 8950 (Tahiti Pro),amd radeon hd 8950 (tahiti pro),2.0,256.0,768.0,64.0,24.0
+AMD,Radeon HD 8970 (Tahiti XT2),875.0,1546.6,4096.0,15.0,2013.0,AMD Radeon HD 8970 (Tahiti XT2),amd radeon hd 8970 (tahiti xt2),2.0,256.0,768.0,64.0,24.0
+AMD,Radeon HD 8990 (Malta),875.0,1546.6,7782.0,15.0,2013.0,AMD Radeon HD 8990 (Malta),amd radeon hd 8990 (malta),2.0,256.0,768.0,64.0,24.0
+AMD,Radeon R5 220 (Caicos Pro),780.0,1600.0,200.0,60.0,2012.0,AMD Radeon R5 220 (Caicos Pro),amd radeon r5 220 (caicos pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R5 230 (Caicos Pro),780.0,1600.0,200.0,60.0,2012.0,AMD Radeon R5 230 (Caicos Pro),amd radeon r5 230 (caicos pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R5 235 (Caicos XT),780.0,1600.0,248.0,60.0,2012.0,AMD Radeon R5 235 (Caicos XT),amd radeon r5 235 (caicos xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R5 235X (Caicos XT),780.0,1600.0,280.0,60.0,2012.0,AMD Radeon R5 235X (Caicos XT),amd radeon r5 235x (caicos xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R5 240 (Oland),780.0,1600.0,560.6,60.0,2012.0,AMD Radeon R5 240 (Oland),amd radeon r5 240 (oland),2.0,128.0,320.0,20.0,8.0
+AMD,Radeon R7 240 (Oland Pro),780.0,1600.0,467.2,60.0,2012.0,AMD Radeon R7 240 (Oland Pro),amd radeon r7 240 (oland pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R7 250 (Oland XT),780.0,1600.0,768.0,60.0,2012.0,AMD Radeon R7 250 (Oland XT),amd radeon r7 250 (oland xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R7 250E (Cape Verde Pro),780.0,1600.0,819.2,60.0,2012.0,AMD Radeon R7 250E (Cape Verde Pro),amd radeon r7 250e (cape verde pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R7 250X (Cape Verde XT),780.0,1600.0,1280.0,60.0,2012.0,AMD Radeon R7 250X (Cape Verde XT),amd radeon r7 250x (cape verde xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R7 260 (Bonaire),780.0,1600.0,1536.0,60.0,2012.0,AMD Radeon R7 260 (Bonaire),amd radeon r7 260 (bonaire),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R7 260X (Bonaire XTX),780.0,1600.0,1971.2,60.0,2012.0,AMD Radeon R7 260X (Bonaire XTX),amd radeon r7 260x (bonaire xtx),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R7 265 (Pitcairn Pro),780.0,1600.0,1843.2,60.0,2012.0,AMD Radeon R7 265 (Pitcairn Pro),amd radeon r7 265 (pitcairn pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R9 270 (Pitcairn XT),780.0,1600.0,2304.0,60.0,2012.0,AMD Radeon R9 270 (Pitcairn XT),amd radeon r9 270 (pitcairn xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R9 270X (Pitcairn XT),780.0,1600.0,2560.0,60.0,2012.0,AMD Radeon R9 270X (Pitcairn XT),amd radeon r9 270x (pitcairn xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R9 280 (Tahiti Pro),780.0,1600.0,2964.0,60.0,2012.0,AMD Radeon R9 280 (Tahiti Pro),amd radeon r9 280 (tahiti pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R9 280X (Tahiti XTL),780.0,1600.0,3481.6,60.0,2012.0,AMD Radeon R9 280X (Tahiti XTL),amd radeon r9 280x (tahiti xtl),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R9 285 (Tonga Pro),780.0,1600.0,3290.0,60.0,2012.0,AMD Radeon R9 285 (Tonga Pro),amd radeon r9 285 (tonga pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R9 285X (Tonga XT),780.0,1600.0,4104.0,60.0,2012.0,AMD Radeon R9 285X (Tonga XT),amd radeon r9 285x (tonga xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R9 290 (Hawaii Pro),780.0,1600.0,4848.6,60.0,2012.0,AMD Radeon R9 290 (Hawaii Pro),amd radeon r9 290 (hawaii pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R9 290X (Hawaii XT),780.0,1600.0,5632.0,60.0,2012.0,AMD Radeon R9 290X (Hawaii XT),amd radeon r9 290x (hawaii xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R9 295X2 (Vesuvius),780.0,1600.0,11466.75,60.0,2012.0,AMD Radeon R9 295X2 (Vesuvius),amd radeon r9 295x2 (vesuvius),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R5 330 (Oland Pro),780.0,1600.0,547.2,60.0,2012.0,AMD Radeon R5 330 (Oland Pro),amd radeon r5 330 (oland pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R5 340 (Oland XT),780.0,1600.0,633.6,60.0,2012.0,AMD Radeon R5 340 (Oland XT),amd radeon r5 340 (oland xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R7 340 (Oland XT),780.0,1600.0,560.6,60.0,2012.0,AMD Radeon R7 340 (Oland XT),amd radeon r7 340 (oland xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R5 340X (Oland XT),780.0,1600.0,806.0,60.0,2012.0,AMD Radeon R5 340X (Oland XT),amd radeon r5 340x (oland xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R7 350 (Oland XT),780.0,1600.0,768.0,60.0,2012.0,AMD Radeon R7 350 (Oland XT),amd radeon r7 350 (oland xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R7 350 (Cape Verde XTL),780.0,1600.0,947.2,60.0,2012.0,AMD Radeon R7 350 (Cape Verde XTL),amd radeon r7 350 (cape verde xtl),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R7 350X (Oland XT),780.0,1600.0,806.0,60.0,2012.0,AMD Radeon R7 350X (Oland XT),amd radeon r7 350x (oland xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R7 360 (Bonaire Pro),780.0,1600.0,1612.8,60.0,2012.0,AMD Radeon R7 360 (Bonaire Pro),amd radeon r7 360 (bonaire pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R9 360 (Bonaire Pro),780.0,1600.0,1536.0,60.0,2012.0,AMD Radeon R9 360 (Bonaire Pro),amd radeon r9 360 (bonaire pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R7 370 (Pitcairn Pro),780.0,1600.0,1996.8,60.0,2012.0,AMD Radeon R7 370 (Pitcairn Pro),amd radeon r7 370 (pitcairn pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R9 370 (Pitcairn Pro),780.0,1600.0,1945.6,60.0,2012.0,AMD Radeon R9 370 (Pitcairn Pro),amd radeon r9 370 (pitcairn pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R9 370X (Pitcairn XT),780.0,1600.0,2560.0,60.0,2012.0,AMD Radeon R9 370X (Pitcairn XT),amd radeon r9 370x (pitcairn xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R9 380 (Tonga Pro),780.0,1600.0,3290.0,60.0,2012.0,AMD Radeon R9 380 (Tonga Pro),amd radeon r9 380 (tonga pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R9 380X (Tonga XT),780.0,1600.0,3973.1,60.0,2012.0,AMD Radeon R9 380X (Tonga XT),amd radeon r9 380x (tonga xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R9 390 (Grenada Pro),780.0,1600.0,5120.0,60.0,2012.0,AMD Radeon R9 390 (Grenada Pro),amd radeon r9 390 (grenada pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R9 390X (Grenada XT),780.0,1600.0,5913.6,60.0,2012.0,AMD Radeon R9 390X (Grenada XT),amd radeon r9 390x (grenada xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R9 Fury (Fiji Pro),780.0,1600.0,7168.0,60.0,2012.0,AMD Radeon R9 Fury (Fiji Pro),amd radeon r9 fury (fiji pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R9 Nano (Fiji XT),780.0,1600.0,8192.0,60.0,2012.0,AMD Radeon R9 Nano (Fiji XT),amd radeon r9 nano (fiji xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R9 Fury X (Fiji XT),780.0,1600.0,8601.6,60.0,2012.0,AMD Radeon R9 Fury X (Fiji XT),amd radeon r9 fury x (fiji xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro Duo (Fiji XT),780.0,1600.0,16384.0,60.0,2012.0,AMD Radeon Pro Duo (Fiji XT),amd radeon pro duo (fiji xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R5 430 (Oland Pro),780.0,1600.0,560.0,60.0,2012.0,AMD Radeon R5 430 (Oland Pro),amd radeon r5 430 (oland pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R5 435 (Oland),780.0,1600.0,659.0,60.0,2012.0,AMD Radeon R5 435 (Oland),amd radeon r5 435 (oland),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R7 430 (Oland Pro),780.0,1600.0,560.0,60.0,2012.0,AMD Radeon R7 430 (Oland Pro),amd radeon r7 430 (oland pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R7 435 (Oland),780.0,1600.0,589.0,60.0,2012.0,AMD Radeon R7 435 (Oland),amd radeon r7 435 (oland),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon R7 450 (Cape Verde Pro),780.0,1600.0,1075.0,60.0,2012.0,AMD Radeon R7 450 (Cape Verde Pro),amd radeon r7 450 (cape verde pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 455 (Bonaire Pro),780.0,1600.0,1613.0,60.0,2012.0,AMD Radeon RX 455 (Bonaire Pro),amd radeon rx 455 (bonaire pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 460 (Baffin),780.0,1600.0,1953.0,60.0,2012.0,AMD Radeon RX 460 (Baffin),amd radeon rx 460 (baffin),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 470D (Ellesmere),780.0,1600.0,3319.0,60.0,2012.0,AMD Radeon RX 470D (Ellesmere),amd radeon rx 470d (ellesmere),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 470 (Ellesmere Pro),780.0,1600.0,3793.0,60.0,2012.0,AMD Radeon RX 470 (Ellesmere Pro),amd radeon rx 470 (ellesmere pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 480 (Ellesmere XT),780.0,1600.0,5161.0,60.0,2012.0,AMD Radeon RX 480 (Ellesmere XT),amd radeon rx 480 (ellesmere xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon 520 (Banks)[f],780.0,1600.0,659.2,60.0,2012.0,AMD Radeon 520 (Banks)[f],amd radeon 520 (banks)[f],2.0,128.0,384.0,32.0,16.0
+AMD,Radeon 530 (Weston)[f],780.0,1600.0,655.36,60.0,2012.0,AMD Radeon 530 (Weston)[f],amd radeon 530 (weston)[f],2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 540 (Polaris 12),780.0,1600.0,1150.976,60.0,2012.0,AMD Radeon RX 540 (Polaris 12),amd radeon rx 540 (polaris 12),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 550 (Polaris 12),780.0,1600.0,1126.4,60.0,2012.0,AMD Radeon RX 550 (Polaris 12),amd radeon rx 550 (polaris 12),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 550 640SP (Polaris 11),780.0,1600.0,1304.32,60.0,2012.0,AMD Radeon RX 550 640SP (Polaris 11),amd radeon rx 550 640sp (polaris 11),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 550X (Polaris 12),780.0,1600.0,1126.4,60.0,2012.0,AMD Radeon RX 550X (Polaris 12),amd radeon rx 550x (polaris 12),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 550X 640SP (Polaris 11),780.0,1600.0,1304.32,60.0,2012.0,AMD Radeon RX 550X 640SP (Polaris 11),amd radeon rx 550x 640sp (polaris 11),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 560D (Polaris 21),780.0,1600.0,1953.0,60.0,2012.0,AMD Radeon RX 560D (Polaris 21),amd radeon rx 560d (polaris 21),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 560[h] (Polaris 21),780.0,1600.0,1953.0,60.0,2012.0,AMD Radeon RX 560[h] (Polaris 21),amd radeon rx 560[h] (polaris 21),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 560 XT (Polaris 10/20),780.0,1600.0,3487.0,60.0,2012.0,AMD Radeon RX 560 XT (Polaris 10/20),amd radeon rx 560 xt (polaris 10/20),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 570 (Polaris 20),780.0,1600.0,4784.0,60.0,2012.0,AMD Radeon RX 570 (Polaris 20),amd radeon rx 570 (polaris 20),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 580 2048SP (Polaris 20),780.0,1600.0,4784.0,60.0,2012.0,AMD Radeon RX 580 2048SP (Polaris 20),amd radeon rx 580 2048sp (polaris 20),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 580 (Polaris 20),780.0,1600.0,5792.0,60.0,2012.0,AMD Radeon RX 580 (Polaris 20),amd radeon rx 580 (polaris 20),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 590 GME (Polaris 20),780.0,1600.0,5792.0,60.0,2012.0,AMD Radeon RX 590 GME (Polaris 20),amd radeon rx 590 gme (polaris 20),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 590 (Polaris 30),780.0,1600.0,6769.0,60.0,2012.0,AMD Radeon RX 590 (Polaris 30),amd radeon rx 590 (polaris 30),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX Vega 56 (Vega 10),780.0,1600.0,16.0,60.0,2012.0,AMD Radeon RX Vega 56 (Vega 10),amd radeon rx vega 56 (vega 10),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX Vega 64 (Vega 10),780.0,1600.0,20.0,60.0,2012.0,AMD Radeon RX Vega 64 (Vega 10),amd radeon rx vega 64 (vega 10),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX Vega 64 Liquid (Vega 10),780.0,1600.0,23.0,60.0,2012.0,AMD Radeon RX Vega 64 Liquid (Vega 10),amd radeon rx vega 64 liquid (vega 10),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon VII (Vega 20),780.0,1600.0,21.0,60.0,2012.0,AMD Radeon VII (Vega 20),amd radeon vii (vega 20),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 5300 (Navi 14),780.0,1600.0,7000.0,60.0,2012.0,AMD Radeon RX 5300 (Navi 14),amd radeon rx 5300 (navi 14),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 5300 XT (Navi 14),780.0,1600.0,9000.0,60.0,2012.0,AMD Radeon RX 5300 XT (Navi 14),amd radeon rx 5300 xt (navi 14),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 5500 (Navi 14),780.0,1600.0,9000.0,60.0,2012.0,AMD Radeon RX 5500 (Navi 14),amd radeon rx 5500 (navi 14),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 5500 XT (Navi 14),780.0,1600.0,9000.0,60.0,2012.0,AMD Radeon RX 5500 XT (Navi 14),amd radeon rx 5500 xt (navi 14),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 5600 (Navi 10),780.0,1600.0,11000.0,60.0,2012.0,AMD Radeon RX 5600 (Navi 10),amd radeon rx 5600 (navi 10),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 5600 XT (Navi 10),780.0,1600.0,12000.0,60.0,2012.0,AMD Radeon RX 5600 XT (Navi 10),amd radeon rx 5600 xt (navi 10),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 5700 (Navi 10),780.0,1600.0,13000.0,60.0,2012.0,AMD Radeon RX 5700 (Navi 10),amd radeon rx 5700 (navi 10),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 5700 XT (Navi 10),780.0,1600.0,16000.0,60.0,2012.0,AMD Radeon RX 5700 XT (Navi 10),amd radeon rx 5700 xt (navi 10),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 5700 XT 50th Anniversary Edition (Navi 10),780.0,1600.0,17000.0,60.0,2012.0,AMD Radeon RX 5700 XT 50th Anniversary Edition (Navi 10),amd radeon rx 5700 xt 50th anniversary edition (navi 10),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 6300 (Navi 24)[f],780.0,1600.0,3000.0,60.0,2012.0,AMD Radeon RX 6300 (Navi 24)[f],amd radeon rx 6300 (navi 24)[f],2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 6400 (Navi 24)[f],780.0,1600.0,5000.0,60.0,2012.0,AMD Radeon RX 6400 (Navi 24)[f],amd radeon rx 6400 (navi 24)[f],2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 6500 XT (Navi 24)[f],780.0,1600.0,9000.0,60.0,2012.0,AMD Radeon RX 6500 XT (Navi 24)[f],amd radeon rx 6500 xt (navi 24)[f],2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 6600 (Navi 23),780.0,1600.0,11000.0,60.0,2012.0,AMD Radeon RX 6600 (Navi 23),amd radeon rx 6600 (navi 23),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 6600 XT (Navi 23),780.0,1600.0,16000.0,60.0,2012.0,AMD Radeon RX 6600 XT (Navi 23),amd radeon rx 6600 xt (navi 23),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 6650 XT (Navi 23),780.0,1600.0,16000.0,60.0,2012.0,AMD Radeon RX 6650 XT (Navi 23),amd radeon rx 6650 xt (navi 23),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 6700 (Navi 22),780.0,1600.0,17000.0,60.0,2012.0,AMD Radeon RX 6700 (Navi 22),amd radeon rx 6700 (navi 22),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 6750 GRE 10GB (Navi 22),780.0,1600.0,17000.0,60.0,2012.0,AMD Radeon RX 6750 GRE 10GB (Navi 22),amd radeon rx 6750 gre 10gb (navi 22),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 6700 XT (Navi 22),780.0,1600.0,23000.0,60.0,2012.0,AMD Radeon RX 6700 XT (Navi 22),amd radeon rx 6700 xt (navi 22),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 6750 GRE 12GB (Navi 22),780.0,1600.0,23000.0,60.0,2012.0,AMD Radeon RX 6750 GRE 12GB (Navi 22),amd radeon rx 6750 gre 12gb (navi 22),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 6750 XT (Navi 22),780.0,1600.0,22000.0,60.0,2012.0,AMD Radeon RX 6750 XT (Navi 22),amd radeon rx 6750 xt (navi 22),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 6800 (Navi 21),780.0,1600.0,26000.0,60.0,2012.0,AMD Radeon RX 6800 (Navi 21),amd radeon rx 6800 (navi 21),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 6800 XT (Navi 21),780.0,1600.0,33000.0,60.0,2012.0,AMD Radeon RX 6800 XT (Navi 21),amd radeon rx 6800 xt (navi 21),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 6900 XT (Navi 21),780.0,1600.0,37000.0,60.0,2012.0,AMD Radeon RX 6900 XT (Navi 21),amd radeon rx 6900 xt (navi 21),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 6950 XT (Navi 21),780.0,1600.0,38000.0,60.0,2012.0,AMD Radeon RX 6950 XT (Navi 21),amd radeon rx 6950 xt (navi 21),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 7400 (Navi 33),780.0,1600.0,15770.0,60.0,2012.0,AMD Radeon RX 7400 (Navi 33),amd radeon rx 7400 (navi 33),2.0,128.0,384.0,32.0,16.0
+AMD,Steam Machine GPU (Navi 33),780.0,1600.0,35.12,60.0,2012.0,AMD Steam Machine GPU (Navi 33),amd steam machine gpu (navi 33),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 7600 (Navi 33),780.0,1600.0,14090.0,60.0,2012.0,AMD Radeon RX 7600 (Navi 33),amd radeon rx 7600 (navi 33),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 7650 GRE (Navi 33),780.0,1600.0,14090.0,60.0,2012.0,AMD Radeon RX 7650 GRE (Navi 33),amd radeon rx 7650 gre (navi 33),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 7600 XT (Navi 33),780.0,1600.0,14090.0,60.0,2012.0,AMD Radeon RX 7600 XT (Navi 33),amd radeon rx 7600 xt (navi 33),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 7700 (Navi 32),780.0,1600.0,19470.0,60.0,2012.0,AMD Radeon RX 7700 (Navi 32),amd radeon rx 7700 (navi 32),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 7700 XT (Navi 32),780.0,1600.0,26270.0,60.0,2012.0,AMD Radeon RX 7700 XT (Navi 32),amd radeon rx 7700 xt (navi 32),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 7800 XT (Navi 32),780.0,1600.0,27640.0,60.0,2012.0,AMD Radeon RX 7800 XT (Navi 32),amd radeon rx 7800 xt (navi 32),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 7900 GRE (Navi 31),780.0,1600.0,26010.0,60.0,2012.0,AMD Radeon RX 7900 GRE (Navi 31),amd radeon rx 7900 gre (navi 31),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 7900 XT (Navi 31),780.0,1600.0,32259.999999999996,60.0,2012.0,AMD Radeon RX 7900 XT (Navi 31),amd radeon rx 7900 xt (navi 31),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 7900 XTX (Navi 31),780.0,1600.0,46690.0,60.0,2012.0,AMD Radeon RX 7900 XTX (Navi 31),amd radeon rx 7900 xtx (navi 31),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 9060 (Navi 44),780.0,1600.0,12.19,60.0,2012.0,AMD Radeon RX 9060 (Navi 44),amd radeon rx 9060 (navi 44),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 9060 XT (Navi 44),780.0,1600.0,20.72,60.0,2012.0,AMD Radeon RX 9060 XT (Navi 44),amd radeon rx 9060 xt (navi 44),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 9070 GRE (Navi 48),780.0,1600.0,27.03,60.0,2012.0,AMD Radeon RX 9070 GRE (Navi 48),amd radeon rx 9070 gre (navi 48),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 9070 (Navi 48),780.0,1600.0,29.67,60.0,2012.0,AMD Radeon RX 9070 (Navi 48),amd radeon rx 9070 (navi 48),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 9070 XT (Navi 48),780.0,1600.0,39.32,60.0,2012.0,AMD Radeon RX 9070 XT (Navi 48),amd radeon rx 9070 xt (navi 48),2.0,128.0,384.0,32.0,16.0
+AMD,Mobility Radeon HD 2400,450.0,400.0,36.0,45.0,2007.0,AMD Mobility Radeon HD 2400,amd mobility radeon hd 2400,0.25,64.0,40.0,4.0,4.0
+AMD,Mobility Radeon HD 2400 XT,600.0,400.0,48.0,45.0,2007.0,AMD Mobility Radeon HD 2400 XT,amd mobility radeon hd 2400 xt,0.25,64.0,40.0,4.0,4.0
+AMD,Mobility Radeon HD 2600,500.0,400.0,120.0,45.0,2007.0,AMD Mobility Radeon HD 2600,amd mobility radeon hd 2600,0.25,128.0,120.0,8.0,4.0
+AMD,Mobility Radeon HD 2600 XT,680.0,750.0,168.0,45.0,2007.0,AMD Mobility Radeon HD 2600 XT,amd mobility radeon hd 2600 xt,0.25,128.0,120.0,8.0,4.0
+AMD,Mobility Radeon HD 2700,650.0,700.0,168.0,45.0,2007.0,AMD Mobility Radeon HD 2700,amd mobility radeon hd 2700,0.25,128.0,120.0,8.0,4.0
+AMD,RS780MC,300.0,800.0,24.0,65.0,2008.0,AMD RS780MC,amd rs780mc,0.5,128.0,80.0,16.0,8.0
+AMD,M82-MPE,400.0,400.0,32.0,65.0,2008.0,AMD M82-MPE,amd m82-mpe,0.5,128.0,80.0,16.0,8.0
+AMD,M82-SE,450.0,400.0,36.0,65.0,2008.0,AMD M82-SE,amd m82-se,0.5,128.0,80.0,16.0,8.0
+AMD,M82,500.0,400.0,40.0,65.0,2008.0,AMD M82,amd m82,0.5,128.0,80.0,16.0,8.0
+AMD,M82-XT,680.0,400.0,54.4,65.0,2008.0,AMD M82-XT,amd m82-xt,0.5,128.0,80.0,16.0,8.0
+AMD,M86,500.0,500.0,120.0,65.0,2008.0,AMD M86,amd m86,0.5,128.0,80.0,16.0,8.0
+AMD,M86-XT,680.0,800.0,163.2,30.0,2008.0,AMD M86-XT,amd m86-xt,0.5,128.0,80.0,16.0,8.0
+AMD,M88-L/M88-LP,580.0,750.0,371.2,65.0,2008.0,AMD M88-L/M88-LP,amd m88-l/m88-lp,0.5,128.0,80.0,16.0,8.0
+AMD,M88-LXT,660.0,850.0,422.4,55.0,2008.0,AMD M88-LXT,amd m88-lxt,0.5,128.0,80.0,16.0,8.0
+AMD,2× M88-L/M88-LP,580.0,750.0,2.0,65.0,2008.0,AMD 2× M88-L/M88-LP,amd 2× m88-l/m88-lp,0.5,128.0,80.0,16.0,8.0
+AMD,2× M88-LXT,660.0,850.0,2.0,110.0,2008.0,AMD 2× M88-LXT,amd 2× m88-lxt,0.5,128.0,80.0,16.0,8.0
+AMD,Mobility Radeon HD 4200,500.0,800.0,40.0,50.5,2009.0,AMD Mobility Radeon HD 4200,amd mobility radeon hd 4200,0.125,128.0,4.0,4.0,4.0
+AMD,Mobility Radeon HD 4225,380.0,800.0,30.4,31.0,2010.0,AMD Mobility Radeon HD 4225,amd mobility radeon hd 4225,0.25,64.0,40.0,4.0,4.0
+AMD,Mobility Radeon HD 4250,500.0,800.0,40.0,31.0,2010.0,AMD Mobility Radeon HD 4250,amd mobility radeon hd 4250,0.25,64.0,40.0,4.0,4.0
+AMD,Mobility Radeon HD 4270,590.0,800.0,47.2,31.0,2010.0,AMD Mobility Radeon HD 4270,amd mobility radeon hd 4270,0.25,128.0,120.0,8.0,4.0
+AMD,Mobility Radeon HD 4330,450.0,600.0,72.0,50.5,2009.0,AMD Mobility Radeon HD 4330,amd mobility radeon hd 4330,0.25,64.0,40.0,4.0,4.0
+AMD,Mobility Radeon HD 4530,500.0,700.0,80.0,50.5,2009.0,AMD Mobility Radeon HD 4530,amd mobility radeon hd 4530,0.25,64.0,40.0,4.0,4.0
+AMD,Mobility Radeon HD 4550,550.0,700.0,80.0,31.0,2010.0,AMD Mobility Radeon HD 4550,amd mobility radeon hd 4550,0.25,64.0,40.0,4.0,4.0
+AMD,Mobility Radeon HD 4570,680.0,800.0,108.8,50.5,2009.0,AMD Mobility Radeon HD 4570,amd mobility radeon hd 4570,0.25,64.0,40.0,4.0,4.0
+AMD,Mobility Radeon HD 4650,500.0,600.0,320.0,50.5,2009.0,AMD Mobility Radeon HD 4650,amd mobility radeon hd 4650,0.25,64.0,40.0,4.0,4.0
+AMD,Mobility Radeon HD 4670,675.0,800.0,432.0,50.5,2009.0,AMD Mobility Radeon HD 4670,amd mobility radeon hd 4670,0.25,64.0,40.0,4.0,4.0
+AMD,Mobility Radeon HD 4830,400.0,800.0,512.0,60.0,2012.0,AMD Mobility Radeon HD 4830,amd mobility radeon hd 4830,0.25,64.0,40.0,4.0,4.0
+AMD,Mobility Radeon HD 4850,500.0,850.0,800.0,50.5,2009.0,AMD Mobility Radeon HD 4850,amd mobility radeon hd 4850,0.25,64.0,40.0,4.0,4.0
+AMD,Mobility Radeon HD 4860,650.0,1000.0,832.0,60.0,2012.0,AMD Mobility Radeon HD 4860,amd mobility radeon hd 4860,0.25,64.0,40.0,4.0,4.0
+AMD,Mobility Radeon HD 4870,550.0,888.0,880.0,50.5,2009.0,AMD Mobility Radeon HD 4870,amd mobility radeon hd 4870,0.5,256.0,320.0,16.0,16.0
+AMD,Mobility Radeon HD 4870 X2,550.0,700.0,2.0,50.5,2009.0,AMD Mobility Radeon HD 4870 X2,amd mobility radeon hd 4870 x2,0.5,256.0,320.0,16.0,16.0
+AMD,M92,500.0,600.0,80.0,10.0,2010.0,AMD M92,amd m92,1.0,128.0,144.0,20.0,8.0
+AMD,M96,450.0,600.0,288.0,10.0,2010.0,AMD M96,amd m96,1.0,128.0,144.0,20.0,8.0
+AMD,M96-XT,675.0,800.0,432.0,20.0,2010.0,AMD M96-XT,amd m96-xt,1.0,128.0,144.0,20.0,8.0
+AMD,Park LP,500.0,800.0,80.0,7.0,2010.0,AMD Park LP,amd park lp,1.0,128.0,144.0,20.0,8.0
+AMD,Park PRO,675.0,800.0,108.0,11.0,2010.0,AMD Park PRO,amd park pro,1.0,128.0,144.0,20.0,8.0
+AMD,Park XT,750.0,800.0,120.0,13.0,2010.0,AMD Park XT,amd park xt,1.0,128.0,144.0,20.0,8.0
+AMD,Madison PRO,450.0,800.0,360.0,15.0,2010.0,AMD Madison PRO,amd madison pro,1.0,128.0,144.0,20.0,8.0
+AMD,Madison LP,650.0,800.0,520.0,26.0,2010.0,AMD Madison LP,amd madison lp,1.0,128.0,144.0,20.0,8.0
+AMD,Madison XT,650.0,800.0,520.0,30.0,2010.0,AMD Madison XT,amd madison xt,1.0,128.0,144.0,20.0,8.0
+AMD,Broadway LP,500.0,800.0,800.0,24.0,2010.0,AMD Broadway LP,amd broadway lp,1.0,128.0,144.0,20.0,8.0
+AMD,Broadway PRO,625.0,900.0,1000.0,31.0,2010.0,AMD Broadway PRO,amd broadway pro,1.0,128.0,144.0,20.0,8.0
+AMD,Broadway XT,700.0,1000.0,1120.0,50.0,2010.0,AMD Broadway XT,amd broadway xt,1.0,128.0,144.0,20.0,8.0
+AMD,Radeon HD 6330M (Robson LP),650.0,800.0,80.0,7.0,2010.0,AMD Radeon HD 6330M (Robson LP),amd radeon hd 6330m (robson lp),1.0,128.0,144.0,20.0,8.0
+AMD,Radeon HD 6350M (Robson Pro),650.0,800.0,80.0,7.0,2010.0,AMD Radeon HD 6350M (Robson Pro),amd radeon hd 6350m (robson pro),1.0,128.0,144.0,20.0,8.0
+AMD,Radeon HD 6370M (Robson XT),650.0,800.0,120.0,11.0,2010.0,AMD Radeon HD 6370M (Robson XT),amd radeon hd 6370m (robson xt),1.0,128.0,144.0,20.0,8.0
+AMD,Radeon HD 6430M (Seymour LP),725.0,3000.0,153.6,75.0,2011.0,AMD Radeon HD 6430M (Seymour LP),amd radeon hd 6430m (seymour lp),1.0,128.0,288.0,24.0,16.0
+AMD,Radeon HD 6450M (Seymour Pro),725.0,3000.0,192.0,75.0,2011.0,AMD Radeon HD 6450M (Seymour Pro),amd radeon hd 6450m (seymour pro),1.0,128.0,288.0,24.0,16.0
+AMD,Radeon HD 6470M (Seymour XT),725.0,3000.0,224.0,75.0,2011.0,AMD Radeon HD 6470M (Seymour XT),amd radeon hd 6470m (seymour xt),1.0,128.0,288.0,24.0,16.0
+AMD,Radeon HD 6490M (Seymour XT),725.0,3000.0,256.0,75.0,2011.0,AMD Radeon HD 6490M (Seymour XT),amd radeon hd 6490m (seymour xt),1.0,128.0,288.0,24.0,16.0
+AMD,Radeon HD 6530M (Capilano Pro),650.0,800.0,400.0,26.0,2010.0,AMD Radeon HD 6530M (Capilano Pro),amd radeon hd 6530m (capilano pro),1.0,128.0,144.0,20.0,8.0
+AMD,Radeon HD 6550M (Capilano Pro),650.0,800.0,480.0,26.0,2010.0,AMD Radeon HD 6550M (Capilano Pro),amd radeon hd 6550m (capilano pro),1.0,128.0,144.0,20.0,8.0
+AMD,Radeon HD 6570M (Capilano XT),650.0,800.0,520.0,30.0,2010.0,AMD Radeon HD 6570M (Capilano XT),amd radeon hd 6570m (capilano xt),1.0,128.0,144.0,20.0,8.0
+AMD,Radeon HD 6630M (Whistler LP),725.0,3000.0,465.6,75.0,2011.0,AMD Radeon HD 6630M (Whistler LP),amd radeon hd 6630m (whistler lp),1.0,128.0,288.0,24.0,16.0
+AMD,Radeon HD 6650M (Whistler Pro),725.0,3000.0,576.0,75.0,2011.0,AMD Radeon HD 6650M (Whistler Pro),amd radeon hd 6650m (whistler pro),1.0,128.0,288.0,24.0,16.0
+AMD,Radeon HD 6730M (Whistler XT),725.0,3000.0,696.0,75.0,2011.0,AMD Radeon HD 6730M (Whistler XT),amd radeon hd 6730m (whistler xt),1.0,128.0,288.0,24.0,16.0
+AMD,Radeon HD 6750M (Whistler Pro),725.0,3000.0,576.0,75.0,2011.0,AMD Radeon HD 6750M (Whistler Pro),amd radeon hd 6750m (whistler pro),1.0,128.0,288.0,24.0,16.0
+AMD,Radeon HD 6770M (Whistler XT),725.0,3000.0,696.0,75.0,2011.0,AMD Radeon HD 6770M (Whistler XT),amd radeon hd 6770m (whistler xt),1.0,128.0,288.0,24.0,16.0
+AMD,Radeon HD 6830M (Granville Pro),725.0,3000.0,920.0,39.0,2011.0,AMD Radeon HD 6830M (Granville Pro),amd radeon hd 6830m (granville pro),1.0,128.0,288.0,24.0,16.0
+AMD,Radeon HD 6850M (Granville XT),725.0,3000.0,1080.0,50.0,2011.0,AMD Radeon HD 6850M (Granville XT),amd radeon hd 6850m (granville xt),1.0,128.0,288.0,24.0,16.0
+AMD,Radeon HD 6850M (Granville Pro),725.0,3000.0,920.0,39.0,2011.0,AMD Radeon HD 6850M (Granville Pro),amd radeon hd 6850m (granville pro),1.0,128.0,288.0,24.0,16.0
+AMD,Radeon HD 6870M (Granville XT),725.0,3000.0,1080.0,50.0,2011.0,AMD Radeon HD 6870M (Granville XT),amd radeon hd 6870m (granville xt),1.0,128.0,288.0,24.0,16.0
+AMD,Radeon HD 6950M (Blackcomb Pro),725.0,3000.0,1113.6,50.0,2011.0,AMD Radeon HD 6950M (Blackcomb Pro),amd radeon hd 6950m (blackcomb pro),1.0,128.0,288.0,24.0,16.0
+AMD,Radeon HD 6970M (Blackcomb XT),725.0,3000.0,1305.6,75.0,2011.0,AMD Radeon HD 6970M (Blackcomb XT),amd radeon hd 6970m (blackcomb xt),1.0,128.0,288.0,24.0,16.0
+AMD,Radeon HD 6990M (Blackcomb XTX),725.0,3000.0,1601.6,75.0,2011.0,AMD Radeon HD 6990M (Blackcomb XTX),amd radeon hd 6990m (blackcomb xtx),1.0,128.0,288.0,24.0,16.0
+AMD,Radeon HD 6250,280.0,1600.0,44.8,60.0,2012.0,AMD Radeon HD 6250,amd radeon hd 6250,0.25,128.0,120.0,8.0,4.0
+AMD,Radeon HD 6290,276.0,1600.0,44.8,60.0,2012.0,AMD Radeon HD 6290,amd radeon hd 6290,0.25,128.0,320.0,16.0,16.0
+AMD,Radeon HD 6310,492.0,1600.0,80.0,60.0,2012.0,AMD Radeon HD 6310,amd radeon hd 6310,1.0,128.0,400.0,20.0,8.0
+AMD,Radeon HD 6320,508.0,1600.0,82.0,60.0,2012.0,AMD Radeon HD 6320,amd radeon hd 6320,1.0,128.0,480.0,24.0,8.0
+AMD,Radeon HD 6380G,400.0,1600.0,128.0,35.0,2012.0,AMD Radeon HD 6380G,amd radeon hd 6380g,0.5,256.0,320.0,16.0,16.0
+AMD,Radeon HD 6480G,444.0,1600.0,213.1,35.0,2012.0,AMD Radeon HD 6480G,amd radeon hd 6480g,0.5,256.0,640.0,32.0,16.0
+AMD,Radeon HD 6520G,400.0,1600.0,256.0,35.0,2012.0,AMD Radeon HD 6520G,amd radeon hd 6520g,0.25,128.0,120.0,8.0,4.0
+AMD,Radeon HD 6620G,444.0,1600.0,355.2,35.0,2012.0,AMD Radeon HD 6620G,amd radeon hd 6620g,1.0,128.0,400.0,20.0,8.0
+AMD,Radeon HD 7430M (Seymour Pro),780.0,1600.0,192.0,7.0,2012.0,AMD Radeon HD 7430M (Seymour Pro),amd radeon hd 7430m (seymour pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7450M (Seymour Pro),780.0,1600.0,224.0,7.0,2012.0,AMD Radeon HD 7450M (Seymour Pro),amd radeon hd 7450m (seymour pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7470M (Seymour XT),780.0,1600.0,240.0,7.0,2012.0,AMD Radeon HD 7470M (Seymour XT),amd radeon hd 7470m (seymour xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7490M (Seymour XTX),780.0,1600.0,256.0,9.0,2012.0,AMD Radeon HD 7490M (Seymour XTX),amd radeon hd 7490m (seymour xtx),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7510M (Thames LE),780.0,1600.0,360.0,11.0,2012.0,AMD Radeon HD 7510M (Thames LE),amd radeon hd 7510m (thames le),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7530M (Thames LP),780.0,1600.0,360.0,11.0,2012.0,AMD Radeon HD 7530M (Thames LP),amd radeon hd 7530m (thames lp),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7550M (Thames Pro),780.0,1600.0,360.0,13.0,2012.0,AMD Radeon HD 7550M (Thames Pro),amd radeon hd 7550m (thames pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7570M (Thames Pro),780.0,1600.0,360.0,13.0,2012.0,AMD Radeon HD 7570M (Thames Pro),amd radeon hd 7570m (thames pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7590M (Thames XT),780.0,1600.0,576.0,18.0,2012.0,AMD Radeon HD 7590M (Thames XT),amd radeon hd 7590m (thames xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7610M (Thames LE),780.0,1600.0,360.0,20.0,2012.0,AMD Radeon HD 7610M (Thames LE),amd radeon hd 7610m (thames le),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7630M (Thames LP),780.0,1600.0,432.0,20.0,2012.0,AMD Radeon HD 7630M (Thames LP),amd radeon hd 7630m (thames lp),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7650M (Thames Pro),780.0,1600.0,432.0,20.0,2012.0,AMD Radeon HD 7650M (Thames Pro),amd radeon hd 7650m (thames pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7670M (Thames Pro),780.0,1600.0,576.0,20.0,2012.0,AMD Radeon HD 7670M (Thames Pro),amd radeon hd 7670m (thames pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7690M (Thames XT),780.0,1600.0,696.0,20.0,2012.0,AMD Radeon HD 7690M (Thames XT),amd radeon hd 7690m (thames xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7690M XT (Thames XTX),780.0,1600.0,696.0,25.0,2012.0,AMD Radeon HD 7690M XT (Thames XTX),amd radeon hd 7690m xt (thames xtx),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7730M (Chelsea LP),780.0,1600.0,588.8,25.0,2012.0,AMD Radeon HD 7730M (Chelsea LP),amd radeon hd 7730m (chelsea lp),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7750M (Chelsea Pro),780.0,1600.0,588.8,28.0,2012.0,AMD Radeon HD 7750M (Chelsea Pro),amd radeon hd 7750m (chelsea pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7770M (Chelsea XT),780.0,1600.0,691.2,32.0,2012.0,AMD Radeon HD 7770M (Chelsea XT),amd radeon hd 7770m (chelsea xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7850M (Heathrow Pro),780.0,1600.0,864.0,40.0,2012.0,AMD Radeon HD 7850M (Heathrow Pro),amd radeon hd 7850m (heathrow pro),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7870M (Heathrow XT),780.0,1600.0,1024.0,40.0,2012.0,AMD Radeon HD 7870M (Heathrow XT),amd radeon hd 7870m (heathrow xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7970M (Wimbledon XT),780.0,1600.0,2176.0,75.0,2012.0,AMD Radeon HD 7970M (Wimbledon XT),amd radeon hd 7970m (wimbledon xt),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7400G (Scrapper),327.0,1600.0,125.57,60.0,2012.0,AMD Radeon HD 7400G (Scrapper),amd radeon hd 7400g (scrapper),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7420G (Scrapper),480.0,1600.0,122.88,60.0,2012.0,AMD Radeon HD 7420G (Scrapper),amd radeon hd 7420g (scrapper),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7500G (Scrapper),327.0,1600.0,167.42,60.0,2012.0,AMD Radeon HD 7500G (Scrapper),amd radeon hd 7500g (scrapper),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7520G (Scrapper),496.0,1600.0,190.46,60.0,2012.0,AMD Radeon HD 7520G (Scrapper),amd radeon hd 7520g (scrapper),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7600G (Devastator),320.0,1600.0,245.76,60.0,2012.0,AMD Radeon HD 7600G (Devastator),amd radeon hd 7600g (devastator),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7620G (Devastator),360.0,1600.0,276.48,60.0,2012.0,AMD Radeon HD 7620G (Devastator),amd radeon hd 7620g (devastator),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7640G (Devastator),496.0,1600.0,253.95,60.0,2012.0,AMD Radeon HD 7640G (Devastator),amd radeon hd 7640g (devastator),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 7660G (Devastator),496.0,1600.0,380.93,60.0,2012.0,AMD Radeon HD 7660G (Devastator),amd radeon hd 7660g (devastator),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon HD 8550M / 8630M (Sun LE),875.0,1546.6,537.6,47.0,2013.0,AMD Radeon HD 8550M / 8630M (Sun LE),amd radeon hd 8550m / 8630m (sun le),2.0,256.0,768.0,64.0,24.0
+AMD,Radeon HD 8570M / 8650M (Sun Pro),875.0,1546.6,537.6,47.0,2013.0,AMD Radeon HD 8570M / 8650M (Sun Pro),amd radeon hd 8570m / 8650m (sun pro),2.0,256.0,768.0,64.0,24.0
+AMD,Radeon HD 8670M (Mars XT),875.0,1546.6,633.6,47.0,2013.0,AMD Radeon HD 8670M (Mars XT),amd radeon hd 8670m (mars xt),2.0,256.0,768.0,64.0,24.0
+AMD,Radeon HD 8690M (Sun XT),875.0,1546.6,633.6,47.0,2013.0,AMD Radeon HD 8690M (Sun XT),amd radeon hd 8690m (sun xt),2.0,256.0,768.0,64.0,24.0
+AMD,Radeon HD 8730M (Mars LE),875.0,1546.6,537.6,47.0,2013.0,AMD Radeon HD 8730M (Mars LE),amd radeon hd 8730m (mars le),2.0,256.0,768.0,64.0,24.0
+AMD,Radeon HD 8750M (Mars Pro),875.0,1546.6,514.56,47.0,2013.0,AMD Radeon HD 8750M (Mars Pro),amd radeon hd 8750m (mars pro),2.0,256.0,768.0,64.0,24.0
+AMD,Radeon HD 8770M (Mars XT),875.0,1546.6,633.6,47.0,2013.0,AMD Radeon HD 8770M (Mars XT),amd radeon hd 8770m (mars xt),2.0,256.0,768.0,64.0,24.0
+AMD,Radeon HD 8790M (Mars XTX),875.0,1546.6,691.2,47.0,2013.0,AMD Radeon HD 8790M (Mars XTX),amd radeon hd 8790m (mars xtx),2.0,256.0,768.0,64.0,24.0
+AMD,Radeon HD 8830M (Venus LE),875.0,1546.6,800.0,47.0,2013.0,AMD Radeon HD 8830M (Venus LE),amd radeon hd 8830m (venus le),2.0,256.0,768.0,64.0,24.0
+AMD,Radeon HD 8850M (Venus Pro),875.0,1546.6,800.0,47.0,2013.0,AMD Radeon HD 8850M (Venus Pro),amd radeon hd 8850m (venus pro),2.0,256.0,768.0,64.0,24.0
+AMD,Radeon HD 8870M (Venus XT),875.0,1546.6,992.0,47.0,2013.0,AMD Radeon HD 8870M (Venus XT),amd radeon hd 8870m (venus xt),2.0,256.0,768.0,64.0,24.0
+AMD,Radeon HD 8970M (Neptune XT),875.0,1546.6,2304.0,100.0,2013.0,AMD Radeon HD 8970M (Neptune XT),amd radeon hd 8970m (neptune xt),2.0,256.0,768.0,64.0,24.0
+AMD,Radeon R5 M230 (Jet Pro),900.0,1493.2,547.0,75.0,2014.0,AMD Radeon R5 M230 (Jet Pro),amd radeon r5 m230 (jet pro),2.0,192.0,960.0,80.0,24.0
+AMD,Radeon R5 M255 (Topaz Pro),900.0,1493.2,601.0,75.0,2014.0,AMD Radeon R5 M255 (Topaz Pro),amd radeon r5 m255 (topaz pro),2.0,192.0,960.0,80.0,24.0
+AMD,Radeon R7 M260 (Topaz XT),900.0,1493.2,549.1,75.0,2014.0,AMD Radeon R7 M260 (Topaz XT),amd radeon r7 m260 (topaz xt),2.0,192.0,960.0,80.0,24.0
+AMD,Radeon R7 M260X (Opal Pro),1000.0,1439.8,549.0,75.0,2015.0,AMD Radeon R7 M260X (Opal Pro),amd radeon r7 m260x (opal pro),2.0,128.0,704.0,44.0,16.0
+AMD,Radeon R7 M265 (Opal XT),900.0,1493.2,633.6,75.0,2014.0,AMD Radeon R7 M265 (Opal XT),amd radeon r7 m265 (opal xt),2.0,192.0,960.0,80.0,24.0
+AMD,Radeon R9 M265X (Venus Pro),900.0,1493.2,800.0,75.0,2014.0,AMD Radeon R9 M265X (Venus Pro),amd radeon r9 m265x (venus pro),2.0,192.0,960.0,80.0,24.0
+AMD,Radeon R9 M270X (Venus XT),900.0,1493.2,992.0,75.0,2014.0,AMD Radeon R9 M270X (Venus XT),amd radeon r9 m270x (venus xt),2.0,192.0,960.0,80.0,24.0
+AMD,Radeon R9 M275X (Venus XTX),900.0,1493.2,1184.0,50.0,2014.0,AMD Radeon R9 M275X (Venus XTX),amd radeon r9 m275x (venus xtx),2.0,192.0,960.0,80.0,24.0
+AMD,Radeon R9 M280X (Saturn XT),1000.0,1439.8,1792.0,75.0,2015.0,AMD Radeon R9 M280X (Saturn XT),amd radeon r9 m280x (saturn xt),2.0,128.0,704.0,44.0,16.0
+AMD,Radeon R9 M290X (Neptune XT),900.0,1493.2,2176.0,100.0,2014.0,AMD Radeon R9 M290X (Neptune XT),amd radeon r9 m290x (neptune xt),2.0,192.0,960.0,80.0,24.0
+AMD,Radeon R9 M295X (Amethyst XT),900.0,1493.2,3276.8,250.0,2014.0,AMD Radeon R9 M295X (Amethyst XT),amd radeon r9 m295x (amethyst xt),2.0,192.0,960.0,80.0,24.0
+AMD,Radeon R5 M330 (Exo Pro),1000.0,1439.8,659.2,18.0,2015.0,AMD Radeon R5 M330 (Exo Pro),amd radeon r5 m330 (exo pro),2.0,128.0,704.0,44.0,16.0
+AMD,Radeon R5 M335 (Exo Pro),1000.0,1439.8,684.8,75.0,2015.0,AMD Radeon R5 M335 (Exo Pro),amd radeon r5 m335 (exo pro),2.0,128.0,704.0,44.0,16.0
+AMD,Radeon R7 M360 (Meso XT),1000.0,1439.8,864.0,75.0,2015.0,AMD Radeon R7 M360 (Meso XT),amd radeon r7 m360 (meso xt),2.0,128.0,704.0,44.0,16.0
+AMD,Radeon R9 M365X (Strato Pro),1000.0,1439.8,1184.0,50.0,2015.0,AMD Radeon R9 M365X (Strato Pro),amd radeon r9 m365x (strato pro),2.0,128.0,704.0,44.0,16.0
+AMD,Radeon R9 M370X (Strato Pro),1000.0,1439.8,1024.0,40.0,2015.0,AMD Radeon R9 M370X (Strato Pro),amd radeon r9 m370x (strato pro),2.0,128.0,704.0,44.0,16.0
+AMD,Radeon R9 M375 (Strato Pro),1000.0,1439.8,1299.2,75.0,2015.0,AMD Radeon R9 M375 (Strato Pro),amd radeon r9 m375 (strato pro),2.0,128.0,704.0,44.0,16.0
+AMD,Radeon R9 M375X (Strato Pro),1000.0,1439.8,1299.2,75.0,2015.0,AMD Radeon R9 M375X (Strato Pro),amd radeon r9 m375x (strato pro),2.0,128.0,704.0,44.0,16.0
+AMD,Radeon R9 M380 (Strato Pro),1000.0,1439.8,1152.0,75.0,2015.0,AMD Radeon R9 M380 (Strato Pro),amd radeon r9 m380 (strato pro),2.0,128.0,704.0,44.0,16.0
+AMD,Radeon R9 M385X (Strato),1000.0,1439.8,1971.2,75.0,2015.0,AMD Radeon R9 M385X (Strato),amd radeon r9 m385x (strato),2.0,128.0,704.0,44.0,16.0
+AMD,Radeon R9 M390 (Pitcairn),1000.0,1439.8,1962.0,100.0,2015.0,AMD Radeon R9 M390 (Pitcairn),amd radeon r9 m390 (pitcairn),2.0,128.0,704.0,44.0,16.0
+AMD,Radeon R9 M390X (Amethyst XT),1000.0,1439.8,2961.4,125.0,2015.0,AMD Radeon R9 M390X (Amethyst XT),amd radeon r9 m390x (amethyst xt),2.0,128.0,704.0,44.0,16.0
+AMD,Radeon R9 M395 (Amethyst Pro),1000.0,1439.8,2989.0,125.0,2015.0,AMD Radeon R9 M395 (Amethyst Pro),amd radeon r9 m395 (amethyst pro),2.0,128.0,704.0,44.0,16.0
+AMD,Radeon R9 M395X Amethyst XT),1000.0,1439.8,3723.3,125.0,2015.0,AMD Radeon R9 M395X Amethyst XT),amd radeon r9 m395x amethyst xt),2.0,128.0,704.0,44.0,16.0
+AMD,Radeon R5 M420 (Jet Pro),1267.0,1386.4,499.0,20.0,2016.0,AMD Radeon R5 M420 (Jet Pro),amd radeon r5 m420 (jet pro),7.0,256.0,1856.0,116.0,32.0
+AMD,Radeon R5 M430 (Exo Pro),1267.0,1386.4,659.2,18.0,2016.0,AMD Radeon R5 M430 (Exo Pro),amd radeon r5 m430 (exo pro),7.0,256.0,1856.0,116.0,32.0
+AMD,Radeon R7 M435 (Jet Pro),1267.0,1386.4,499.0,20.0,2016.0,AMD Radeon R7 M435 (Jet Pro),amd radeon r7 m435 (jet pro),7.0,256.0,1856.0,116.0,32.0
+AMD,Radeon R7 M440 (Meso Pro),1267.0,1386.4,653.0,20.0,2016.0,AMD Radeon R7 M440 (Meso Pro),amd radeon r7 m440 (meso pro),7.0,256.0,1856.0,116.0,32.0
+AMD,Radeon R7 M445 (Meso Pro),1267.0,1386.4,499.0,20.0,2016.0,AMD Radeon R7 M445 (Meso Pro),amd radeon r7 m445 (meso pro),7.0,256.0,1856.0,116.0,32.0
+AMD,Radeon R7 M460 (Meso XT),1267.0,1386.4,844.0,97.5,2016.0,AMD Radeon R7 M460 (Meso XT),amd radeon r7 m460 (meso xt),7.0,256.0,1856.0,116.0,32.0
+AMD,Radeon R7 M465 (Litho XT),1267.0,1386.4,634.0,97.5,2016.0,AMD Radeon R7 M465 (Litho XT),amd radeon r7 m465 (litho xt),7.0,256.0,1856.0,116.0,32.0
+AMD,Radeon R7 M465X (Tropo XT),1267.0,1386.4,921.0,97.5,2016.0,AMD Radeon R7 M465X (Tropo XT),amd radeon r7 m465x (tropo xt),7.0,256.0,1856.0,116.0,32.0
+AMD,Radeon R9 M470 (Strato Pro),1267.0,1386.4,1382.0,75.0,2016.0,AMD Radeon R9 M470 (Strato Pro),amd radeon r9 m470 (strato pro),7.0,256.0,1856.0,116.0,32.0
+AMD,Radeon R9 M470X (Strato XT),1267.0,1386.4,1792.0,75.0,2016.0,AMD Radeon R9 M470X (Strato XT),amd radeon r9 m470x (strato xt),7.0,256.0,1856.0,116.0,32.0
+AMD,Radeon R9 M485X (Antigua XT),1267.0,1386.4,2961.0,100.0,2016.0,AMD Radeon R9 M485X (Antigua XT),amd radeon r9 m485x (antigua xt),7.0,256.0,1856.0,116.0,32.0
+AMD,Radeon 520 (Banks),1124.0,1333.0,659.0,50.0,2017.0,AMD Radeon 520 (Banks),amd radeon 520 (banks),2.75,128.0,768.0,48.0,28.0
+AMD,Radeon 530 (Weston),1124.0,1333.0,786.0,50.0,2017.0,AMD Radeon 530 (Weston),amd radeon 530 (weston),2.75,128.0,768.0,48.0,28.0
+AMD,Radeon 530X Radeon 535 (Polaris 24 XT),1124.0,1333.0,786.0,50.0,2017.0,AMD Radeon 530X Radeon 535 (Polaris 24 XT),amd radeon 530x radeon 535 (polaris 24 xt),2.75,128.0,768.0,48.0,28.0
+AMD,Radeon RX 540 (Lexa Pro),1124.0,1333.0,1248.0,50.0,2017.0,AMD Radeon RX 540 (Lexa Pro),amd radeon rx 540 (lexa pro),2.75,128.0,768.0,48.0,28.0
+AMD,Radeon 540X (Polaris 23 XL),1410.0,3499.75,1248.0,50.0,2018.0,AMD Radeon 540X (Polaris 23 XL),amd radeon 540x (polaris 23 xl),8.0,256.0,2304.0,144.0,64.0
+AMD,Radeon RX 550 (Lexa Pro),1124.0,1333.0,1647.0,50.0,2017.0,AMD Radeon RX 550 (Lexa Pro),amd radeon rx 550 (lexa pro),2.75,128.0,768.0,48.0,28.0
+AMD,Radeon 550X (Polaris 23 XT),1410.0,3499.75,1647.0,50.0,2018.0,AMD Radeon 550X (Polaris 23 XT),amd radeon 550x (polaris 23 xt),8.0,256.0,2304.0,144.0,64.0
+AMD,Radeon RX 560 (Baffin XT),1124.0,1333.0,1849.0,55.0,2017.0,AMD Radeon RX 560 (Baffin XT),amd radeon rx 560 (baffin xt),2.75,128.0,768.0,48.0,28.0
+AMD,Radeon RX 560X (Polaris 31 XL),1380.0,5666.5,2192.0,65.0,2019.0,AMD Radeon RX 560X (Polaris 31 XL),amd radeon rx 560x (polaris 31 xl),6.0,192.0,1920.0,120.0,48.0
+AMD,Radeon RX 570 (Ellesmere Pro),1124.0,1333.0,4940.0,85.0,2017.0,AMD Radeon RX 570 (Ellesmere Pro),amd radeon rx 570 (ellesmere pro),2.75,128.0,768.0,48.0,28.0
+AMD,Radeon RX 580 (Polaris 20 XT),1124.0,1333.0,4963.0,100.0,2017.0,AMD Radeon RX 580 (Polaris 20 XT),amd radeon rx 580 (polaris 20 xt),2.75,128.0,768.0,48.0,28.0
+AMD,Radeon RX 580X (Polaris 20 XT),1410.0,3499.75,4963.0,100.0,2018.0,AMD Radeon RX 580X (Polaris 20 XT),amd radeon rx 580x (polaris 20 xt),8.0,256.0,2304.0,144.0,64.0
+AMD,Radeon 610 (Banks),780.0,1600.0,659.2,60.0,2012.0,AMD Radeon 610 (Banks),amd radeon 610 (banks),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon 620 (Polaris 24),780.0,1600.0,560.6,60.0,2012.0,AMD Radeon 620 (Polaris 24),amd radeon 620 (polaris 24),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon 625 (Polaris 24),780.0,1600.0,560.6,60.0,2012.0,AMD Radeon 625 (Polaris 24),amd radeon 625 (polaris 24),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon 630 (Polaris 23),780.0,1600.0,1.0,60.0,2012.0,AMD Radeon 630 (Polaris 23),amd radeon 630 (polaris 23),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 640 (Polaris 23),780.0,1600.0,1.0,60.0,2012.0,AMD Radeon RX 640 (Polaris 23),amd radeon rx 640 (polaris 23),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 5300M (Navi 14),780.0,1600.0,5000.0,65.0,2012.0,AMD Radeon RX 5300M (Navi 14),amd radeon rx 5300m (navi 14),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 5500M (Navi 14),780.0,1600.0,7000.0,85.0,2012.0,AMD Radeon RX 5500M (Navi 14),amd radeon rx 5500m (navi 14),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 5600M (Navi 10),780.0,1600.0,9000.0,85.0,2012.0,AMD Radeon RX 5600M (Navi 10),amd radeon rx 5600m (navi 10),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 5700M (Navi 10),780.0,1600.0,13000.0,120.0,2012.0,AMD Radeon RX 5700M (Navi 10),amd radeon rx 5700m (navi 10),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 6300M (Navi 24)[f],780.0,1600.0,6270.0,25.0,2012.0,AMD Radeon RX 6300M (Navi 24)[f],amd radeon rx 6300m (navi 24)[f],2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 6450M (Navi 24),780.0,1600.0,7600.0,50.0,2012.0,AMD Radeon RX 6450M (Navi 24),amd radeon rx 6450m (navi 24),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 6550S (Navi 24),780.0,1600.0,9900.0,50.0,2012.0,AMD Radeon RX 6550S (Navi 24),amd radeon rx 6550s (navi 24),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 6500M (Navi 24)[f],780.0,1600.0,9970.0,50.0,2012.0,AMD Radeon RX 6500M (Navi 24)[f],amd radeon rx 6500m (navi 24)[f],2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 6550M (Navi 24),780.0,1600.0,11600.0,80.0,2012.0,AMD Radeon RX 6550M (Navi 24),amd radeon rx 6550m (navi 24),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 6600S (Navi 23),780.0,1600.0,15630.0,80.0,2012.0,AMD Radeon RX 6600S (Navi 23),amd radeon rx 6600s (navi 23),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 6700S (Navi 23),780.0,1600.0,15840.0,80.0,2012.0,AMD Radeon RX 6700S (Navi 23),amd radeon rx 6700s (navi 23),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 6600M (Navi 23),780.0,1600.0,17550.0,100.0,2012.0,AMD Radeon RX 6600M (Navi 23),amd radeon rx 6600m (navi 23),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 6650M (Navi 23),780.0,1600.0,17700.0,120.0,2012.0,AMD Radeon RX 6650M (Navi 23),amd radeon rx 6650m (navi 23),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 6800S (Navi 23),780.0,1600.0,18430.0,100.0,2012.0,AMD Radeon RX 6800S (Navi 23),amd radeon rx 6800s (navi 23),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 6650M XT (Navi 23),780.0,1600.0,19940.0,120.0,2012.0,AMD Radeon RX 6650M XT (Navi 23),amd radeon rx 6650m xt (navi 23),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 6700M (Navi 22),780.0,1600.0,21209.0,135.0,2012.0,AMD Radeon RX 6700M (Navi 22),amd radeon rx 6700m (navi 22),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 6800M (Navi 22),780.0,1600.0,23550.0,145.0,2012.0,AMD Radeon RX 6800M (Navi 22),amd radeon rx 6800m (navi 22),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 6850M XT (Navi 22),780.0,1600.0,26430.0,165.0,2012.0,AMD Radeon RX 6850M XT (Navi 22),amd radeon rx 6850m xt (navi 22),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 7600S (Navi 33),780.0,1600.0,10750.0,75.0,2012.0,AMD Radeon RX 7600S (Navi 33),amd radeon rx 7600s (navi 33),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 7600M (Navi 33),780.0,1600.0,10750.0,90.0,2012.0,AMD Radeon RX 7600M (Navi 33),amd radeon rx 7600m (navi 33),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 7600M XT (Navi 33),780.0,1600.0,12290.0,120.0,2012.0,AMD Radeon RX 7600M XT (Navi 33),amd radeon rx 7600m xt (navi 33),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 7700S (Navi 33),780.0,1600.0,12290.0,100.0,2012.0,AMD Radeon RX 7700S (Navi 33),amd radeon rx 7700s (navi 33),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 7800M (Navi 32),780.0,1600.0,35870.0,180.0,2012.0,AMD Radeon RX 7800M (Navi 32),amd radeon rx 7800m (navi 32),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon RX 7900M (Navi 31),780.0,1600.0,33640.0,180.0,2012.0,AMD Radeon RX 7900M (Navi 31),amd radeon rx 7900m (navi 31),2.0,128.0,384.0,32.0,16.0
+AMD,FireGL V3600,600.0,500.0,144.0,45.0,2007.0,AMD FireGL V3600,amd firegl v3600,0.25,128.0,120.0,8.0,4.0
+AMD,FireGL V5600,800.0,1100.0,192.0,45.0,2007.0,AMD FireGL V5600,amd firegl v5600,0.5,128.0,120.0,8.0,4.0
+AMD,FireGL V7600,600.0,800.0,288.0,45.0,2007.0,AMD FireGL V7600,amd firegl v7600,0.5,256.0,320.0,16.0,16.0
+AMD,FireGL V7700,775.0,1125.0,496.0,60.0,2012.0,AMD FireGL V7700,amd firegl v7700,0.5,256.0,320.0,16.0,16.0
+AMD,FireGL V8600,688.0,868.0,440.32,45.0,2007.0,AMD FireGL V8600,amd firegl v8600,1.0,512.0,320.0,16.0,16.0
+AMD,FireGL V8650,688.0,868.0,440.32,45.0,2007.0,AMD FireGL V8650,amd firegl v8650,2.0,512.0,320.0,16.0,16.0
+AMD,FirePro 3D V3700,800.0,750.0,64.0,32.0,2008.0,AMD FirePro 3D V3700,amd firepro 3d v3700,0.25,64.0,40.0,4.0,4.0
+AMD,FirePro 3D V3750,550.0,750.0,352.0,48.0,2008.0,AMD FirePro 3D V3750,amd firepro 3d v3750,0.25,128.0,320.0,32.0,8.0
+AMD,FirePro 3D V3800,650.0,800.0,520.0,43.0,2010.0,AMD FirePro 3D V3800,amd firepro 3d v3800,0.5,64.0,400.0,20.0,8.0
+AMD,FirePro 3D V4800,775.0,800.0,620.0,69.0,2010.0,AMD FirePro 3D V4800,amd firepro 3d v4800,1.0,128.0,400.0,20.0,8.0
+AMD,FirePro 3D V5700,700.0,750.0,448.0,58.0,2008.0,AMD FirePro 3D V5700,amd firepro 3d v5700,0.5,128.0,320.0,32.0,8.0
+AMD,FirePro 3D V5800,700.0,800.0,1120.0,74.0,2010.0,AMD FirePro 3D V5800,amd firepro 3d v5800,1.0,128.0,800.0,40.0,16.0
+AMD,FirePro 3D V7750,800.0,800.0,512.0,76.0,2009.0,AMD FirePro 3D V7750,amd firepro 3d v7750,0.25,128.0,320.0,32.0,8.0
+AMD,FirePro 3D V7800,700.0,800.0,2016.0,138.0,2010.0,AMD FirePro 3D V7800,amd firepro 3d v7800,2.0,256.0,1440.0,72.0,32.0
+AMD,FirePro 3D V8700,750.0,750.0,1200.0,151.0,2008.0,AMD FirePro 3D V8700,amd firepro 3d v8700,1.0,256.0,800.0,40.0,16.0
+AMD,FirePro 3D V8750,750.0,800.0,1200.0,154.0,2009.0,AMD FirePro 3D V8750,amd firepro 3d v8750,2.0,256.0,800.0,40.0,16.0
+AMD,FirePro 3D V8800,825.0,800.0,2640.0,208.0,2010.0,AMD FirePro 3D V8800,amd firepro 3d v8800,2.0,256.0,1600.0,80.0,32.0
+AMD,FirePro 3D V9800,850.0,800.0,2720.0,225.0,2010.0,AMD FirePro 3D V9800,amd firepro 3d v9800,4.0,256.0,1600.0,80.0,32.0
+AMD,FirePro V3900,650.0,1600.0,624.0,50.0,2012.0,AMD FirePro V3900,amd firepro v3900,1.0,128.0,480.0,24.0,8.0
+AMD,FirePro V4900,800.0,3000.0,768.0,75.0,2011.0,AMD FirePro V4900,amd firepro v4900,1.0,128.0,480.0,24.0,8.0
+AMD,FirePro V5900,600.0,3000.0,610.0,75.0,2011.0,AMD FirePro V5900,amd firepro v5900,0.5,128.0,320.0,32.0,8.0
+AMD,FirePro V7900,725.0,3000.0,1860.0,150.0,2011.0,AMD FirePro V7900,amd firepro v7900,0.25,64.0,40.0,4.0,4.0
+AMD,FirePro W600,750.0,1600.0,768.0,75.0,2012.0,AMD FirePro W600,amd firepro w600,2.0,128.0,512.0,32.0,16.0
+AMD,FirePro W5000,825.0,1600.0,1267.2,75.0,2012.0,AMD FirePro W5000,amd firepro w5000,2.0,256.0,768.0,48.0,32.0
+AMD,FirePro W7000,950.0,1600.0,2432.0,150.0,2012.0,AMD FirePro W7000,amd firepro w7000,4.0,256.0,1280.0,80.0,32.0
+AMD,FirePro W8000,900.0,1600.0,3225.6,225.0,2012.0,AMD FirePro W8000,amd firepro w8000,4.0,256.0,1792.0,112.0,32.0
+AMD,FirePro W9000,975.0,1600.0,3993.6,274.0,2012.0,AMD FirePro W9000,amd firepro w9000,6.0,384.0,2048.0,128.0,32.0
+AMD,FirePro D300,850.0,1493.2,2176.0,150.0,2014.0,AMD FirePro D300,amd firepro d300,2.0,256.0,1280.0,80.0,32.0
+AMD,FirePro D500,725.0,1493.2,2227.0,274.0,2014.0,AMD FirePro D500,amd firepro d500,3.0,384.0,1536.0,96.0,32.0
+AMD,FirePro D700,850.0,1493.2,3482.0,274.0,2014.0,AMD FirePro D700,amd firepro d700,6.0,384.0,2048.0,128.0,32.0
+AMD,FirePro W2100,630.0,1493.2,403.2,26.0,2014.0,AMD FirePro W2100,amd firepro w2100,2.0,128.0,320.0,20.0,8.0
+AMD,FirePro W4100,630.0,1493.2,645.1,50.0,2014.0,AMD FirePro W4100,amd firepro w4100,2.0,128.0,512.0,32.0,16.0
+AMD,FirePro W5100,930.0,1493.2,1430.0,75.0,2014.0,AMD FirePro W5100,amd firepro w5100,4.0,128.0,768.0,48.0,16.0
+AMD,FirePro W7100,920.0,1493.2,3297.0,150.0,2014.0,AMD FirePro W7100,amd firepro w7100,8.0,256.0,1792.0,112.0,32.0
+AMD,FirePro W8100,824.0,1493.2,4218.9,220.0,2014.0,AMD FirePro W8100,amd firepro w8100,8.0,512.0,2560.0,160.0,64.0
+AMD,FirePro W9100,930.0,1493.2,5237.8,275.0,2014.0,AMD FirePro W9100,amd firepro w9100,16.0,512.0,2816.0,176.0,64.0
+AMD,FirePro W4300,930.0,1439.8,1428.5,50.0,2015.0,AMD FirePro W4300,amd firepro w4300,4.0,128.0,768.0,48.0,16.0
+AMD,Radeon Pro Duo (Fiji),780.0,1600.0,2.0,60.0,2012.0,AMD Radeon Pro Duo (Fiji),amd radeon pro duo (fiji),4.0,4096.0,4096.0,256.0,64.0
+AMD,Radeon Pro Duo (Polaris 10),780.0,1600.0,2.0,60.0,2012.0,AMD Radeon Pro Duo (Polaris 10),amd radeon pro duo (polaris 10),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro SSG (Fiji),780.0,1600.0,8601.0,60.0,2012.0,AMD Radeon Pro SSG (Fiji),amd radeon pro ssg (fiji),4.0,4096.0,4096.0,256.0,64.0
+AMD,Radeon Pro SSG (Vega 10),780.0,1600.0,23.0,60.0,2012.0,AMD Radeon Pro SSG (Vega 10),amd radeon pro ssg (vega 10),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Vega Frontier Edition (Vega 10),780.0,1600.0,22.0,60.0,2012.0,AMD Radeon Vega Frontier Edition (Vega 10),amd radeon vega frontier edition (vega 10),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Vega Frontier Edition (Liquid-cooled) (Vega 10),780.0,1600.0,22.0,60.0,2012.0,AMD Radeon Vega Frontier Edition (Liquid-cooled) (Vega 10),amd radeon vega frontier edition (liquid-cooled) (vega 10),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro WX 2100 (Polaris 12),780.0,1600.0,947.0,60.0,2012.0,AMD Radeon Pro WX 2100 (Polaris 12),amd radeon pro wx 2100 (polaris 12),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro WX 3100 (Polaris 12),780.0,1600.0,947.0,60.0,2012.0,AMD Radeon Pro WX 3100 (Polaris 12),amd radeon pro wx 3100 (polaris 12),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro WX 4100 (Polaris 11),780.0,1600.0,2.0,60.0,2012.0,AMD Radeon Pro WX 4100 (Polaris 11),amd radeon pro wx 4100 (polaris 11),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro WX 5100 (Polaris 10),780.0,1600.0,2.0,60.0,2012.0,AMD Radeon Pro WX 5100 (Polaris 10),amd radeon pro wx 5100 (polaris 10),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro WX 7100 (Polaris 10),780.0,1600.0,4.0,60.0,2012.0,AMD Radeon Pro WX 7100 (Polaris 10),amd radeon pro wx 7100 (polaris 10),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro WX 9100 (Vega 10),780.0,1600.0,19.0,60.0,2012.0,AMD Radeon Pro WX 9100 (Vega 10),amd radeon pro wx 9100 (vega 10),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro WX 3200 (Polaris 23),780.0,1600.0,1658.0,60.0,2012.0,AMD Radeon Pro WX 3200 (Polaris 23),amd radeon pro wx 3200 (polaris 23),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro WX 8200 (Vega 10),780.0,1600.0,17.0,60.0,2012.0,AMD Radeon Pro WX 8200 (Vega 10),amd radeon pro wx 8200 (vega 10),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro Vega II (Vega 20),780.0,1600.0,28180.0,60.0,2012.0,AMD Radeon Pro Vega II (Vega 20),amd radeon pro vega ii (vega 20),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro Vega II Duo (Vega 20),780.0,1600.0,2.0,60.0,2012.0,AMD Radeon Pro Vega II Duo (Vega 20),amd radeon pro vega ii duo (vega 20),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro 5300 (Navi 14),780.0,1600.0,5.0,130.0,2012.0,AMD Radeon Pro 5300 (Navi 14),amd radeon pro 5300 (navi 14),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro 5500 XT (Navi 14),780.0,1600.0,7.0,130.0,2012.0,AMD Radeon Pro 5500 XT (Navi 14),amd radeon pro 5500 xt (navi 14),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro 5700 (Navi 10),780.0,1600.0,11.0,130.0,2012.0,AMD Radeon Pro 5700 (Navi 10),amd radeon pro 5700 (navi 10),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro 5700 XT (Navi 10),780.0,1600.0,12.0,130.0,2012.0,AMD Radeon Pro 5700 XT (Navi 10),amd radeon pro 5700 xt (navi 10),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro W5500 (Navi 14),780.0,1600.0,9.0,125.0,2012.0,AMD Radeon Pro W5500 (Navi 14),amd radeon pro w5500 (navi 14),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro W5700 (Navi 10),780.0,1600.0,12.0,205.0,2012.0,AMD Radeon Pro W5700 (Navi 10),amd radeon pro w5700 (navi 10),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro W5500X (Navi 14),780.0,1600.0,11200.0,130.0,2012.0,AMD Radeon Pro W5500X (Navi 14),amd radeon pro w5500x (navi 14),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro W5700X (Navi 10),780.0,1600.0,12.0,250.0,2012.0,AMD Radeon Pro W5700X (Navi 10),amd radeon pro w5700x (navi 10),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro W6300 (Navi 24),780.0,1600.0,4.0,25.0,2012.0,AMD Radeon Pro W6300 (Navi 24),amd radeon pro w6300 (navi 24),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro W6400 (Navi 24),780.0,1600.0,6.0,50.0,2012.0,AMD Radeon Pro W6400 (Navi 24),amd radeon pro w6400 (navi 24),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro W6600 (Navi 23),780.0,1600.0,16.0,130.0,2012.0,AMD Radeon Pro W6600 (Navi 23),amd radeon pro w6600 (navi 23),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro W6800 (Navi 21),780.0,1600.0,31.0,250.0,2012.0,AMD Radeon Pro W6800 (Navi 21),amd radeon pro w6800 (navi 21),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro W6600X (Navi 23),780.0,1600.0,19673.0,120.0,2012.0,AMD Radeon Pro W6600X (Navi 23),amd radeon pro w6600x (navi 23),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro W6800X (Navi 21),780.0,1600.0,27.0,300.0,2012.0,AMD Radeon Pro W6800X (Navi 21),amd radeon pro w6800x (navi 21),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro W6800X Duo (Navi 21),780.0,1600.0,2.0,400.0,2012.0,AMD Radeon Pro W6800X Duo (Navi 21),amd radeon pro w6800x duo (navi 21),32.0,256.0,3840.0,240.0,96.0
+AMD,Radeon Pro W6900X (Navi 21),780.0,1600.0,1.0,60.0,2012.0,AMD Radeon Pro W6900X (Navi 21),amd radeon pro w6900x (navi 21),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro W7500 (Navi 33),780.0,1600.0,24.37,70.0,2012.0,AMD Radeon Pro W7500 (Navi 33),amd radeon pro w7500 (navi 33),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro W7600 (Navi 33),780.0,1600.0,39.98,130.0,2012.0,AMD Radeon Pro W7600 (Navi 33),amd radeon pro w7600 (navi 33),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro W7700 (Navi 32),780.0,1600.0,56.54,190.0,2012.0,AMD Radeon Pro W7700 (Navi 32),amd radeon pro w7700 (navi 32),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro W7800 (Navi 31),780.0,1600.0,90.5,260.0,2012.0,AMD Radeon Pro W7800 (Navi 31),amd radeon pro w7800 (navi 31),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro W7800 48GB (Navi 31),780.0,1600.0,90.5,281.0,2012.0,AMD Radeon Pro W7800 48GB (Navi 31),amd radeon pro w7800 48gb (navi 31),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro W7900 Dual Slot (Navi 31),780.0,1600.0,122.6,295.0,2012.0,AMD Radeon Pro W7900 Dual Slot (Navi 31),amd radeon pro w7900 dual slot (navi 31),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro W7900 (Navi 31),780.0,1600.0,122.6,295.0,2012.0,AMD Radeon Pro W7900 (Navi 31),amd radeon pro w7900 (navi 31),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon AI Pro R9600D (Navi 48),780.0,1600.0,49.6,60.0,2012.0,AMD Radeon AI Pro R9600D (Navi 48),amd radeon ai pro r9600d (navi 48),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon AI Pro R9600 (Navi 48),780.0,1600.0,49.6,60.0,2012.0,AMD Radeon AI Pro R9600 (Navi 48),amd radeon ai pro r9600 (navi 48),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon AI Pro R9700S (Navi 48),780.0,1600.0,54.4,60.0,2012.0,AMD Radeon AI Pro R9700S (Navi 48),amd radeon ai pro r9700s (navi 48),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon AI Pro R9700 (Navi 48),780.0,1600.0,54.4,60.0,2012.0,AMD Radeon AI Pro R9700 (Navi 48),amd radeon ai pro r9700 (navi 48),2.0,128.0,384.0,32.0,16.0
+AMD,Mobility FireGL V5600  (M76-GL),600.0,775.0,120.0,45.0,2007.0,AMD Mobility FireGL V5600  (M76-GL),amd mobility firegl v5600  (m76-gl),0.25,128.0,120.0,8.0,4.0
+AMD,Mobility FireGL V5700  (M86-GL),600.0,750.0,144.0,65.0,2008.0,AMD Mobility FireGL V5700  (M86-GL),amd mobility firegl v5700  (m86-gl),0.5,128.0,80.0,16.0,8.0
+AMD,Mobility FireGL V5725  (M86-GL),591.5,800.0,163.2,50.5,2009.0,AMD Mobility FireGL V5725  (M86-GL),amd mobility firegl v5725  (m86-gl),1.0,128.0,96.0,16.0,4.0
+AMD,FirePro M5725  (M96 GL),591.5,800.0,432.0,50.5,2009.0,AMD FirePro M5725  (M96 GL),amd firepro m5725  (m96 gl),1.0,128.0,96.0,16.0,4.0
+AMD,FirePro M5800  (Madison XT GL),650.0,800.0,520.0,31.0,2010.0,AMD FirePro M5800  (Madison XT GL),amd firepro m5800  (madison xt gl),1.0,128.0,144.0,20.0,8.0
+AMD,FirePro M3900  (Seymour XT),725.0,3000.0,224.0,75.0,2011.0,AMD FirePro M3900  (Seymour XT),amd firepro m3900  (seymour xt),1.0,128.0,288.0,24.0,16.0
+AMD,FirePro M5950  (Whistler XT),725.0,3000.0,696.0,75.0,2011.0,AMD FirePro M5950  (Whistler XT),amd firepro m5950  (whistler xt),1.0,128.0,288.0,24.0,16.0
+AMD,FirePro M7740  (M97XT GL),591.5,800.0,832.0,50.5,2009.0,AMD FirePro M7740  (M97XT GL),amd firepro m7740  (m97xt gl),1.0,128.0,96.0,16.0,4.0
+AMD,FirePro M7820  (Juniper XT),650.0,800.0,1120.0,31.0,2010.0,AMD FirePro M7820  (Juniper XT),amd firepro m7820  (juniper xt),1.0,128.0,144.0,20.0,8.0
+AMD,FirePro M8900  (Blackcomb XT GL),725.0,3000.0,1310.0,75.0,2011.0,AMD FirePro M8900  (Blackcomb XT GL),amd firepro m8900  (blackcomb xt gl),1.0,128.0,288.0,24.0,16.0
+AMD,FirePro M2000  (Turks GL),780.0,1600.0,480.0,60.0,2012.0,AMD FirePro M2000  (Turks GL),amd firepro m2000  (turks gl),2.0,128.0,384.0,32.0,16.0
+AMD,FirePro M4000  (Chelsea XT GL),780.0,1600.0,614.0,60.0,2012.0,AMD FirePro M4000  (Chelsea XT GL),amd firepro m4000  (chelsea xt gl),2.0,128.0,384.0,32.0,16.0
+AMD,FirePro M6000  (Heathrow XT GL),780.0,1600.0,960.0,60.0,2012.0,AMD FirePro M6000  (Heathrow XT GL),amd firepro m6000  (heathrow xt gl),2.0,128.0,384.0,32.0,16.0
+AMD,FirePro M4100  (Mars),875.0,1546.6,514.0,47.0,2013.0,AMD FirePro M4100  (Mars),amd firepro m4100  (mars),2.0,256.0,768.0,64.0,24.0
+AMD,FirePro W4170M  (Mars XTX),900.0,1493.2,691.2,75.0,2014.0,AMD FirePro W4170M  (Mars XTX),amd firepro w4170m  (mars xtx),2.0,192.0,960.0,80.0,24.0
+AMD,FirePro W4190M  (Opal),1000.0,1439.8,634.0,75.0,2015.0,AMD FirePro W4190M  (Opal),amd firepro w4190m  (opal),2.0,128.0,384.0,24.0,8.0
+AMD,FirePro M5100  (Venus XT),875.0,1546.6,992.0,47.0,2013.0,AMD FirePro M5100  (Venus XT),amd firepro m5100  (venus xt),2.0,256.0,768.0,64.0,24.0
+AMD,FirePro W5130M  (Tropo LE),1000.0,1439.8,950.0,75.0,2015.0,AMD FirePro W5130M  (Tropo LE),amd firepro w5130m  (tropo le),2.0,128.0,704.0,44.0,16.0
+AMD,FirePro W5170M  (Tropo XT),900.0,1493.2,1180.0,75.0,2014.0,AMD FirePro W5170M  (Tropo XT),amd firepro w5170m  (tropo xt),2.0,192.0,960.0,80.0,24.0
+AMD,FirePro M6100  (Saturn XT GL),875.0,1546.6,1651.2,47.0,2013.0,AMD FirePro M6100  (Saturn XT GL),amd firepro m6100  (saturn xt gl),2.0,256.0,768.0,64.0,24.0
+AMD,FirePro W6150M  (Saturn XT GL),1000.0,1439.8,1651.0,75.0,2015.0,AMD FirePro W6150M  (Saturn XT GL),amd firepro w6150m  (saturn xt gl),2.0,128.0,704.0,44.0,16.0
+AMD,FirePro W6170M  (Saturn XT GL),900.0,1493.2,1651.0,75.0,2014.0,AMD FirePro W6170M  (Saturn XT GL),amd firepro w6170m  (saturn xt gl),2.0,192.0,960.0,80.0,24.0
+AMD,FirePro W7170M  (Amethyst XT),1000.0,1439.8,2960.0,75.0,2015.0,AMD FirePro W7170M  (Amethyst XT),amd firepro w7170m  (amethyst xt),2.0,128.0,704.0,44.0,16.0
+AMD,Radeon Pro WX 2100 (Mobile) (Polaris 12),780.0,1600.0,947.2,35.0,2012.0,AMD Radeon Pro WX 2100 (Mobile) (Polaris 12),amd radeon pro wx 2100 (mobile) (polaris 12),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro WX 3100 (Mobile) (Polaris 12),780.0,1600.0,947.2,50.0,2012.0,AMD Radeon Pro WX 3100 (Mobile) (Polaris 12),amd radeon pro wx 3100 (mobile) (polaris 12),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro WX 4130 (Mobile) (Polaris 11),780.0,1600.0,1.0,50.0,2012.0,AMD Radeon Pro WX 4130 (Mobile) (Polaris 11),amd radeon pro wx 4130 (mobile) (polaris 11),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro WX 4150 (Mobile) (Polaris 11),780.0,1600.0,1.0,45.0,2012.0,AMD Radeon Pro WX 4150 (Mobile) (Polaris 11),amd radeon pro wx 4150 (mobile) (polaris 11),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro WX 4170 (Mobile) (Polaris 11),780.0,1600.0,2.0,50.0,2012.0,AMD Radeon Pro WX 4170 (Mobile) (Polaris 11),amd radeon pro wx 4170 (mobile) (polaris 11),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro WX 7100 (Mobile) (Polaris 10),780.0,1600.0,5.0,100.0,2012.0,AMD Radeon Pro WX 7100 (Mobile) (Polaris 10),amd radeon pro wx 7100 (mobile) (polaris 10),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro WX 7130 (Mobile) (Polaris 10),780.0,1600.0,5.0,100.0,2012.0,AMD Radeon Pro WX 7130 (Mobile) (Polaris 10),amd radeon pro wx 7130 (mobile) (polaris 10),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro 450 (Polaris 11),780.0,1600.0,1024.0,35.0,2012.0,AMD Radeon Pro 450 (Polaris 11),amd radeon pro 450 (polaris 11),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro 455 (Polaris 11),780.0,1600.0,1313.0,35.0,2012.0,AMD Radeon Pro 455 (Polaris 11),amd radeon pro 455 (polaris 11),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro 460 (Polaris 11),780.0,1600.0,1.0,35.0,2012.0,AMD Radeon Pro 460 (Polaris 11),amd radeon pro 460 (polaris 11),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro 555 (Polaris 21),780.0,1600.0,1306.0,50.0,2012.0,AMD Radeon Pro 555 (Polaris 21),amd radeon pro 555 (polaris 21),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro 555X (Polaris 21),780.0,1600.0,1393.0,50.0,2012.0,AMD Radeon Pro 555X (Polaris 21),amd radeon pro 555x (polaris 21),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro 560 (Polaris 21),780.0,1600.0,1858.0,50.0,2012.0,AMD Radeon Pro 560 (Polaris 21),amd radeon pro 560 (polaris 21),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro 560X (Polaris 21),780.0,1600.0,2056.0,75.0,2012.0,AMD Radeon Pro 560X (Polaris 21),amd radeon pro 560x (polaris 21),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro 570 (Polaris 20),780.0,1600.0,3.0,120.0,2012.0,AMD Radeon Pro 570 (Polaris 20),amd radeon pro 570 (polaris 20),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro 570X (Polaris 20),780.0,1600.0,3.0,150.0,2012.0,AMD Radeon Pro 570X (Polaris 20),amd radeon pro 570x (polaris 20),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro 575 (Polaris 20),780.0,1600.0,4489.0,120.0,2012.0,AMD Radeon Pro 575 (Polaris 20),amd radeon pro 575 (polaris 20),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro 575X (Polaris 20),780.0,1600.0,4489.0,150.0,2012.0,AMD Radeon Pro 575X (Polaris 20),amd radeon pro 575x (polaris 20),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro 580 (Polaris 10),780.0,1600.0,5.0,150.0,2012.0,AMD Radeon Pro 580 (Polaris 10),amd radeon pro 580 (polaris 10),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro 580X (Polaris 10),780.0,1600.0,5.0,185.0,2012.0,AMD Radeon Pro 580X (Polaris 10),amd radeon pro 580x (polaris 10),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro WX 3200 (Mobile) (Polaris 23 XT GLM),780.0,1600.0,1.0,65.0,2012.0,AMD Radeon Pro WX 3200 (Mobile) (Polaris 23 XT GLM),amd radeon pro wx 3200 (mobile) (polaris 23 xt glm),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro Vega 16 (Vega 12),780.0,1600.0,3.0,50.0,2012.0,AMD Radeon Pro Vega 16 (Vega 12),amd radeon pro vega 16 (vega 12),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro Vega 20 (Vega 12),780.0,1600.0,4.0,50.0,2012.0,AMD Radeon Pro Vega 20 (Vega 12),amd radeon pro vega 20 (vega 12),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro Vega 48 (Vega 10),780.0,1600.0,14746.0,60.0,2012.0,AMD Radeon Pro Vega 48 (Vega 10),amd radeon pro vega 48 (vega 10),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro Vega 56 (Vega 10),780.0,1600.0,16.0,120.0,2012.0,AMD Radeon Pro Vega 56 (Vega 10),amd radeon pro vega 56 (vega 10),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro Vega 64 (Vega 10),780.0,1600.0,20.0,60.0,2012.0,AMD Radeon Pro Vega 64 (Vega 10),amd radeon pro vega 64 (vega 10),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro Vega 64X (Vega 10),780.0,1600.0,20.0,60.0,2012.0,AMD Radeon Pro Vega 64X (Vega 10),amd radeon pro vega 64x (vega 10),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro 5300M (Navi 14),780.0,1600.0,5.0,50.0,2012.0,AMD Radeon Pro 5300M (Navi 14),amd radeon pro 5300m (navi 14),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro 5500M (Navi 14),780.0,1600.0,6.0,50.0,2012.0,AMD Radeon Pro 5500M (Navi 14),amd radeon pro 5500m (navi 14),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro 5600M (Navi 12),780.0,1600.0,10.0,50.0,2012.0,AMD Radeon Pro 5600M (Navi 12),amd radeon pro 5600m (navi 12),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro W5500M (Navi 14),780.0,1600.0,5.0,65.0,2012.0,AMD Radeon Pro W5500M (Navi 14),amd radeon pro w5500m (navi 14),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro W6300M (Navi 24),780.0,1600.0,6801.0,25.0,2012.0,AMD Radeon Pro W6300M (Navi 24),amd radeon pro w6300m (navi 24),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro W6500M (Navi 24),780.0,1600.0,10478.0,35.0,2012.0,AMD Radeon Pro W6500M (Navi 24),amd radeon pro w6500m (navi 24),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro W6600M (Navi 23),780.0,1600.0,15.0,65.0,2012.0,AMD Radeon Pro W6600M (Navi 23),amd radeon pro w6600m (navi 23),2.0,128.0,384.0,32.0,16.0
+AMD,Stream Processor (R580),600.0,775.0,375.0,165.0,2006.0,AMD Stream Processor (R580),amd stream processor (r580),1.0,256.0,48.0,16.0,16.0
+AMD,FireStream 9170 (RV670),800.0,775.0,512.0,105.0,2007.0,AMD FireStream 9170 (RV670),amd firestream 9170 (rv670),0.25,128.0,68.0,8.0,4.0
+AMD,FireStream 9250 (RV770),625.0,750.0,1000.0,150.0,2008.0,AMD FireStream 9250 (RV770),amd firestream 9250 (rv770),0.5,128.0,80.0,16.0,8.0
+AMD,FireStream 9270 (RV770),750.0,750.0,1200.0,160.0,2008.0,AMD FireStream 9270 (RV770),amd firestream 9270 (rv770),0.5,128.0,80.0,16.0,8.0
+AMD,FireStream 9350 (Cypress XT),700.0,800.0,2016.0,150.0,2010.0,AMD FireStream 9350 (Cypress XT),amd firestream 9350 (cypress xt),1.0,128.0,144.0,20.0,8.0
+AMD,FireStream 9370 (Cypress XT),825.0,800.0,2640.0,225.0,2010.0,AMD FireStream 9370 (Cypress XT),amd firestream 9370 (cypress xt),1.0,128.0,144.0,20.0,8.0
+AMD,FirePro RG220,500.0,800.0,80.0,35.0,2010.0,AMD FirePro RG220,amd firepro rg220,0.5,256.0,80.0,8.0,4.0
+AMD,FirePro R5000,825.0,1546.6,1267.2,150.0,2013.0,AMD FirePro R5000,amd firepro r5000,2.0,256.0,768.0,48.0,32.0
+AMD,FirePro S4000x,950.0,1493.2,992.0,45.0,2014.0,AMD FirePro S4000x,amd firepro s4000x,2.0,128.0,640.0,40.0,16.0
+AMD,FirePro S7000,950.0,1600.0,2432.0,150.0,2012.0,AMD FirePro S7000,amd firepro s7000,4.0,256.0,1280.0,80.0,32.0
+AMD,FirePro S7100X,723.0,1386.4,2961.0,100.0,2016.0,AMD FirePro S7100X,amd firepro s7100x,8.0,256.0,2048.0,128.0,32.0
+AMD,FirePro S7150,1050.0,1386.4,3763.0,150.0,2016.0,AMD FirePro S7150,amd firepro s7150,8.0,256.0,2048.0,128.0,32.0
+AMD,FirePro S7150 X2,1050.0,1386.4,7540.0,265.0,2016.0,AMD FirePro S7150 X2,amd firepro s7150 x2,8.0,256.0,1792.0,112.0,32.0
+AMD,FirePro S9000,900.0,1600.0,3225.6,225.0,2012.0,AMD FirePro S9000,amd firepro s9000,6.0,384.0,1792.0,112.0,32.0
+AMD,FirePro S9050,900.0,1493.2,3225.6,225.0,2014.0,AMD FirePro S9050,amd firepro s9050,12.0,384.0,1792.0,112.0,32.0
+AMD,FirePro S9100,824.0,1493.2,4219.0,225.0,2014.0,AMD FirePro S9100,amd firepro s9100,12.0,512.0,2560.0,160.0,64.0
+AMD,FirePro S9150,900.0,1493.2,5070.0,235.0,2014.0,AMD FirePro S9150,amd firepro s9150,16.0,512.0,2816.0,176.0,64.0
+AMD,FirePro S9170,930.0,1439.8,5240.0,275.0,2015.0,AMD FirePro S9170,amd firepro s9170,32.0,512.0,2816.0,176.0,64.0
+AMD,FirePro S9300 x2,850.0,1386.4,13900.0,300.0,2016.0,AMD FirePro S9300 x2,amd firepro s9300 x2,4.0,4096.0,4096.0,256.0,64.0
+AMD,FirePro S10000,825.0,1600.0,5913.6,375.0,2012.0,AMD FirePro S10000,amd firepro s10000,3.0,384.0,1792.0,112.0,32.0
+AMD,FirePro S10000 passive,825.0,1600.0,5913.6,375.0,2012.0,AMD FirePro S10000 passive,amd firepro s10000 passive,3.0,384.0,1792.0,112.0,32.0
+AMD,Radeon Sky 500,950.0,1546.6,2432.0,150.0,2013.0,AMD Radeon Sky 500,amd radeon sky 500,4.0,256.0,1280.0,80.0,32.0
+AMD,Radeon Sky 700,900.0,1546.6,3225.6,225.0,2013.0,AMD Radeon Sky 700,amd radeon sky 700,6.0,384.0,1792.0,112.0,32.0
+AMD,Radeon Sky 900,825.0,1546.6,5913.6,300.0,2013.0,AMD Radeon Sky 900,amd radeon sky 900,3.0,384.0,1792.0,112.0,32.0
+AMD,Radeon Pro V320 (Vega 10),780.0,1600.0,13.0,230.0,2012.0,AMD Radeon Pro V320 (Vega 10),amd radeon pro v320 (vega 10),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro V340 (Vega 10),780.0,1600.0,2.0,300.0,2012.0,AMD Radeon Pro V340 (Vega 10),amd radeon pro v340 (vega 10),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro V520 (Navi 12),780.0,1600.0,9.0,225.0,2012.0,AMD Radeon Pro V520 (Navi 12),amd radeon pro v520 (navi 12),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro V620 (Navi 21),780.0,1600.0,33.0,300.0,2012.0,AMD Radeon Pro V620 (Navi 21),amd radeon pro v620 (navi 21),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon Pro V710 (Navi 32),780.0,1600.0,55296.0,158.0,2012.0,AMD Radeon Pro V710 (Navi 32),amd radeon pro v710 (navi 32),2.0,128.0,384.0,32.0,16.0
+AMD,Radeon E2400 (RV610),600.0,775.0,48.0,7.0,2007.0,AMD Radeon E2400 (RV610),amd radeon e2400 (rv610),0.25,128.0,68.0,8.0,4.0
+AMD,Radeon E4690 (RV730),600.0,800.0,384.0,8.0,2009.0,AMD Radeon E4690 (RV730),amd radeon e4690 (rv730),1.0,128.0,96.0,16.0,4.0
+AMD,Radeon E6460 (Caicos),600.0,3000.0,192.0,19.0,2011.0,AMD Radeon E6460 (Caicos),amd radeon e6460 (caicos),1.0,128.0,288.0,24.0,16.0
+AMD,Radeon E6465 (Caicos),600.0,1439.8,192.0,20.0,2015.0,AMD Radeon E6465 (Caicos),amd radeon e6465 (caicos),2.0,128.0,704.0,44.0,16.0
+AMD,Radeon E6760 (Turks),600.0,3000.0,576.0,37.0,2011.0,AMD Radeon E6760 (Turks),amd radeon e6760 (turks),1.0,128.0,288.0,24.0,16.0
+AMD,Radeon E8860 (Venus),625.0,1493.2,768.0,37.0,2014.0,AMD Radeon E8860 (Venus),amd radeon e8860 (venus),2.0,192.0,960.0,80.0,24.0
+AMD,Radeon E8870 (Saturn),1000.0,1439.8,1536.0,75.0,2015.0,AMD Radeon E8870 (Saturn),amd radeon e8870 (saturn),2.0,128.0,704.0,44.0,16.0
+AMD,Radeon E8950 (Amethyst),735.0,1439.8,3011.0,95.0,2015.0,AMD Radeon E8950 (Amethyst),amd radeon e8950 (amethyst),2.0,128.0,704.0,44.0,16.0
+AMD,Radeon E9171 (Polaris12),1124.0,1333.0,1150.0,35.0,2017.0,AMD Radeon E9171 (Polaris12),amd radeon e9171 (polaris12),2.75,128.0,768.0,48.0,28.0
+AMD,Radeon E9172 (Polaris12),1124.0,1333.0,1150.0,35.0,2017.0,AMD Radeon E9172 (Polaris12),amd radeon e9172 (polaris12),2.75,128.0,768.0,48.0,28.0
+AMD,Radeon E9173 (Polaris12),1124.0,1333.0,1150.0,35.0,2017.0,AMD Radeon E9173 (Polaris12),amd radeon e9173 (polaris12),2.75,128.0,768.0,48.0,28.0
+AMD,Radeon E9174 (Polaris12),1124.0,1333.0,1150.0,50.0,2017.0,AMD Radeon E9174 (Polaris12),amd radeon e9174 (polaris12),2.75,128.0,768.0,48.0,28.0
+AMD,Radeon E9175 (Polaris12),1124.0,1333.0,1150.0,50.0,2017.0,AMD Radeon E9175 (Polaris12),amd radeon e9175 (polaris12),2.75,128.0,768.0,48.0,28.0
+AMD,Radeon E9260 (Polaris11),1750.0,1386.4,2500.0,50.0,2016.0,AMD Radeon E9260 (Polaris11),amd radeon e9260 (polaris11),7.0,256.0,1856.0,116.0,32.0
+AMD,Radeon E9390 (Polaris10),1086.0,5666.5,3892.0,75.0,2019.0,AMD Radeon E9390 (Polaris10),amd radeon e9390 (polaris10),6.0,192.0,1920.0,120.0,48.0
+AMD,Radeon E9550 (Polaris10),1243.0,1386.4,5728.0,95.0,2016.0,AMD Radeon E9550 (Polaris10),amd radeon e9550 (polaris10),7.0,256.0,1856.0,116.0,32.0
+AMD,Radeon E9560 (Polaris10),1243.0,5666.5,5728.0,130.0,2019.0,AMD Radeon E9560 (Polaris10),amd radeon e9560 (polaris10),6.0,192.0,1920.0,120.0,48.0
+AMD,Radeon E9565 (Polaris10),1243.0,7833.25,5728.0,135.0,2020.0,AMD Radeon E9565 (Polaris10),amd radeon e9565 (polaris10),8.0,256.0,3072.0,172.0,64.0
+AMD,Project Dolphin (GameCube),162.0,775.0,7.5,155.0,2001.0,AMD Project Dolphin (GameCube),amd project dolphin (gamecube),0.75,320.0,96.0,24.0,20.0
+AMD,Xenon (Xbox 360),500.0,775.0,240.0,155.0,2005.0,AMD Xenon (Xbox 360),amd xenon (xbox 360),0.75,320.0,96.0,24.0,20.0
+AMD,Revolution (Wii),243.0,775.0,11.25,155.0,2006.0,AMD Revolution (Wii),amd revolution (wii),0.75,320.0,96.0,24.0,20.0
+AMD,Project Café (Wii U),550.0,1600.0,176.0,60.0,2012.0,AMD Project Café (Wii U),amd project café (wii u),2.0,128.0,384.0,32.0,16.0
+AMD,Durango (Xbox One),853.0,1546.6,1310.2,47.0,2013.0,AMD Durango (Xbox One),amd durango (xbox one),2.0,256.0,768.0,64.0,24.0
+AMD,Liverpool (PlayStation 4),800.0,1546.6,1843.2,47.0,2013.0,AMD Liverpool (PlayStation 4),amd liverpool (playstation 4),2.0,256.0,768.0,64.0,24.0
+AMD,Neo (PlayStation 4 Pro),911.0,1386.4,4197.8,97.5,2016.0,AMD Neo (PlayStation 4 Pro),amd neo (playstation 4 pro),7.0,256.0,1856.0,116.0,32.0
+AMD,Scorpio Engine (Xbox One X),1172.0,1333.0,6000.6,51.5,2017.0,AMD Scorpio Engine (Xbox One X),amd scorpio engine (xbox one x),2.75,128.0,768.0,48.0,28.0
+AMD,Lockhart (Xbox Series S),1565.0,7833.25,32000.0,142.5,2020.0,AMD Lockhart (Xbox Series S),amd lockhart (xbox series s),8.0,256.0,3072.0,172.0,64.0
+AMD,Anaconda (Xbox Series X),1825.0,7833.25,32000.0,142.5,2020.0,AMD Anaconda (Xbox Series X),amd anaconda (xbox series x),8.0,256.0,3072.0,172.0,64.0
+AMD,Oberon (PlayStation 5),2233.0,7833.25,32000.0,142.5,2020.0,AMD Oberon (PlayStation 5),amd oberon (playstation 5),8.0,256.0,3072.0,172.0,64.0
+AMD,Aerith (Steam Deck),1000.0,8033.25,32000.0,262.5,2022.0,AMD Aerith (Steam Deck),amd aerith (steam deck),12.0,256.0,5888.0,184.0,96.0
+AMD,Radeon 740M - Phoenix (ROG Ally),2500.0,6066.5,32000.0,115.0,2023.0,AMD Radeon 740M - Phoenix (ROG Ally),amd radeon 740m - phoenix (rog ally),12.0,192.0,5888.0,184.0,64.0
+AMD,Radeon 780M - Phoenix (ROG Ally Extreme),2700.0,6066.5,32000.0,115.0,2023.0,AMD Radeon 780M - Phoenix (ROG Ally Extreme),amd radeon 780m - phoenix (rog ally extreme),12.0,192.0,5888.0,184.0,64.0
+AMD,Viola (PlayStation 5 Pro),2170.0,4099.75,32000.0,220.0,2024.0,AMD Viola (PlayStation 5 Pro),amd viola (playstation 5 pro),12.0,192.0,5888.0,184.0,64.0
