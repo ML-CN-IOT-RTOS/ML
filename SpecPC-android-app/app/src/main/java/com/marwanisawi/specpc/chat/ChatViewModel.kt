@@ -5,40 +5,90 @@ import androidx.lifecycle.viewModelScope
 import com.marwanisawi.specpc.data.ChatMessage
 import com.marwanisawi.specpc.data.ChatUiState
 import com.marwanisawi.specpc.data.PcSpec
-import com.marwanisawi.specpc.data.SpecOptions
+import com.marwanisawi.specpc.data.ServerStatus
+import com.marwanisawi.specpc.network.GpuSearchItem
+import com.marwanisawi.specpc.network.PredictRequest
+import com.marwanisawi.specpc.network.PredictResponse
+import com.marwanisawi.specpc.network.SpecPcApiClient
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
+import retrofit2.HttpException
 import java.util.UUID
-import kotlin.random.Random
+import kotlin.math.roundToInt
 
 class ChatViewModel : ViewModel() {
+    private val api = SpecPcApiClient.service
 
     private val _uiState = MutableStateFlow(value = ChatUiState())
     val uiState: StateFlow<ChatUiState> = _uiState.asStateFlow()
 
-    fun onBannerClick() {
-        _uiState.update { it.copy(isSpecSheetVisible = true) }
+    private var cpuSearchJob: Job? = null
+    private var gpuSearchJob: Job? = null
+    private var gameSearchJob: Job? = null
+
+    init {
+        checkServerAndPreload()
+        startStatusPolling()
     }
 
-    fun onSheetDismissed() {
-        _uiState.update { it.copy(isSpecSheetVisible = false) }
+    private fun checkServerAndPreload() {
+        viewModelScope.launch {
+            try {
+                val health = api.healthCheck()
+                val status =
+                    if (health.status == "updating") ServerStatus.UPDATING
+                    else ServerStatus.READY
+                _uiState.update { it.copy(serverStatus = status) }
+                val cpus = api.searchCpus(query = "", limit = 25).results
+                val gpus = api.searchGpus(query = "", limit = 25).results
+                val games = api.searchGames(query = "", limit = 25).results
+                _uiState.update {
+                    it.copy(cpuSuggestions = cpus, gpuSuggestions = gpus, gameSuggestions = games)
+                }
+            } catch (_: Exception) {
+                _uiState.update { it.copy(serverStatus = ServerStatus.OFFLINE) }
+            }
+        }
     }
 
+    fun onBannerClick() = _uiState.update { it.copy(isSpecSheetVisible = true) }
+    fun onSheetDismissed() = _uiState.update { it.copy(isSpecSheetVisible = false) }
+
+    fun onCpuQueryChanged(query: String) {
+        _uiState.update { it.copy(draftSpec = it.draftSpec.copy(cpu = query)) }
+        cpuSearchJob?.cancel()
+        cpuSearchJob = viewModelScope.launch {
+            delay(timeMillis = 250)
+            runCatching { api.searchCpus(query, limit = 25).results }
+                .onSuccess { list -> _uiState.update { it.copy(cpuSuggestions = list) } }
+        }
+    }
 
     fun onCpuSelected(cpu: String) {
         _uiState.update { it.copy(draftSpec = it.draftSpec.copy(cpu = cpu)) }
     }
 
-    fun onGpuSelected(gpu: String) {
-        _uiState.update { state ->
-            state.copy(
-                draftSpec = state.draftSpec.copy(
-                    gpu = gpu,
-                    vramGb = SpecOptions.vramForGpu(gpu)
+    fun onGpuQueryChanged(query: String) {
+        _uiState.update { it.copy(draftSpec = it.draftSpec.copy(gpu = query, vramGb = null)) }
+        gpuSearchJob?.cancel()
+        gpuSearchJob = viewModelScope.launch {
+            delay(timeMillis = 250)
+            runCatching { api.searchGpus(query, limit = 25).results }
+                .onSuccess { list -> _uiState.update { it.copy(gpuSuggestions = list) } }
+        }
+    }
+
+    fun onGpuSelected(item: GpuSearchItem) {
+        _uiState.update {
+            it.copy(
+                draftSpec = it.draftSpec.copy(
+                    gpu = item.name,
+                    vramGb = item.vramGb.roundToInt()
                 )
             )
         }
@@ -48,8 +98,18 @@ class ChatViewModel : ViewModel() {
         _uiState.update { it.copy(draftSpec = it.draftSpec.copy(ramGb = ramGb)) }
     }
 
-    fun onTargetInputChanged(value: String) {
-        _uiState.update { it.copy(targetInput = value) }
+    fun onTargetInputChanged(query: String) {
+        _uiState.update { it.copy(targetInput = query) }
+        gameSearchJob?.cancel()
+        gameSearchJob = viewModelScope.launch {
+            delay(timeMillis = 250)
+            runCatching { api.searchGames(query, limit = 25).results }
+                .onSuccess { list -> _uiState.update { it.copy(gameSuggestions = list) } }
+        }
+    }
+
+    fun onGameSelected(game: String) {
+        _uiState.update { it.copy(targetInput = game) }
     }
 
     fun onSpecSubmitted() {
@@ -77,12 +137,36 @@ class ChatViewModel : ViewModel() {
         }
 
         viewModelScope.launch {
-            delay(timeMillis = 1800 + Random.nextLong(until = 600))
-            val forecast = ChatMessage.Ai(
-                id = UUID.randomUUID().toString(),
-                text = generateForecast(spec)
-            )
-            _uiState.update { it.copy(isAiTyping = false, messages = it.messages + forecast) }
+            val forecastMsg = try {
+                val response = api.predict(
+                    request = PredictRequest(
+                        cpu = spec.cpu,
+                        gpu = spec.gpu,
+                        ramGb = spec.ramGb.toDouble(),
+                        game = spec.targetTitle
+                    )
+                )
+                ChatMessage.Ai(
+                    id = UUID.randomUUID().toString(),
+                    text = "${response.verdict} — ${response.subtitle}",
+                    gameTitle = spec.targetTitle,
+                    forecast = response
+                )
+            } catch (e: HttpException) {
+                val errorDetail = e.response()?.errorBody()?.string() ?: e.message()
+                ChatMessage.Ai(
+                    id = UUID.randomUUID().toString(),
+                    text = "Could not run forecast (${e.code()}): $errorDetail"
+                )
+            } catch (e: Exception) {
+                ChatMessage.Ai(
+                    id = UUID.randomUUID().toString(),
+                    text = "Unable to reach SpecPC server. Check your internet connection.\n(${e.localizedMessage})"
+                )
+            }
+            _uiState.update {
+                it.copy(isAiTyping = false, messages = it.messages + forecastMsg)
+            }
         }
     }
 
@@ -90,26 +174,26 @@ class ChatViewModel : ViewModel() {
         append("Forecast request for ${spec.targetTitle}\n")
         append("• CPU: ${spec.cpu}\n")
         append("• GPU: ${spec.gpu}${spec.vramGb?.let { " ($it GB VRAM)" } ?: ""}\n")
-        append("• RAM: ${spec.ramGb} GB\n")
+        append("• RAM: ${spec.ramGb} GB")
     }
 
-    private fun generateForecast(spec: PcSpec): String {
-        val fpsEstimate = 60 + Random.nextInt(from = 0, until = 80)
-        val tier = when {
-            fpsEstimate >= 120 -> "Excellent"
-            fpsEstimate >= 90 -> "Very Good"
-            fpsEstimate >= 60 -> "Good"
-            else -> "Playable"
-        }
-        return buildString {
-            append("Based on the ${spec.gpu} and ${spec.cpu}, ")
-            append("${spec.targetTitle} should run at an estimated ")
-            append("$fpsEstimate FPS (1080p, High settings) — rated $tier.\n\n")
-            append("${spec.ramGb} GB RAM and ${spec.vramGb ?: 0} GB VRAM are ")
-            append(
-                if (spec.ramGb >= 16) "sufficient for smooth streaming and load times."
-                else "below the recommended threshold — expect occasional stutter."
-            )
+    private fun startStatusPolling() {
+        viewModelScope.launch {
+            while (true) {
+                val nextStatus = try {
+                    when (api.healthCheck().status) {
+                        "updating" -> ServerStatus.UPDATING
+                        "online" -> ServerStatus.READY
+                        else -> ServerStatus.OFFLINE
+                    }
+                } catch (_: Exception) {
+                    if (_uiState.value.serverStatus == ServerStatus.READY ||
+                        _uiState.value.serverStatus == ServerStatus.UPDATING
+                    ) ServerStatus.UPDATING else ServerStatus.OFFLINE
+                }
+                _uiState.update { it.copy(serverStatus = nextStatus) }
+                delay(timeMillis = 15_000)
+            }
         }
     }
 }

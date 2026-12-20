@@ -1,9 +1,9 @@
 package com.marwanisawi.specpc.chat
 
-import androidx.compose.animation.core.FastOutSlowInEasing
-import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.FastOutSlowInEasing
 import androidx.compose.animation.core.RepeatMode
+import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.animateFloat
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.infiniteRepeatable
@@ -14,6 +14,7 @@ import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -40,16 +41,13 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.ArrowUpward
-import androidx.compose.material.icons.filled.Memory
 import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.filled.Memory
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
-import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.ExposedDropdownMenuBox
-import androidx.compose.material3.ExposedDropdownMenuDefaults
-import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.FilterChipDefaults
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -72,6 +70,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
@@ -81,7 +80,9 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import com.marwanisawi.specpc.data.ChatMessage
 import com.marwanisawi.specpc.data.ChatUiState
 import com.marwanisawi.specpc.data.PcSpec
+import com.marwanisawi.specpc.data.ServerStatus
 import com.marwanisawi.specpc.data.SpecOptions
+import com.marwanisawi.specpc.network.GpuSearchItem
 import com.marwanisawi.specpc.ui.theme.SpecPCTheme
 import kotlinx.coroutines.launch
 import kotlin.math.roundToInt
@@ -94,10 +95,13 @@ fun ChatScreen(chatViewModel: ChatViewModel = viewModel()) {
         state = state,
         onBannerClick = chatViewModel::onBannerClick,
         onSheetDismissed = chatViewModel::onSheetDismissed,
+        onCpuQueryChanged = chatViewModel::onCpuQueryChanged,
         onCpuSelected = chatViewModel::onCpuSelected,
+        onGpuQueryChanged = chatViewModel::onGpuQueryChanged,
         onGpuSelected = chatViewModel::onGpuSelected,
         onRamSelected = chatViewModel::onRamSelected,
         onTargetInputChanged = chatViewModel::onTargetInputChanged,
+        onGameSelected = chatViewModel::onGameSelected,
         onSpecSubmitted = chatViewModel::onSpecSubmitted
     )
 }
@@ -107,10 +111,13 @@ fun ChatUI(
     state: ChatUiState,
     onBannerClick: () -> Unit,
     onSheetDismissed: () -> Unit,
+    onCpuQueryChanged: (String) -> Unit,
     onCpuSelected: (String) -> Unit,
-    onGpuSelected: (String) -> Unit,
+    onGpuQueryChanged: (String) -> Unit,
+    onGpuSelected: (GpuSearchItem) -> Unit,
     onRamSelected: (Int) -> Unit,
     onTargetInputChanged: (String) -> Unit,
+    onGameSelected: (String) -> Unit,
     onSpecSubmitted: () -> Unit
 ) {
     Box(
@@ -119,7 +126,7 @@ fun ChatUI(
             .background(color = MaterialTheme.colorScheme.background)
     ) {
         Column(modifier = Modifier.fillMaxSize()) {
-            ChatTopBar()
+            ChatTopBar(serverStatus = state.serverStatus)
             SpecBanner(
                 hasActiveDraft = state.draftSpec.cpu.isNotBlank() || state.draftSpec.gpu.isNotBlank(),
                 onClick = onBannerClick
@@ -132,26 +139,27 @@ fun ChatUI(
         }
 
         SpecBottomSheet(
-            visible = state.isSpecSheetVisible,
-            draftSpec = state.draftSpec,
-            targetInput = state.targetInput,
+            state = state,
+            onCpuQueryChanged = onCpuQueryChanged,
             onCpuSelected = onCpuSelected,
+            onGpuQueryChanged = onGpuQueryChanged,
             onGpuSelected = onGpuSelected,
             onRamSelected = onRamSelected,
             onTargetInputChanged = onTargetInputChanged,
+            onGameSelected = onGameSelected,
             onDismissed = onSheetDismissed,
             onSubmitted = onSpecSubmitted
         )
     }
 }
 
-@Preview(showBackground = true, backgroundColor = 0xFF0A0C12)
+@Preview(showBackground = true)
 @Composable
 fun ChatPreview() {
-    MaterialTheme {
+    SpecPCTheme {
         val fakeSpec = PcSpec(
             cpu = "AMD Ryzen 7 7800X3D",
-            gpu = "NVIDIA RTX 4070 Super",
+            gpu = "Nvidia GeForce RTX 4070 Super",
             ramGb = 32,
             vramGb = 12,
             targetTitle = "Cyberpunk 2077"
@@ -160,14 +168,14 @@ fun ChatPreview() {
             ChatMessage.User(
                 id = "u1",
                 text = "Forecast request for Cyberpunk 2077\n" +
-                        "• CPU: ${fakeSpec.cpu}\n• GPU: ${fakeSpec.gpu}\n" +
-                        "• RAM: ${fakeSpec.ramGb} GB\n• Storage: ${fakeSpec.storageType}",
+                        "• CPU: ${fakeSpec.cpu}\n" +
+                        "• GPU: ${fakeSpec.gpu} (${fakeSpec.vramGb} GB VRAM)\n" +
+                        "• RAM: ${fakeSpec.ramGb} GB",
                 specSnapshot = fakeSpec
             ),
             ChatMessage.Ai(
                 id = "a1",
-                text = "Based on the RTX 4070 Super and Ryzen 7 7800X3D, Cyberpunk 2077 " +
-                        "should run at an estimated 112 FPS (1080p, High settings) — rated Very Good."
+                text = "Verdict for Cyberpunk 2077: Recommended\nSmooth performance on high settings."
             )
         )
 
@@ -175,22 +183,32 @@ fun ChatPreview() {
             state = ChatUiState(
                 messages = fakeMessages,
                 isSpecSheetVisible = false,
-                isAiTyping = true
+                isAiTyping = true,
+                serverStatus = ServerStatus.READY
             ),
             onBannerClick = {},
             onSheetDismissed = {},
+            onCpuQueryChanged = {},
             onCpuSelected = {},
+            onGpuQueryChanged = {},
             onGpuSelected = {},
             onRamSelected = {},
-            onStorageSelected = {},
             onTargetInputChanged = {},
+            onGameSelected = {},
             onSpecSubmitted = {}
         )
     }
 }
 
 @Composable
-private fun ChatTopBar() {
+private fun ChatTopBar(serverStatus: ServerStatus) {
+    val extra = SpecPCTheme.extraColors
+    val (dotColor, label) = when (serverStatus) {
+        ServerStatus.READY -> extra.statusRecommended to "Model Ready"
+        ServerStatus.UPDATING -> extra.statusMinimum to "Model Updating..."
+        ServerStatus.CONNECTING -> MaterialTheme.colorScheme.onSurfaceVariant to "Connecting..."
+        ServerStatus.OFFLINE -> extra.statusCantRun to "Server Offline"
+    }
     Row(
         modifier = Modifier
             .fillMaxWidth()
@@ -218,11 +236,11 @@ private fun ChatTopBar() {
                 modifier = Modifier
                     .size(size = 7.dp)
                     .clip(CircleShape)
-                    .background(color = MaterialTheme.colorScheme.secondary)
+                    .background(color = dotColor)
             )
             Spacer(Modifier.width(width = 6.dp))
             Text(
-                text = "Model Ready",
+                text = label,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 fontSize = 11.sp
             )
@@ -252,7 +270,11 @@ private fun SpecBanner(hasActiveDraft: Boolean, onClick: () -> Unit) {
                     .background(brush = SpecPCTheme.extraColors.accentGradient),
                 contentAlignment = Alignment.Center
             ) {
-                Icon(Icons.Default.Memory, contentDescription = null, tint = Color.White)
+                Icon(
+                    imageVector = Icons.Default.Memory,
+                    contentDescription = null,
+                    tint = Color.White
+                )
             }
             Spacer(Modifier.width(width = 12.dp))
             Column(modifier = Modifier.weight(weight = 1f)) {
@@ -263,7 +285,7 @@ private fun SpecBanner(hasActiveDraft: Boolean, onClick: () -> Unit) {
                     fontSize = 14.sp
                 )
                 Text(
-                    text = "Tap to select CPU, GPU, RAM & target title",
+                    text = "Tap to select CPU, GPU, RAM & target game",
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     fontSize = 12.sp
                 )
@@ -316,7 +338,14 @@ private fun UserBubble(message: ChatMessage.User) {
         Box(
             modifier = Modifier
                 .widthIn(max = 280.dp)
-                .clip(shape = RoundedCornerShape(18.dp, 18.dp, 4.dp, 18.dp))
+                .clip(
+                    shape = RoundedCornerShape(
+                        topStart = 18.dp,
+                        topEnd = 18.dp,
+                        bottomEnd = 4.dp,
+                        bottomStart = 18.dp
+                    )
+                )
                 .background(brush = SpecPCTheme.extraColors.accentGradient)
                 .padding(horizontal = 16.dp, vertical = 12.dp)
         ) {
@@ -332,24 +361,246 @@ private fun UserBubble(message: ChatMessage.User) {
 
 @Composable
 private fun AiBubble(message: ChatMessage.Ai) {
-    Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.Start) {
-        Box(
-            modifier = Modifier
-                .widthIn(max = 280.dp)
-                .clip(RoundedCornerShape(4.dp, 18.dp, 18.dp, 18.dp))
-                .background(MaterialTheme.colorScheme.surfaceVariant)
-                .border(
-                    1.dp,
-                    MaterialTheme.colorScheme.outlineVariant,
-                    RoundedCornerShape(4.dp, 18.dp, 18.dp, 18.dp)
+    val forecast = message.forecast
+    if (forecast == null) {
+        Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.Start) {
+            Box(
+                modifier = Modifier
+                    .widthIn(max = 300.dp)
+                    .clip(
+                        shape = RoundedCornerShape(
+                            topStart = 4.dp,
+                            topEnd = 18.dp,
+                            bottomEnd = 18.dp,
+                            bottomStart = 18.dp
+                        )
+                    )
+                    .background(color = MaterialTheme.colorScheme.surfaceVariant)
+                    .border(
+                        width = 1.dp,
+                        color = MaterialTheme.colorScheme.outlineVariant,
+                        shape = RoundedCornerShape(
+                            topStart = 4.dp,
+                            topEnd = 18.dp,
+                            bottomEnd = 18.dp,
+                            bottomStart = 18.dp
+                        )
+                    )
+                    .padding(horizontal = 16.dp, vertical = 12.dp)
+            ) {
+                Text(
+                    text = message.text,
+                    color = MaterialTheme.colorScheme.onSurface,
+                    fontSize = 13.5.sp,
+                    lineHeight = 19.sp
                 )
-                .padding(horizontal = 16.dp, vertical = 12.dp)
+            }
+        }
+        return
+    }
+    val extra = SpecPCTheme.extraColors
+    val verdictColor = when (forecast.verdictCode) {
+        2 -> extra.statusRecommended
+        1 -> extra.statusMinimum
+        else -> extra.statusCantRun
+    }
+    val topConfidence = when (forecast.verdictCode) {
+        2 -> forecast.confidence.recommended
+        1 -> forecast.confidence.minimum
+        else -> forecast.confidence.cantRun
+    }
+    Surface(
+        shape = RoundedCornerShape(
+            topStart = 4.dp,
+            topEnd = 20.dp,
+            bottomEnd = 20.dp,
+            bottomStart = 20.dp
+        ),
+        color = MaterialTheme.colorScheme.surface,
+        border = BorderStroke(width = 1.dp, color = MaterialTheme.colorScheme.outlineVariant),
+        modifier = Modifier.fillMaxWidth()
+    ) {
+        Column(
+            modifier = Modifier.padding(all = 14.dp),
+            verticalArrangement = Arrangement.spacedBy(space = 12.dp)
+        ) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Text(
+                    text = message.gameTitle ?: "Forecast Result",
+                    color = MaterialTheme.colorScheme.onSurface,
+                    fontWeight = FontWeight.Bold,
+                    fontSize = 15.sp,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier.weight(weight = 1f)
+                )
+                Surface(
+                    shape = RoundedCornerShape(percent = 50),
+                    color = MaterialTheme.colorScheme.surfaceVariant
+                ) {
+                    Text(
+                        text = forecast.cpuTier,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        fontSize = 11.sp,
+                        fontWeight = FontWeight.Medium,
+                        modifier = Modifier.padding(horizontal = 9.dp, vertical = 3.dp)
+                    )
+                }
+            }
+
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(space = 6.dp)
+            ) {
+                forecast.comparison.take(n = 4).forEach { item ->
+                    val passed = item.status.equals(other = "PASS", ignoreCase = true)
+                    val colColor = if (passed) extra.statusRecommended else extra.statusCantRun
+                    val shortLabel = when {
+                        item.component.contains(other = "CPU", ignoreCase = true) -> "CPU"
+                        item.component.contains(other = "VRAM", ignoreCase = true) -> "VRAM"
+                        item.component.contains(other = "GPU", ignoreCase = true) -> "GPU"
+                        else -> "RAM"
+                    }
+
+                    Surface(
+                        shape = RoundedCornerShape(size = 12.dp),
+                        color = colColor.copy(alpha = 0.14f),
+                        border = BorderStroke(width = 1.dp, color = colColor.copy(alpha = 0.55f)),
+                        modifier = Modifier.weight(weight = 1f)
+                    ) {
+                        Column(
+                            modifier = Modifier.padding(horizontal = 6.dp, vertical = 10.dp),
+                            horizontalAlignment = Alignment.CenterHorizontally,
+                            verticalArrangement = Arrangement.spacedBy(space = 4.dp)
+                        ) {
+                            Text(
+                                text = shortLabel,
+                                color = colColor,
+                                fontWeight = FontWeight.Bold,
+                                fontSize = 11.sp
+                            )
+                            Text(
+                                text = item.yourPc.substringBefore(delimiter = " ("),
+                                color = MaterialTheme.colorScheme.onSurface,
+                                fontWeight = FontWeight.SemiBold,
+                                fontSize = 11.sp,
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis
+                            )
+                            Text(
+                                text = if (passed) "PASS" else "FAIL",
+                                color = colColor,
+                                fontWeight = FontWeight.ExtraBold,
+                                fontSize = 10.sp
+                            )
+                        }
+                    }
+                }
+            }
+
+            Surface(
+                shape = RoundedCornerShape(size = 14.dp),
+                color = verdictColor.copy(alpha = 0.15f),
+                border = BorderStroke(width = 1.dp, color = verdictColor.copy(alpha = 0.5f)),
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Column(
+                    modifier = Modifier.padding(horizontal = 14.dp, vertical = 10.dp),
+                    verticalArrangement = Arrangement.spacedBy(space = 2.dp)
+                ) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Text(
+                            text = forecast.verdict.uppercase(),
+                            color = verdictColor,
+                            fontWeight = FontWeight.ExtraBold,
+                            fontSize = 15.sp
+                        )
+                        Text(
+                            text = "${topConfidence}% confidence",
+                            color = verdictColor,
+                            fontWeight = FontWeight.SemiBold,
+                            fontSize = 11.5.sp
+                        )
+                    }
+                    Text(
+                        text = forecast.subtitle,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        fontSize = 12.sp
+                    )
+                }
+            }
+
+            forecast.estimatedFps1080p?.let { fps ->
+                val avgFps = (fps.medium + fps.max) / 2
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(space = 8.dp)
+                ) {
+                    FpsStatTile(
+                        label = "Avg FPS",
+                        value = "~$avgFps",
+                        highlight = true,
+                        modifier = Modifier.weight(weight = 1f)
+                    )
+                    FpsStatTile(
+                        label = "Medium",
+                        value = "~${fps.medium}",
+                        highlight = false,
+                        modifier = Modifier.weight(weight = 1f)
+                    )
+                    FpsStatTile(
+                        label = "Max",
+                        value = "~${fps.max}",
+                        highlight = false,
+                        modifier = Modifier.weight(weight = 1f)
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun FpsStatTile(
+    label: String,
+    value: String,
+    highlight: Boolean,
+    modifier: Modifier = Modifier
+) {
+    Surface(
+        shape = RoundedCornerShape(size = 12.dp),
+        color =
+            if (highlight) MaterialTheme.colorScheme.primaryContainer
+            else MaterialTheme.colorScheme.surfaceVariant,
+        modifier = modifier
+    ) {
+        Column(
+            modifier = Modifier.padding(vertical = 8.dp, horizontal = 6.dp),
+            horizontalAlignment = Alignment.CenterHorizontally
         ) {
             Text(
-                text = message.text,
-                color = MaterialTheme.colorScheme.onSurface,
-                fontSize = 13.5.sp,
-                lineHeight = 19.sp
+                text = label,
+                color =
+                    if (highlight) MaterialTheme.colorScheme.onPrimaryContainer
+                    else MaterialTheme.colorScheme.onSurfaceVariant,
+                fontSize = 10.5.sp,
+                fontWeight = FontWeight.Medium
+            )
+            Text(
+                text = value,
+                color =
+                    if (highlight) MaterialTheme.colorScheme.primary
+                    else MaterialTheme.colorScheme.onSurface,
+                fontSize = 15.sp,
+                fontWeight = FontWeight.Bold
             )
         }
     }
@@ -360,12 +611,24 @@ private fun TypingBubble() {
     Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.Start) {
         Box(
             modifier = Modifier
-                .clip(shape = RoundedCornerShape(4.dp, 18.dp, 18.dp, 18.dp))
+                .clip(
+                    shape = RoundedCornerShape(
+                        topStart = 4.dp,
+                        topEnd = 18.dp,
+                        bottomEnd = 18.dp,
+                        bottomStart = 18.dp
+                    )
+                )
                 .background(color = MaterialTheme.colorScheme.surfaceVariant)
                 .border(
-                    1.dp,
-                    MaterialTheme.colorScheme.outlineVariant,
-                    RoundedCornerShape(4.dp, 18.dp, 18.dp, 18.dp)
+                    width = 1.dp,
+                    color = MaterialTheme.colorScheme.outlineVariant,
+                    shape = RoundedCornerShape(
+                        topStart = 4.dp,
+                        topEnd = 18.dp,
+                        bottomEnd = 18.dp,
+                        bottomStart = 18.dp
+                    )
                 )
                 .padding(horizontal = 18.dp, vertical = 14.dp)
         ) {
@@ -387,10 +650,10 @@ private fun TypingBubble() {
                     )
                     Box(
                         modifier = Modifier
-                            .size(7.dp)
+                            .size(size = 7.dp)
                             .background(
                                 color = MaterialTheme.colorScheme.secondary.copy(alpha = 0.5f + scale * 0.5f),
-                                CircleShape
+                                shape = CircleShape
                             )
                     )
                 }
@@ -401,22 +664,22 @@ private fun TypingBubble() {
 
 @Composable
 private fun SpecBottomSheet(
-    visible: Boolean,
-    draftSpec: PcSpec,
-    targetInput: String,
+    state: ChatUiState,
+    onCpuQueryChanged: (String) -> Unit,
     onCpuSelected: (String) -> Unit,
-    onGpuSelected: (String) -> Unit,
+    onGpuQueryChanged: (String) -> Unit,
+    onGpuSelected: (GpuSearchItem) -> Unit,
     onRamSelected: (Int) -> Unit,
-    onStorageSelected: (String) -> Unit,
     onTargetInputChanged: (String) -> Unit,
+    onGameSelected: (String) -> Unit,
     onDismissed: () -> Unit,
     onSubmitted: () -> Unit
 ) {
-    if (!visible) return
+    if (!state.isSpecSheetVisible) return
 
     val density = LocalDensity.current
     val configuration = LocalConfiguration.current
-    val screenHeightPx = with(density) { configuration.screenHeightDp.dp.toPx() }
+    val screenHeightPx = with(receiver = density) { configuration.screenHeightDp.dp.toPx() }
     val offsetY = remember { Animatable(initialValue = screenHeightPx) }
     val scope = rememberCoroutineScope()
 
@@ -434,7 +697,7 @@ private fun SpecBottomSheet(
         scope.launch {
             offsetY.animateTo(
                 targetValue = screenHeightPx,
-                animationSpec = tween(durationMillis = 420, easing = FastOutSlowInEasing)
+                animationSpec = tween(durationMillis = 360, easing = FastOutSlowInEasing)
             )
             after()
         }
@@ -446,7 +709,6 @@ private fun SpecBottomSheet(
     )
 
     Box(modifier = Modifier.fillMaxSize()) {
-        // Scrim — tap to dismiss without submitting.
         Box(
             modifier = Modifier
                 .fillMaxSize()
@@ -454,14 +716,14 @@ private fun SpecBottomSheet(
                 .clickable(
                     indication = null,
                     interactionSource = remember { MutableInteractionSource() }
-                ) { closeThenRun(onDismissed) }
+                ) { closeThenRun(after = onDismissed) }
         )
 
         Surface(
             modifier = Modifier
-                .align(Alignment.BottomCenter)
+                .align(alignment = Alignment.BottomCenter)
                 .fillMaxWidth()
-                .heightIn(max = 560.dp)
+                .heightIn(max = 580.dp)
                 .offset { IntOffset(x = 0, y = offsetY.value.roundToInt()) }
                 .shadow(
                     elevation = 24.dp,
@@ -471,15 +733,16 @@ private fun SpecBottomSheet(
             color = MaterialTheme.colorScheme.surface
         ) {
             SpecSheetContent(
-                draftSpec = draftSpec,
-                targetInput = targetInput,
+                state = state,
+                onCpuQueryChanged = onCpuQueryChanged,
                 onCpuSelected = onCpuSelected,
+                onGpuQueryChanged = onGpuQueryChanged,
                 onGpuSelected = onGpuSelected,
                 onRamSelected = onRamSelected,
-                onStorageSelected = onStorageSelected,
                 onTargetInputChanged = onTargetInputChanged,
-                onClose = { closeThenRun(onDismissed) },
-                onSend = { closeThenRun(onSubmitted) }
+                onGameSelected = onGameSelected,
+                onClose = { closeThenRun(after = onDismissed) },
+                onSend = { closeThenRun(after = onSubmitted) }
             )
         }
     }
@@ -487,16 +750,22 @@ private fun SpecBottomSheet(
 
 @Composable
 private fun SpecSheetContent(
-    draftSpec: PcSpec,
-    targetInput: String,
+    state: ChatUiState,
+    onCpuQueryChanged: (String) -> Unit,
     onCpuSelected: (String) -> Unit,
-    onGpuSelected: (String) -> Unit,
+    onGpuQueryChanged: (String) -> Unit,
+    onGpuSelected: (GpuSearchItem) -> Unit,
     onRamSelected: (Int) -> Unit,
     onTargetInputChanged: (String) -> Unit,
+    onGameSelected: (String) -> Unit,
     onClose: () -> Unit,
     onSend: () -> Unit
 ) {
-    val canSend = draftSpec.copy(targetTitle = targetInput.trim()).isComplete
+    val draftSpec = state.draftSpec
+    val canSend = draftSpec.cpu.isNotBlank() &&
+            draftSpec.gpu.isNotBlank() &&
+            draftSpec.vramGb != null &&
+            state.targetInput.isNotBlank()
 
     Column(
         modifier = Modifier
@@ -537,19 +806,25 @@ private fun SpecSheetContent(
         }
 
         Spacer(Modifier.height(height = 14.dp))
-        SpecDropdownField(
+        SearchableSpecField(
             label = "CPU",
-            options = SpecOptions.cpus,
-            selected = draftSpec.cpu,
-            onSelected = onCpuSelected
+            placeholder = "Search e.g. i5-12400, Ryzen 5 5600",
+            value = draftSpec.cpu,
+            suggestions = state.cpuSuggestions,
+            onValueChange = onCpuQueryChanged,
+            onOptionSelected = onCpuSelected
         )
 
         Spacer(Modifier.height(height = 12.dp))
-        SpecDropdownField(
+        SearchableSpecField(
             label = "GPU",
-            options = SpecOptions.gpus,
-            selected = draftSpec.gpu,
-            onSelected = onGpuSelected
+            placeholder = "Search e.g. RTX 3060, GTX 1060",
+            value = draftSpec.gpu,
+            suggestions = state.gpuSuggestions.map { it.name },
+            onValueChange = onGpuQueryChanged,
+            onOptionSelected = { selectedName ->
+                state.gpuSuggestions.find { it.name == selectedName }?.let(onGpuSelected)
+            }
         )
 
         if (draftSpec.gpu.isNotBlank() && draftSpec.vramGb != null) {
@@ -557,7 +832,10 @@ private fun SpecSheetContent(
             Surface(
                 shape = RoundedCornerShape(size = 10.dp),
                 color = MaterialTheme.colorScheme.secondaryContainer,
-                border = BorderStroke(width = 1.dp, color = MaterialTheme.colorScheme.outlineVariant)
+                border = BorderStroke(
+                    width = 1.dp,
+                    color = MaterialTheme.colorScheme.outlineVariant
+                )
             ) {
                 Row(
                     modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
@@ -588,7 +866,10 @@ private fun SpecSheetContent(
             fontWeight = FontWeight.Medium
         )
         Spacer(Modifier.height(height = 8.dp))
-        Row(horizontalArrangement = Arrangement.spacedBy(space = 8.dp)) {
+        Row(
+            modifier = Modifier.horizontalScroll(rememberScrollState()),
+            horizontalArrangement = Arrangement.spacedBy(space = 8.dp)
+        ) {
             SpecOptions.ramOptionsGb.forEach { ram ->
                 SpecChip(
                     label = "$ram GB",
@@ -599,22 +880,13 @@ private fun SpecSheetContent(
         }
 
         Spacer(Modifier.height(height = 16.dp))
-        OutlinedTextField(
-            value = targetInput,
+        SearchableSpecField(
+            label = "Target game",
+            placeholder = "Search e.g. Cyberpunk 2077",
+            value = state.targetInput,
+            suggestions = state.gameSuggestions,
             onValueChange = onTargetInputChanged,
-            label = { Text(text = "Target game or software") },
-            placeholder = { Text(text = "e.g. Cyberpunk 2077") },
-            singleLine = true,
-            modifier = Modifier.fillMaxWidth(),
-            colors = OutlinedTextFieldDefaults.colors(
-                focusedBorderColor = MaterialTheme.colorScheme.primary,
-                unfocusedBorderColor = MaterialTheme.colorScheme.outlineVariant,
-                focusedTextColor = MaterialTheme.colorScheme.onSurface,
-                unfocusedTextColor = MaterialTheme.colorScheme.onSurface,
-                focusedLabelColor = MaterialTheme.colorScheme.primary,
-                unfocusedLabelColor = MaterialTheme.colorScheme.onSurfaceVariant,
-                cursorColor = MaterialTheme.colorScheme.primary
-            )
+            onOptionSelected = onGameSelected
         )
 
         Spacer(Modifier.height(height = 20.dp))
@@ -639,52 +911,90 @@ private fun SpecSheetContent(
     }
 }
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
-private fun SpecDropdownField(
+private fun SearchableSpecField(
     label: String,
-    options: List<String>,
-    selected: String,
-    onSelected: (String) -> Unit
+    placeholder: String,
+    value: String,
+    suggestions: List<String>,
+    onValueChange: (String) -> Unit,
+    onOptionSelected: (String) -> Unit
 ) {
-    var expanded by remember { mutableStateOf(value = false) }
+    var showList by remember { mutableStateOf(value = false) }
 
-    ExposedDropdownMenuBox(
-        expanded = expanded,
-        onExpandedChange = { expanded = it },
-        modifier = Modifier.background(color = MaterialTheme.colorScheme.surfaceVariant)
-    ) {
+    Column(modifier = Modifier.fillMaxWidth()) {
         OutlinedTextField(
-            value = selected,
-            onValueChange = {},
-            readOnly = true,
+            value = value,
+            onValueChange = {
+                onValueChange(it)
+                showList = true
+            },
             label = { Text(text = label) },
-            trailingIcon = { ExposedDropdownMenuDefaults.TrailingIcon(expanded = expanded) },
-            modifier = Modifier
-                .fillMaxWidth()
-                .menuAnchor(),
+            placeholder = { Text(text = placeholder) },
+            singleLine = true,
+            trailingIcon = {
+                IconButton(onClick = { showList = !showList }) {
+                    Icon(
+                        imageVector = if (showList) Icons.Default.Close else Icons.Default.ArrowUpward,
+                        contentDescription = null,
+                        tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.size(size = 18.dp)
+                    )
+                }
+            },
+            modifier = Modifier.fillMaxWidth(),
             colors = OutlinedTextFieldDefaults.colors(
                 focusedBorderColor = MaterialTheme.colorScheme.primary,
                 unfocusedBorderColor = MaterialTheme.colorScheme.outlineVariant,
                 focusedTextColor = MaterialTheme.colorScheme.onSurface,
                 unfocusedTextColor = MaterialTheme.colorScheme.onSurface,
                 focusedLabelColor = MaterialTheme.colorScheme.primary,
-                unfocusedLabelColor = MaterialTheme.colorScheme.onSurfaceVariant
+                unfocusedLabelColor = MaterialTheme.colorScheme.onSurfaceVariant,
+                cursorColor = MaterialTheme.colorScheme.primary
             )
         )
-        ExposedDropdownMenu(
-            expanded = expanded,
-            onDismissRequest = { expanded = false },
-            modifier = Modifier.background(color = MaterialTheme.colorScheme.surfaceVariant)
-        ) {
-            options.forEach { option ->
-                DropdownMenuItem(
-                    text = { Text(text = option, color = MaterialTheme.colorScheme.onSurface) },
-                    onClick = {
-                        onSelected(option)
-                        expanded = false
+
+        if (showList) {
+            Spacer(Modifier.height(height = 4.dp))
+            Surface(
+                shape = RoundedCornerShape(size = 12.dp),
+                color = MaterialTheme.colorScheme.surfaceVariant,
+                border = BorderStroke(
+                    width = 1.dp,
+                    color = MaterialTheme.colorScheme.outlineVariant
+                ),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .heightIn(max = 180.dp)
+            ) {
+                if (suggestions.isEmpty()) {
+                    Text(
+                        text = "No matches found (check server connection)",
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        fontSize = 12.5.sp,
+                        modifier = Modifier.padding(all = 14.dp)
+                    )
+                } else {
+                    Column(modifier = Modifier.verticalScroll(state = rememberScrollState())) {
+                        suggestions.forEachIndexed { index, option ->
+                            Text(
+                                text = option,
+                                color = MaterialTheme.colorScheme.onSurface,
+                                fontSize = 13.5.sp,
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .clickable {
+                                        onOptionSelected(option)
+                                        showList = false
+                                    }
+                                    .padding(horizontal = 14.dp, vertical = 11.dp)
+                            )
+                            if (index < suggestions.lastIndex) {
+                                HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+                            }
+                        }
                     }
-                )
+                }
             }
         }
     }

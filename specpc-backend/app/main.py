@@ -68,9 +68,10 @@ class PredictRequest(BaseModel):
 
 @app.get("/")
 def health_check():
+    is_updating = os.path.exists("/code/models/.updating")
     artifacts = state.get("artifacts", {})
     return {
-        "status": "online",
+        "status": "updating" if is_updating else "online",
         "model": artifacts.get("stage1_model_name", "unknown"),
         "cpus_loaded": len(state.get("cpu_names", [])),
         "gpus_loaded": len(state.get("gpu_items", [])),
@@ -78,24 +79,27 @@ def health_check():
     }
 
 
+def _matches_tokens(name: str, query: str) -> bool:
+    tokens = query.strip().lower().replace("-", " ").split()
+    target = name.lower().replace("-", " ")
+    return all(tok in target for tok in tokens)
+
+
 @app.get("/search/cpus")
-def search_cpus(q: str = Query("", max_length=80), limit: int = Query(20, ge=1, le=100)):
-    q_low = q.strip().lower()
-    matches = [c for c in state["cpu_names"] if q_low in c.lower()] if q_low else state["cpu_names"]
+def search_cpus(q: str = Query("", max_length=80), limit: int = Query(25, ge=1, le=100)):
+    matches = [c for c in state["cpu_names"] if _matches_tokens(c, q)] if q.strip() else state["cpu_names"]
     return {"results": matches[:limit]}
 
 
 @app.get("/search/gpus")
-def search_gpus(q: str = Query("", max_length=80), limit: int = Query(20, ge=1, le=100)):
-    q_low = q.strip().lower()
-    matches = [g for g in state["gpu_items"] if q_low in g["name"].lower()] if q_low else state["gpu_items"]
+def search_gpus(q: str = Query("", max_length=80), limit: int = Query(25, ge=1, le=100)):
+    matches = [g for g in state["gpu_items"] if _matches_tokens(g["name"], q)] if q.strip() else state["gpu_items"]
     return {"results": matches[:limit]}
 
 
 @app.get("/search/games")
-def search_games(q: str = Query("", max_length=80), limit: int = Query(20, ge=1, le=100)):
-    q_low = q.strip().lower()
-    matches = [g for g in state["game_names"] if q_low in g.lower()] if q_low else state["game_names"]
+def search_games(q: str = Query("", max_length=80), limit: int = Query(25, ge=1, le=100)):
+    matches = [g for g in state["game_names"] if _matches_tokens(g, q)] if q.strip() else state["game_names"]
     return {"results": matches[:limit]}
 
 
@@ -113,7 +117,7 @@ def predict(req: PredictRequest):
     c_row = state["cpu_lookup"].loc[state["cpu_display_to_key"][req.cpu]]
     v_row = state["gpu_lookup"].loc[state["gpu_display_to_key"][req.gpu]]
 
-    # 1. Stage-1 Compatibility Classification (using shared v3 make_pair_features)
+    # Layer 1
     p_dict = {"pc_ram_gb": req.ram_gb}
     for src, dst in PC_CPU_COLS.items():
         p_dict[dst] = c_row[src]
@@ -129,7 +133,7 @@ def predict(req: PredictRequest):
     probs = (stage1_model.predict_proba(X_s1)[0] * 100) if hasattr(stage1_model, "predict_proba") else [0.0, 0.0, 0.0]
     verdict, subtitle = LABEL_MAP[pred_class]
 
-    # 2. Stage-2 1080p FPS Forecast (only when runnable)
+    # Layer 2
     estimated_fps: Optional[dict] = None
     if pred_class >= 1:
         fps_base = {
@@ -159,7 +163,7 @@ def predict(req: PredictRequest):
         est_med, est_max = artifacts["stage2_fps_model"].predict(X_s2)
         estimated_fps = {"medium": int(round(est_med)), "max": int(round(est_max))}
 
-    # 3. CPU Hardware Tier (K-Means Pipeline)
+    # K-Means Pipeline
     tier_input = pd.DataFrame(
         [[c_row["cores"], c_row["TDP"], c_row["testDate"], c_row["cpuMark"]]],
         columns=["cores", "TDP", "testDate", "cpuMark"],

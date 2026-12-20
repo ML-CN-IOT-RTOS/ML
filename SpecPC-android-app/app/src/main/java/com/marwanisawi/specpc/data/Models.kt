@@ -1,5 +1,8 @@
 package com.marwanisawi.specpc.data
 
+import com.marwanisawi.specpc.network.GpuSearchItem
+import com.marwanisawi.specpc.network.PredictResponse
+
 sealed interface ChatMessage {
     val id: String
 
@@ -11,7 +14,9 @@ sealed interface ChatMessage {
 
     data class Ai(
         override val id: String,
-        val text: String
+        val text: String,
+        val gameTitle: String? = null,
+        val forecast: PredictResponse? = null
     ) : ChatMessage
 }
 
@@ -27,14 +32,6 @@ data class PcSpec(
 }
 
 object SpecOptions {
-    val cpus = listOf(
-        "Intel Core i5-12400F",
-        "Intel Core i7-13700K",
-        "Intel Core i9-14900K",
-        "AMD Ryzen 5 5600X",
-        "AMD Ryzen 7 7800X3D",
-        "AMD Ryzen 9 7950X"
-    )
     private val gpuVramMap = mapOf(
         "NVIDIA GTX 1060" to 6,
         "NVIDIA GTX 1660 Super" to 6,
@@ -52,16 +49,18 @@ object SpecOptions {
         "AMD RX 7600" to 8,
         "AMD RX 7800 XT" to 16
     )
-    val gpus: List<String> = gpuVramMap.keys.toList()
-    fun vramForGpu(gpu: String): Int? = gpuVramMap[gpu] ?: 8
 
     val ramOptionsGb = listOf(4, 8, 16, 32, 64)
 }
-
+enum class ServerStatus { CONNECTING, READY, UPDATING, OFFLINE }
 data class ChatUiState(
     val messages: List<ChatMessage> = emptyList(),
     val isSpecSheetVisible: Boolean = false,
     val isAiTyping: Boolean = false,
+    val serverStatus: ServerStatus = ServerStatus.CONNECTING,
     val draftSpec: PcSpec = PcSpec(),
-    val targetInput: String = ""
+    val targetInput: String = "",
+    val cpuSuggestions: List<String> = emptyList(),
+    val gpuSuggestions: List<GpuSearchItem> = emptyList(),
+    val gameSuggestions: List<String> = emptyList()
 )
