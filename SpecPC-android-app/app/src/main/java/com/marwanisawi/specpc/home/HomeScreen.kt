@@ -114,16 +114,6 @@ fun HomeScreenUI(
             horizontalArrangement = Arrangement.spacedBy(space = 14.dp)
         ) {
             QuickActionCard(
-                title = "View History",
-                subtitle = "${uiState.historyCount} saved checks",
-                icon = Icons.AutoMirrored.Rounded.List,
-                containerColor = MaterialTheme.colorScheme.secondaryContainer,
-                contentColor = MaterialTheme.colorScheme.onSecondaryContainer,
-                onClick = onViewHistoryClick,
-                modifier = Modifier.weight(1f)
-            )
-
-            QuickActionCard(
                 title = "Settings",
                 subtitle = "Theme & Language",
                 icon = Icons.Rounded.Settings,
@@ -161,21 +151,6 @@ private fun HomeHeader(
                 fontWeight = FontWeight.Bold,
                 color = MaterialTheme.colorScheme.onBackground
             )
-        }
-
-        Surface(
-            onClick = onSettingsClick,
-            shape = CircleShape,
-            color = MaterialTheme.colorScheme.surfaceVariant,
-            modifier = Modifier.size(44.dp)
-        ) {
-            Box(contentAlignment = Alignment.Center) {
-                Icon(
-                    imageVector = Icons.Rounded.Settings,
-                    contentDescription = "Settings",
-                    tint = MaterialTheme.colorScheme.onSurfaceVariant
-                )
-            }
         }
     }
 }
@@ -228,10 +203,10 @@ private fun StartChatHeroCard(
                 )
             }
 
-            Spacer(modifier = Modifier.height(4.dp))
+            Spacer(modifier = Modifier.height(height = 4.dp))
 
             Surface(
-                shape = RoundedCornerShape(50),
+                shape = RoundedCornerShape(percent = 50),
                 color = MaterialTheme.colorScheme.onPrimary
             ) {
                 Row(
@@ -264,14 +239,14 @@ private fun PcSpecsSummaryCard(
 ) {
     Surface(
         onClick = onClick,
-        shape = RoundedCornerShape(20.dp),
+        shape = RoundedCornerShape(size = 20.dp),
         color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.55f),
-        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+        border = BorderStroke(width = 1.dp, color = MaterialTheme.colorScheme.outlineVariant),
         modifier = Modifier.fillMaxWidth()
     ) {
         Column(
-            modifier = Modifier.padding(18.dp),
-            verticalArrangement = Arrangement.spacedBy(12.dp)
+            modifier = Modifier.padding(all = 18.dp),
+            verticalArrangement = Arrangement.spacedBy(space = 12.dp)
         ) {
             Row(
                 modifier = Modifier.fillMaxWidth(),
@@ -280,10 +255,10 @@ private fun PcSpecsSummaryCard(
             ) {
                 Row(
                     verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                    horizontalArrangement = Arrangement.spacedBy(space = 10.dp)
                 ) {
                     Surface(
-                        shape = RoundedCornerShape(12.dp),
+                        shape = RoundedCornerShape(size = 12.dp),
                         color = MaterialTheme.colorScheme.primaryContainer,
                         modifier = Modifier.size(40.dp)
                     ) {
@@ -292,7 +267,7 @@ private fun PcSpecsSummaryCard(
                                 imageVector = Icons.Rounded.Build,
                                 contentDescription = null,
                                 tint = MaterialTheme.colorScheme.onPrimaryContainer,
-                                modifier = Modifier.size(20.dp)
+                                modifier = Modifier.size(size = 20.dp)
                             )
                         }
                     }
