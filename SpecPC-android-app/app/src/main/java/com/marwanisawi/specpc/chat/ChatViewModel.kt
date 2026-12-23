@@ -2,100 +2,198 @@ package com.marwanisawi.specpc.chat
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.marwanisawi.specpc.data.ChatMessage
+import com.marwanisawi.specpc.data.ChatUiState
+import com.marwanisawi.specpc.data.PcSpec
+import com.marwanisawi.specpc.data.ServerStatus
+import com.marwanisawi.specpc.network.GpuSearchItem
+import com.marwanisawi.specpc.network.PredictRequest
+import com.marwanisawi.specpc.network.PredictResponse
+import com.marwanisawi.specpc.network.SpecPcApiClient
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
+import retrofit2.HttpException
 import java.util.UUID
+import kotlin.math.roundToInt
 
 class ChatViewModel : ViewModel() {
-    private val _messages = MutableStateFlow<List<ChatMessage>>(value = emptyList())
-    val messages: StateFlow<List<ChatMessage>> = _messages.asStateFlow()
-    private val _isSheetOpen = MutableStateFlow(value = false)
-    val isSheetOpen: StateFlow<Boolean> = _isSheetOpen.asStateFlow()
+    private val api = SpecPcApiClient.service
+
+    private val _uiState = MutableStateFlow(value = ChatUiState())
+    val uiState: StateFlow<ChatUiState> = _uiState.asStateFlow()
+
+    private var cpuSearchJob: Job? = null
+    private var gpuSearchJob: Job? = null
+    private var gameSearchJob: Job? = null
 
     init {
-        _messages.value = listOf(
-            ChatMessage(
-                id = UUID.randomUUID().toString(),
-                text = "Welcome to SpecPC. Please tap the banner to enter your hardware specifications and target software.",
-                isUser = false
-            )
-        )
+        checkServerAndPreload()
+        startStatusPolling()
     }
 
-    fun openBottomSheet() {
-        _isSheetOpen.value = true
-    }
-
-    fun closeBottomSheet() {
-        _isSheetOpen.value = false
-    }
-
-    fun submitHardwareSpecs(specs: HardwareSpecs) {
+    private fun checkServerAndPreload() {
         viewModelScope.launch {
-            val userText = """
-                CPU: ${specs.cpu}
-                GPU: ${specs.gpu}
-                RAM: ${specs.ram} GB
-                Target: ${specs.targetGame}
-            """.trimIndent()
-
-            val userMessage = ChatMessage(
-                id = UUID.randomUUID().toString(),
-                text = userText,
-                isUser = true
-            )
-            addMessage(userMessage)
-
-            val loadingId = UUID.randomUUID().toString()
-            val loadingMessage = ChatMessage(
-                id = loadingId,
-                text = "Analyzing performance and predicting temperatures...",
-                isUser = false,
-                isLoading = true
-            )
-            addMessage(loadingMessage)
-
-            delay(timeMillis = 2500)
-
-            // 4. Generate the prediction
-            val finalResponse = generateMockPrediction(specs)
-
-            // 5. Update the loading message with the final AI response
-            _messages.update { currentList ->
-                currentList.map { msg ->
-                    if (msg.id == loadingId) {
-                        msg.copy(
-                            text = finalResponse,
-                            isLoading = false
-                        )
-                    } else {
-                        msg
-                    }
+            try {
+                val health = api.healthCheck()
+                val status =
+                    if (health.status == "updating") ServerStatus.UPDATING
+                    else ServerStatus.READY
+                _uiState.update { it.copy(serverStatus = status) }
+                val cpus = api.searchCpus(query = "", limit = 25).results
+                val gpus = api.searchGpus(query = "", limit = 25).results
+                val games = api.searchGames(query = "", limit = 25).results
+                _uiState.update {
+                    it.copy(cpuSuggestions = cpus, gpuSuggestions = gpus, gameSuggestions = games)
                 }
+            } catch (_: Exception) {
+                _uiState.update { it.copy(serverStatus = ServerStatus.OFFLINE) }
             }
         }
     }
 
-    private fun addMessage(message: ChatMessage) {
-        _messages.update { currentList ->
-            // We simply append to the list.
-            // The LazyColumn in ChatUI uses reverseLayout = true, so the UI handles the correct visual ordering.
-            currentList + message
+    fun onBannerClick() = _uiState.update { it.copy(isSpecSheetVisible = true) }
+    fun onSheetDismissed() = _uiState.update { it.copy(isSpecSheetVisible = false) }
+
+    fun onCpuQueryChanged(query: String) {
+        _uiState.update { it.copy(draftSpec = it.draftSpec.copy(cpu = query)) }
+        cpuSearchJob?.cancel()
+        cpuSearchJob = viewModelScope.launch {
+            delay(timeMillis = 250)
+            runCatching { api.searchCpus(query, limit = 25).results }
+                .onSuccess { list -> _uiState.update { it.copy(cpuSuggestions = list) } }
         }
     }
 
-    private fun generateMockPrediction(specs: HardwareSpecs): String {
-        return """
-            Forecast Complete:
-            • Expected FPS: 65 - 78 FPS
-            • Recommended Settings: High / Ultra
-            • Thermal Forecast: Normal (GPU ~75°C)
-            
-            Based on the ${specs.gpu} and ${specs.cpu}, your system can handle ${specs.targetGame} smoothly. To maintain optimal hardware longevity, consider keeping graphical resolutions conservative and locking the frame rate.
-        """.trimIndent()
+    fun onCpuSelected(cpu: String) {
+        _uiState.update { it.copy(draftSpec = it.draftSpec.copy(cpu = cpu)) }
+    }
+
+    fun onGpuQueryChanged(query: String) {
+        _uiState.update { it.copy(draftSpec = it.draftSpec.copy(gpu = query, vramGb = null)) }
+        gpuSearchJob?.cancel()
+        gpuSearchJob = viewModelScope.launch {
+            delay(timeMillis = 250)
+            runCatching { api.searchGpus(query, limit = 25).results }
+                .onSuccess { list -> _uiState.update { it.copy(gpuSuggestions = list) } }
+        }
+    }
+
+    fun onGpuSelected(item: GpuSearchItem) {
+        _uiState.update {
+            it.copy(
+                draftSpec = it.draftSpec.copy(
+                    gpu = item.name,
+                    vramGb = item.vramGb.roundToInt()
+                )
+            )
+        }
+    }
+
+    fun onRamSelected(ramGb: Int) {
+        _uiState.update { it.copy(draftSpec = it.draftSpec.copy(ramGb = ramGb)) }
+    }
+
+    fun onTargetInputChanged(query: String) {
+        _uiState.update { it.copy(targetInput = query) }
+        gameSearchJob?.cancel()
+        gameSearchJob = viewModelScope.launch {
+            delay(timeMillis = 250)
+            runCatching { api.searchGames(query, limit = 25).results }
+                .onSuccess { list -> _uiState.update { it.copy(gameSuggestions = list) } }
+        }
+    }
+
+    fun onGameSelected(game: String) {
+        _uiState.update { it.copy(targetInput = game) }
+    }
+
+    fun onSpecSubmitted() {
+        val current = _uiState.value
+        val spec = current.draftSpec.copy(targetTitle = current.targetInput.trim())
+        if (!spec.isComplete) {
+            _uiState.update { it.copy(isSpecSheetVisible = false) }
+            return
+        }
+
+        val userMessage = ChatMessage.User(
+            id = UUID.randomUUID().toString(),
+            text = buildUserSummary(spec),
+            specSnapshot = spec
+        )
+
+        _uiState.update {
+            it.copy(
+                isSpecSheetVisible = false,
+                messages = it.messages + userMessage,
+                isAiTyping = true,
+                draftSpec = PcSpec(),
+                targetInput = ""
+            )
+        }
+
+        viewModelScope.launch {
+            val forecastMsg = try {
+                val response = api.predict(
+                    request = PredictRequest(
+                        cpu = spec.cpu,
+                        gpu = spec.gpu,
+                        ramGb = spec.ramGb.toDouble(),
+                        game = spec.targetTitle
+                    )
+                )
+                ChatMessage.Ai(
+                    id = UUID.randomUUID().toString(),
+                    text = "${response.verdict} — ${response.subtitle}",
+                    gameTitle = spec.targetTitle,
+                    forecast = response
+                )
+            } catch (e: HttpException) {
+                val errorDetail = e.response()?.errorBody()?.string() ?: e.message()
+                ChatMessage.Ai(
+                    id = UUID.randomUUID().toString(),
+                    text = "Could not run forecast (${e.code()}): $errorDetail"
+                )
+            } catch (e: Exception) {
+                ChatMessage.Ai(
+                    id = UUID.randomUUID().toString(),
+                    text = "Unable to reach SpecPC server. Check your internet connection.\n(${e.localizedMessage})"
+                )
+            }
+            _uiState.update {
+                it.copy(isAiTyping = false, messages = it.messages + forecastMsg)
+            }
+        }
+    }
+
+    private fun buildUserSummary(spec: PcSpec): String = buildString {
+        append("Forecast request for ${spec.targetTitle}\n")
+        append("• CPU: ${spec.cpu}\n")
+        append("• GPU: ${spec.gpu}${spec.vramGb?.let { " ($it GB VRAM)" } ?: ""}\n")
+        append("• RAM: ${spec.ramGb} GB")
+    }
+
+    private fun startStatusPolling() {
+        viewModelScope.launch {
+            while (true) {
+                val nextStatus = try {
+                    when (api.healthCheck().status) {
+                        "updating" -> ServerStatus.UPDATING
+                        "online" -> ServerStatus.READY
+                        else -> ServerStatus.OFFLINE
+                    }
+                } catch (_: Exception) {
+                    if (_uiState.value.serverStatus == ServerStatus.READY ||
+                        _uiState.value.serverStatus == ServerStatus.UPDATING
+                    ) ServerStatus.UPDATING else ServerStatus.OFFLINE
+                }
+                _uiState.update { it.copy(serverStatus = nextStatus) }
+                delay(timeMillis = 15_000)
+            }
+        }
     }
 }

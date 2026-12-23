@@ -1,13 +1,13 @@
-FROM python:3.12-slim
+FROM python:3.13-slim
 
 WORKDIR /code
 
-COPY ./specpc-backend/requirements.txt /code/requirements.txt
-RUN pip install --no-cache-dir --upgrade -r /code/requirements.txt
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
 
-COPY ./specpc-backend/app /code/app
-COPY ./models /code/models
+COPY ./app /code/app
+
+ENV MODEL_PATH=/code/models/specpc_ml_bundle.joblib
 
 EXPOSE 8000
-
-CMD ["fastapi", "run", "app/main.py", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]

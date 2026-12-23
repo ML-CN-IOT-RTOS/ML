@@ -1,9 +1,11 @@
 services:
   specpc-api:
-    build:
-      context: ..
-      dockerfile: specpc-backend/Dockerfile
-    container_name: specpc-container
+    build: .
+    container_name: specpc-api
     ports:
       - "8000:8000"
+    volumes:
+      - ./models:/code/models:ro
+    environment:
+      - MODEL_PATH=/code/models/specpc_ml_bundle.joblib
     restart: unless-stopped

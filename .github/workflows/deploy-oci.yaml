@@ -1,0 +1,25 @@
+name: Deploy Backend to OCI
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'specpc-backend/**'
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: SSH into OCI & Rebuild Container
+        uses: appleboy/ssh-action@v1.2.0
+        with:
+          host: ${{ secrets.OCI_HOST }}
+          username: ${{ secrets.OCI_USER }}
+          key: ${{ secrets.OCI_SSH_KEY }}
+          script: |
+            cd ~/ML/specpc-backend
+            touch models/.updating
+            git pull origin main
+            docker compose up -d --build
+            rm -f models/.updating
+            docker image prune -f
