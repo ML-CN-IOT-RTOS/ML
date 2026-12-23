@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" role="img" aria-label="SpecPC footer">
+  <defs>
+    <linearGradient id="w1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7C6CF6" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#34E3D8" stop-opacity=".55"/>
+    </linearGradient>
+    <linearGradient id="w2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#34E3D8" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#7C6CF6" stop-opacity=".85"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Ubuntu,'Helvetica Neue',Arial,sans-serif}
+  </style>
+  <path fill="url(#w1)" d="M0 70 C200 30 400 110 600 70 C800 30 1000 110 1200 70 V140 H0Z">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="M0 70 C200 30 400 110 600 70 C800 30 1000 110 1200 70 V140 H0Z;
+              M0 70 C200 110 400 30 600 70 C800 110 1000 30 1200 70 V140 H0Z;
+              M0 70 C200 30 400 110 600 70 C800 30 1000 110 1200 70 V140 H0Z"/>
+  </path>
+  <path fill="url(#w2)" d="M0 90 C250 60 450 120 700 90 C900 66 1050 110 1200 92 V140 H0Z">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="M0 90 C250 60 450 120 700 90 C900 66 1050 110 1200 92 V140 H0Z;
+              M0 92 C250 118 450 66 700 96 C900 116 1050 70 1200 88 V140 H0Z;
+              M0 90 C250 60 450 120 700 90 C900 66 1050 110 1200 92 V140 H0Z"/>
+  </path>
+  <text x="600" y="126" text-anchor="middle" font-size="15" font-weight="700" letter-spacing="3" fill="#0A0C12">SPECPC · KNOW BEFORE YOU BUY</text>
+</svg>

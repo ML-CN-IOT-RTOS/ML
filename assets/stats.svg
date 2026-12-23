@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Key numbers: 89.1 percent test accuracy, FPS R squared 0.93, 52,390 games, 5,180 CPUs and GPUs">
+  <defs>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7C6CF6"/>
+      <stop offset="1" stop-color="#34E3D8"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Ubuntu,'Helvetica Neue',Arial,sans-serif}
+    .card{opacity:0;animation:pop .7s cubic-bezier(.2,.8,.2,1) forwards}
+    .line{transform-box:fill-box;transform-origin:left center;transform:scaleX(0);animation:grow 1s cubic-bezier(.2,.8,.2,1) forwards}
+    .a1{animation-delay:.1s}.a2{animation-delay:.3s}.a3{animation-delay:.5s}.a4{animation-delay:.7s}
+    .b1{animation-delay:.6s}.b2{animation-delay:.8s}.b3{animation-delay:1s}.b4{animation-delay:1.2s}
+    .glint{animation:glint 4s ease-in-out infinite}
+    .glint.b{animation-delay:1s}.glint.c{animation-delay:2s}.glint.d{animation-delay:3s}
+    @keyframes pop{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes grow{to{transform:scaleX(1)}}
+    @keyframes glint{0%,70%,100%{stroke-opacity:.0}80%{stroke-opacity:.9}}
+  </style>
+
+  <g class="card a1">
+    <rect x="4" y="4" width="282" height="142" rx="16" fill="#151823" stroke="#2A2E3F"/>
+    <rect class="glint" x="4" y="4" width="282" height="142" rx="16" fill="none" stroke="#34E3D8" stroke-width="1.5"/>
+    <text x="28" y="44" font-size="12" font-weight="700" letter-spacing="2" fill="#8B91A7">COMPATIBILITY ACCURACY</text>
+    <text x="28" y="96" font-size="44" font-weight="800" fill="url(#brand)">89.1%</text>
+    <rect class="line b1" x="28" y="112" width="200" height="4" rx="2" fill="url(#brand)"/>
+    <text x="28" y="134" font-size="12" fill="#8B91A7">tuned Random Forest · unseen PCs</text>
+  </g>
+  <g class="card a2">
+    <rect x="308" y="4" width="282" height="142" rx="16" fill="#151823" stroke="#2A2E3F"/>
+    <rect class="glint b" x="308" y="4" width="282" height="142" rx="16" fill="none" stroke="#34E3D8" stroke-width="1.5"/>
+    <text x="332" y="44" font-size="12" font-weight="700" letter-spacing="2" fill="#8B91A7">FPS FORECAST R²</text>
+    <text x="332" y="96" font-size="44" font-weight="800" fill="url(#brand)">0.929</text>
+    <rect class="line b2" x="332" y="112" width="200" height="4" rx="2" fill="url(#brand)"/>
+    <text x="332" y="134" font-size="12" fill="#8B91A7">MAE 7.6 FPS · RMSE 14.7 FPS</text>
+  </g>
+  <g class="card a3">
+    <rect x="612" y="4" width="282" height="142" rx="16" fill="#151823" stroke="#2A2E3F"/>
+    <rect class="glint c" x="612" y="4" width="282" height="142" rx="16" fill="none" stroke="#34E3D8" stroke-width="1.5"/>
+    <text x="636" y="44" font-size="12" font-weight="700" letter-spacing="2" fill="#8B91A7">GAMES COVERED</text>
+    <text x="636" y="96" font-size="44" font-weight="800" fill="url(#brand)">52,390</text>
+    <rect class="line b3" x="636" y="112" width="200" height="4" rx="2" fill="url(#brand)"/>
+    <text x="636" y="134" font-size="12" fill="#8B91A7">with matched min / rec specs</text>
+  </g>
+  <g class="card a4">
+    <rect x="916" y="4" width="280" height="142" rx="16" fill="#151823" stroke="#2A2E3F"/>
+    <rect class="glint d" x="916" y="4" width="280" height="142" rx="16" fill="none" stroke="#34E3D8" stroke-width="1.5"/>
+    <text x="940" y="44" font-size="12" font-weight="700" letter-spacing="2" fill="#8B91A7">HARDWARE DATABASE</text>
+    <text x="940" y="96" font-size="44" font-weight="800" fill="url(#brand)">5,180</text>
+    <rect class="line b4" x="940" y="112" width="200" height="4" rx="2" fill="url(#brand)"/>
+    <text x="940" y="134" font-size="12" fill="#8B91A7">3,910 CPUs · 1,270 GPUs</text>
+  </g>
+</svg>

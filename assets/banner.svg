@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="SpecPC - Can my PC run this game?">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0C12"/>
+      <stop offset="1" stop-color="#161A2B"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7C6CF6">
+        <animate attributeName="stop-color" values="#7C6CF6;#34E3D8;#7C6CF6" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#34E3D8">
+        <animate attributeName="stop-color" values="#34E3D8;#7C6CF6;#34E3D8" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <radialGradient id="glowP" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#7C6CF6" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#7C6CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowC" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#34E3D8" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#34E3D8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#2A2E3F" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="gridFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".55" stop-color="#fff" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".8"/>
+    </linearGradient>
+    <mask id="gridMask"><rect width="1200" height="340" fill="url(#gridFade)"/></mask>
+    <clipPath id="card"><rect width="1200" height="340" rx="22"/></clipPath>
+
+    <!-- typing clips: 12s loop, each line owns a 4s window -->
+    <clipPath id="t1"><rect x="80" y="214" width="0" height="36">
+      <animate attributeName="width" values="0;344;344;0;0" keyTimes="0;.13;.25;.31;1" dur="12s" begin="0s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <clipPath id="t2"><rect x="80" y="214" width="0" height="36">
+      <animate attributeName="width" values="0;502;502;0;0" keyTimes="0;.13;.25;.31;1" dur="12s" begin="4s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <clipPath id="t3"><rect x="80" y="214" width="0" height="36">
+      <animate attributeName="width" values="0;515;515;0;0" keyTimes="0;.13;.25;.31;1" dur="12s" begin="8s" repeatCount="indefinite"/>
+    </rect></clipPath>
+  </defs>
+
+  <style>
+    .sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Ubuntu,'Helvetica Neue',Arial,sans-serif}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace}
+    .fade1{opacity:0;animation:fadeUp .9s ease-out .1s forwards}
+    .fade2{opacity:0;animation:fadeUp .9s ease-out .35s forwards}
+    .fade3{opacity:0;animation:fadeUp .9s ease-out .6s forwards}
+    .fade4{opacity:0;animation:fadeUp .9s ease-out .85s forwards}
+    .float{animation:float 6s ease-in-out infinite}
+    .float.b{animation-duration:8s;animation-delay:-2s}
+    .float.c{animation-duration:7s;animation-delay:-4s}
+    .pulse{animation:pulse 3s ease-in-out infinite}
+    .pulse.b{animation-delay:-1s}
+    .pulse.c{animation-delay:-2s}
+    .glow{transform-box:fill-box;transform-origin:center;animation:breathe 4s ease-in-out infinite}
+    .flow{fill:none;stroke-width:2.2;stroke-linecap:round;stroke-dasharray:16 260;animation:dash 3.2s linear infinite}
+    .flow.p{stroke:#7C6CF6}
+    .flow.c{stroke:#34E3D8}
+    .d1{animation-delay:-.4s}.d2{animation-delay:-1.1s}.d3{animation-delay:-1.9s}.d4{animation-delay:-2.6s}
+    .cursor{animation:blink 1s steps(1) infinite}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+    @keyframes pulse{0%,100%{opacity:.25}50%{opacity:1}}
+    @keyframes breathe{0%,100%{transform:scale(.92);opacity:.7}50%{transform:scale(1.08);opacity:1}}
+    @keyframes dash{from{stroke-dashoffset:0}to{stroke-dashoffset:-276}}
+    @keyframes blink{50%{opacity:0}}
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect width="1200" height="340" fill="url(#grid)" mask="url(#gridMask)"/>
+    <circle class="glow" cx="930" cy="170" r="190" fill="url(#glowP)"/>
+    <circle class="glow" cx="140" cy="300" r="160" fill="url(#glowC)" style="animation-delay:-2s"/>
+
+    <!-- floating particles -->
+    <g fill="#34E3D8">
+      <circle class="float pulse" cx="660" cy="60" r="2.5"/>
+      <circle class="float b pulse b" cx="1150" cy="300" r="3"/>
+      <circle class="float c pulse c" cx="700" cy="300" r="2"/>
+      <circle class="float pulse c" cx="1160" cy="40" r="2"/>
+    </g>
+    <g fill="#7C6CF6">
+      <circle class="float b pulse" cx="560" cy="40" r="2"/>
+      <circle class="float c pulse b" cx="1100" cy="170" r="2.5"/>
+      <circle class="float pulse b" cx="820" cy="320" r="2"/>
+      <circle class="float b pulse c" cx="620" cy="160" r="1.8"/>
+    </g>
+
+    <!-- circuit traces (base) -->
+    <g fill="none" stroke="#2A2E3F" stroke-width="2" stroke-linejoin="round">
+      <path d="M930 96V56H1040"/>
+      <path d="M885 96V70H800"/>
+      <path d="M990 147H1060V110H1120"/>
+      <path d="M990 192H1080V232H1130"/>
+      <path d="M930 244V282H1030"/>
+      <path d="M885 244V292H790"/>
+      <path d="M856 147H770V118H740"/>
+      <path d="M856 192H772V246"/>
+    </g>
+    <!-- circuit traces (flowing signal) -->
+    <path class="flow c" d="M930 96V56H1040"/>
+    <path class="flow p d1" d="M885 96V70H800"/>
+    <path class="flow c d2" d="M990 147H1060V110H1120"/>
+    <path class="flow p d3" d="M990 192H1080V232H1130"/>
+    <path class="flow c d4" d="M930 244V282H1030"/>
+    <path class="flow p d2" d="M885 244V292H790"/>
+    <path class="flow c d3" d="M856 147H770V118H740"/>
+    <path class="flow p d1" d="M856 192H772V246"/>
+    <!-- trace end nodes -->
+    <g fill="#0A0C12" stroke-width="2">
+      <circle class="pulse" cx="1040" cy="56" r="5" stroke="#34E3D8"/>
+      <circle class="pulse b" cx="800" cy="70" r="5" stroke="#7C6CF6"/>
+      <circle class="pulse c" cx="1120" cy="110" r="5" stroke="#34E3D8"/>
+      <circle class="pulse" cx="1130" cy="232" r="5" stroke="#7C6CF6"/>
+      <circle class="pulse b" cx="1030" cy="282" r="5" stroke="#34E3D8"/>
+      <circle class="pulse c" cx="790" cy="292" r="5" stroke="#7C6CF6"/>
+      <circle class="pulse" cx="740" cy="118" r="5" stroke="#34E3D8"/>
+      <circle class="pulse b" cx="772" cy="246" r="5" stroke="#7C6CF6"/>
+    </g>
+
+    <!-- chip -->
+    <g class="float" style="animation-duration:7s">
+      <g fill="#8B91A7">
+        <rect x="882" y="96" width="6" height="14" rx="2"/><rect x="904" y="96" width="6" height="14" rx="2"/>
+        <rect x="927" y="96" width="6" height="14" rx="2"/><rect x="950" y="96" width="6" height="14" rx="2"/>
+        <rect x="972" y="96" width="6" height="14" rx="2"/>
+        <rect x="882" y="230" width="6" height="14" rx="2"/><rect x="904" y="230" width="6" height="14" rx="2"/>
+        <rect x="927" y="230" width="6" height="14" rx="2"/><rect x="950" y="230" width="6" height="14" rx="2"/>
+        <rect x="972" y="230" width="6" height="14" rx="2"/>
+        <rect x="856" y="122" width="14" height="6" rx="2"/><rect x="856" y="144" width="14" height="6" rx="2"/>
+        <rect x="856" y="167" width="14" height="6" rx="2"/><rect x="856" y="189" width="14" height="6" rx="2"/>
+        <rect x="856" y="212" width="14" height="6" rx="2"/>
+        <rect x="990" y="122" width="14" height="6" rx="2"/><rect x="990" y="144" width="14" height="6" rx="2"/>
+        <rect x="990" y="167" width="14" height="6" rx="2"/><rect x="990" y="189" width="14" height="6" rx="2"/>
+        <rect x="990" y="212" width="14" height="6" rx="2"/>
+      </g>
+      <rect x="870" y="110" width="120" height="120" rx="18" fill="#151823" stroke="url(#brand)" stroke-width="2.5"/>
+      <rect x="893" y="133" width="74" height="74" rx="12" fill="#1C2030" stroke="#34E3D8" stroke-opacity=".45"/>
+      <text x="930" y="181" text-anchor="middle" class="sans" font-size="28" font-weight="800" fill="url(#brand)">ML</text>
+    </g>
+
+    <!-- left: text -->
+    <g class="fade1">
+      <rect x="80" y="56" width="318" height="28" rx="14" fill="#282357" stroke="#7C6CF6" stroke-opacity=".6"/>
+      <circle cx="98" cy="70" r="4" fill="#34E3D8" class="pulse"/>
+      <text x="112" y="75" class="sans" font-size="13" font-weight="600" letter-spacing="2.5" fill="#E4E0FF">MACHINE LEARNING · GAMING</text>
+    </g>
+    <text x="76" y="160" class="sans fade2" font-size="92" font-weight="800" letter-spacing="-2" fill="url(#brand)">SpecPC</text>
+    <text x="80" y="198" class="sans fade3" font-size="22" fill="#F2F3F8" fill-opacity=".88">Hardware-aware game compatibility &amp; FPS prediction</text>
+
+    <!-- typing taglines -->
+    <g class="fade4">
+      <g class="mono" font-size="22" fill="#34E3D8">
+        <text x="80" y="240" opacity="0" textLength="343" lengthAdjust="spacingAndGlyphs" clip-path="url(#t1)">&gt; Can my PC run this game?<animate attributeName="opacity" values="1;0" keyTimes="0;.333" calcMode="discrete" dur="12s" begin="0s" repeatCount="indefinite"/></text>
+        <text x="80" y="240" opacity="0" textLength="502" lengthAdjust="spacingAndGlyphs" clip-path="url(#t2)">&gt; Random Forest verdict · 89% accuracy<animate attributeName="opacity" values="1;0" keyTimes="0;.333" calcMode="discrete" dur="12s" begin="4s" repeatCount="indefinite"/></text>
+        <text x="80" y="240" opacity="0" textLength="515" lengthAdjust="spacingAndGlyphs" clip-path="url(#t3)">&gt; FPS forecast · CPU tier · Android app<animate attributeName="opacity" values="1;0" keyTimes="0;.333" calcMode="discrete" dur="12s" begin="8s" repeatCount="indefinite"/></text>
+      </g>
+      <g class="cursor" fill="#7C6CF6">
+        <rect x="84" y="220" width="11" height="26" rx="2" opacity="0">
+          <animate attributeName="x" values="84;428;428;84;84" keyTimes="0;.13;.25;.31;1" dur="12s" begin="0s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="1;0" keyTimes="0;.333" calcMode="discrete" dur="12s" begin="0s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="84" y="220" width="11" height="26" rx="2" opacity="0">
+          <animate attributeName="x" values="84;586;586;84;84" keyTimes="0;.13;.25;.31;1" dur="12s" begin="4s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="1;0" keyTimes="0;.333" calcMode="discrete" dur="12s" begin="4s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="84" y="220" width="11" height="26" rx="2" opacity="0">
+          <animate attributeName="x" values="84;599;599;84;84" keyTimes="0;.13;.25;.31;1" dur="12s" begin="8s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="1;0" keyTimes="0;.333" calcMode="discrete" dur="12s" begin="8s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+    </g>
+
+    <text x="80" y="296" class="sans fade4" font-size="14" fill="#8B91A7">Python · scikit-learn · FastAPI · Docker · Kotlin · Jetpack Compose</text>
+
+    <!-- bottom accent bar -->
+    <rect x="0" y="334" width="1200" height="6" fill="url(#brand)" opacity=".9"/>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="339" rx="22" fill="none" stroke="#2A2E3F"/>
+</svg>

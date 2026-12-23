@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="SpecPC pipeline: raw data, cleaning, features, model zoo, bundle, FastAPI, Android">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0C12"/>
+      <stop offset="1" stop-color="#151823"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7C6CF6"/>
+      <stop offset="1" stop-color="#34E3D8"/>
+    </linearGradient>
+    <filter id="blur" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#34E3D8"/>
+    </marker>
+  </defs>
+  <style>
+    text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Ubuntu,'Helvetica Neue',Arial,sans-serif}
+    .card{opacity:0;animation:pop .7s cubic-bezier(.2,.8,.2,1) forwards}
+    .c0{animation-delay:.05s}.c1{animation-delay:.2s}.c2{animation-delay:.35s}.c3{animation-delay:.5s}
+    .c4{animation-delay:.65s}.c5{animation-delay:.8s}.c6{animation-delay:.95s}
+    .link{fill:none;stroke:#34E3D8;stroke-width:2;stroke-dasharray:4 5;animation:flow 1s linear infinite}
+    @keyframes pop{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes flow{to{stroke-dashoffset:-9}}
+  </style>
+
+  <rect width="1200" height="300" rx="20" fill="url(#bg)"/>
+  <rect x=".5" y=".5" width="1199" height="299" rx="20" fill="none" stroke="#2A2E3F"/>
+
+  <text x="600" y="40" text-anchor="middle" font-size="18" font-weight="700" fill="#F2F3F8">From raw benchmarks to a prediction in your pocket</text>
+
+  <!-- connectors -->
+  <path class="link" d="M176 145H194" marker-end="url(#arrow)"/>
+  <path class="link" d="M342 145H360" marker-end="url(#arrow)"/>
+  <path class="link" d="M508 145H526" marker-end="url(#arrow)"/>
+  <path class="link" d="M674 145H692" marker-end="url(#arrow)"/>
+  <path class="link" d="M840 145H858" marker-end="url(#arrow)"/>
+  <path class="link" d="M1006 145H1024" marker-end="url(#arrow)"/>
+
+  <!-- cards: x = 32 + i*166, width 140 -->
+  <g text-anchor="middle">
+    <g class="card c0">
+      <rect x="32" y="70" width="140" height="150" rx="14" fill="#151823" stroke="#2A2E3F" stroke-width="1.5">
+        <animate attributeName="stroke" values="#34E3D8;#2A2E3F;#2A2E3F" keyTimes="0;.18;1" dur="7s" begin="0s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="102" cy="104" r="18" fill="#282357"/>
+      <text x="102" y="109" font-size="13" font-weight="700" fill="#E4E0FF">01</text>
+      <text x="102" y="150" font-size="16" font-weight="700" fill="#F2F3F8">Raw Data</text>
+      <text x="102" y="176" font-size="12" fill="#8B91A7">10 CSV sources</text>
+      <text x="102" y="194" font-size="12" fill="#8B91A7">CPU · GPU · FPS</text>
+    </g>
+    <g class="card c1">
+      <rect x="198" y="70" width="140" height="150" rx="14" fill="#151823" stroke="#2A2E3F" stroke-width="1.5">
+        <animate attributeName="stroke" values="#34E3D8;#2A2E3F;#2A2E3F" keyTimes="0;.18;1" dur="7s" begin="1.1667s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="268" cy="104" r="18" fill="#282357"/>
+      <text x="268" y="109" font-size="13" font-weight="700" fill="#E4E0FF">02</text>
+      <text x="268" y="150" font-size="16" font-weight="700" fill="#F2F3F8">Clean &amp; Enrich</text>
+      <text x="268" y="176" font-size="12" fill="#8B91A7">fuzzy name match</text>
+      <text x="268" y="194" font-size="12" fill="#8B91A7">52k games matched</text>
+    </g>
+    <g class="card c2">
+      <rect x="364" y="70" width="140" height="150" rx="14" fill="#151823" stroke="#2A2E3F" stroke-width="1.5">
+        <animate attributeName="stroke" values="#34E3D8;#2A2E3F;#2A2E3F" keyTimes="0;.18;1" dur="7s" begin="2.3333s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="434" cy="104" r="18" fill="#282357"/>
+      <text x="434" y="109" font-size="13" font-weight="700" fill="#E4E0FF">03</text>
+      <text x="434" y="150" font-size="16" font-weight="700" fill="#F2F3F8">Features</text>
+      <text x="434" y="176" font-size="12" fill="#8B91A7">58 pair features</text>
+      <text x="434" y="194" font-size="12" fill="#8B91A7">margins · ratios</text>
+    </g>
+    <g class="card c3">
+      <rect x="530" y="70" width="140" height="150" rx="14" fill="#151823" stroke="#2A2E3F" stroke-width="1.5">
+        <animate attributeName="stroke" values="#34E3D8;#2A2E3F;#2A2E3F" keyTimes="0;.18;1" dur="7s" begin="3.5s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="600" cy="104" r="18" fill="#133338"/>
+      <text x="600" y="109" font-size="13" font-weight="700" fill="#A8F7F1">04</text>
+      <text x="600" y="150" font-size="16" font-weight="700" fill="#F2F3F8">Model Zoo</text>
+      <text x="600" y="176" font-size="12" fill="#8B91A7">8 models + tuning</text>
+      <text x="600" y="194" font-size="12" fill="#8B91A7">GroupKFold CV</text>
+    </g>
+    <g class="card c4">
+      <rect x="696" y="70" width="140" height="150" rx="14" fill="#151823" stroke="#2A2E3F" stroke-width="1.5">
+        <animate attributeName="stroke" values="#34E3D8;#2A2E3F;#2A2E3F" keyTimes="0;.18;1" dur="7s" begin="4.6667s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="766" cy="104" r="18" fill="#133338"/>
+      <text x="766" y="109" font-size="13" font-weight="700" fill="#A8F7F1">05</text>
+      <text x="766" y="150" font-size="16" font-weight="700" fill="#F2F3F8">Bundle</text>
+      <text x="766" y="176" font-size="12" fill="#8B91A7">RF · FPS · K-Means</text>
+      <text x="766" y="194" font-size="12" fill="#8B91A7">.joblib artefact</text>
+    </g>
+    <g class="card c5">
+      <rect x="862" y="70" width="140" height="150" rx="14" fill="#151823" stroke="#2A2E3F" stroke-width="1.5">
+        <animate attributeName="stroke" values="#34E3D8;#2A2E3F;#2A2E3F" keyTimes="0;.18;1" dur="7s" begin="5.8333s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="932" cy="104" r="18" fill="#133338"/>
+      <text x="932" y="109" font-size="13" font-weight="700" fill="#A8F7F1">06</text>
+      <text x="932" y="150" font-size="16" font-weight="700" fill="#F2F3F8">FastAPI</text>
+      <text x="932" y="176" font-size="12" fill="#8B91A7">Docker on OCI</text>
+      <text x="932" y="194" font-size="12" fill="#8B91A7">CI auto-deploy</text>
+    </g>
+    <g class="card c6">
+      <rect x="1028" y="70" width="140" height="150" rx="14" fill="#151823" stroke="#2A2E3F" stroke-width="1.5">
+        <animate attributeName="stroke" values="#34E3D8;#2A2E3F;#2A2E3F" keyTimes="0;.18;1" dur="7s" begin="7s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="1098" cy="104" r="18" fill="url(#brand)"/>
+      <text x="1098" y="109" font-size="13" font-weight="700" fill="#0A0C12">07</text>
+      <text x="1098" y="150" font-size="16" font-weight="700" fill="#F2F3F8">Android</text>
+      <text x="1098" y="176" font-size="12" fill="#8B91A7">Jetpack Compose</text>
+      <text x="1098" y="194" font-size="12" fill="#8B91A7">chat-style UI</text>
+    </g>
+  </g>
+
+  <!-- data rail -->
+  <line x1="102" y1="256" x2="1098" y2="256" stroke="#2A2E3F" stroke-width="3" stroke-linecap="round"/>
+  <g>
+    <circle cx="102" cy="256" r="6" fill="#2A2E3F"><animate attributeName="fill" values="#34E3D8;#2A2E3F;#2A2E3F" keyTimes="0;.18;1" dur="7s" begin="0s" repeatCount="indefinite"/></circle>
+    <circle cx="268" cy="256" r="6" fill="#2A2E3F"><animate attributeName="fill" values="#34E3D8;#2A2E3F;#2A2E3F" keyTimes="0;.18;1" dur="7s" begin="1.1667s" repeatCount="indefinite"/></circle>
+    <circle cx="434" cy="256" r="6" fill="#2A2E3F"><animate attributeName="fill" values="#34E3D8;#2A2E3F;#2A2E3F" keyTimes="0;.18;1" dur="7s" begin="2.3333s" repeatCount="indefinite"/></circle>
+    <circle cx="600" cy="256" r="6" fill="#2A2E3F"><animate attributeName="fill" values="#34E3D8;#2A2E3F;#2A2E3F" keyTimes="0;.18;1" dur="7s" begin="3.5s" repeatCount="indefinite"/></circle>
+    <circle cx="766" cy="256" r="6" fill="#2A2E3F"><animate attributeName="fill" values="#34E3D8;#2A2E3F;#2A2E3F" keyTimes="0;.18;1" dur="7s" begin="4.6667s" repeatCount="indefinite"/></circle>
+    <circle cx="932" cy="256" r="6" fill="#2A2E3F"><animate attributeName="fill" values="#34E3D8;#2A2E3F;#2A2E3F" keyTimes="0;.18;1" dur="7s" begin="5.8333s" repeatCount="indefinite"/></circle>
+    <circle cx="1098" cy="256" r="6" fill="#2A2E3F"><animate attributeName="fill" values="#34E3D8;#2A2E3F;#2A2E3F" keyTimes="0;.18;1" dur="7s" begin="7s" repeatCount="indefinite"/></circle>
+  </g>
+  <!-- travelling data packet -->
+  <g>
+    <circle r="10" fill="#34E3D8" opacity=".7" filter="url(#blur)">
+      <animateMotion path="M102 256H1098" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="5" fill="#F2F3F8">
+      <animateMotion path="M102 256H1098" dur="7s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
