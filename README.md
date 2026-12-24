@@ -344,7 +344,7 @@ ML/
 
 ## 📚 Documentation
 
-- 📄 [Full project report (PDF)](Docs/SpecPc_Report.pdf)
+- 📄 [Full project report (PDF)](Docs/SpecPC_Report.pdf)
 - 📊 [Presentation slides (PPTX)](Docs/SpecPC_Presentation.pptx)
 
 ## 👥 Contributors
