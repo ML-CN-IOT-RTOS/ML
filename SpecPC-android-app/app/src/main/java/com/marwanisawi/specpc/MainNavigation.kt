@@ -11,9 +11,9 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.toRoute
 import com.marwanisawi.specpc.chat.ChatScreen
-import com.marwanisawi.specpc.history.HistoryScreen
 import com.marwanisawi.specpc.home.HomeScreen
 import com.marwanisawi.specpc.home.HomeViewModel
+import com.marwanisawi.specpc.preferences.PcSpecsScreen
 import com.marwanisawi.specpc.settings.AppThemeMode
 import com.marwanisawi.specpc.settings.SettingsScreen
 import kotlinx.serialization.Serializable
@@ -26,7 +26,7 @@ sealed interface Screen {
     @Serializable
     data object History : Screen
     @Serializable
-    data object PcSpecs : Screen
+    data object Preferences : Screen
     @Serializable
     data object Settings : Screen
 }
@@ -67,7 +67,7 @@ fun MainNavigation(
                     navController.navigate(route = Screen.History) { launchSingleTop = true }
                 },
                 onViewPcSpecsClick = {
-                    navController.navigate(route = Screen.PcSpecs) { launchSingleTop = true }
+                    navController.navigate(route = Screen.Preferences) { launchSingleTop = true }
                 },
                 onSettingsClick = {
                     navController.navigate(route = Screen.Settings) { launchSingleTop = true }
@@ -81,22 +81,8 @@ fun MainNavigation(
             ChatScreen()
         }
 
-        composable<Screen.History> {
-            HistoryScreen(
-                onBackClick = { navController.popBackStack() },
-                onChatSelected = { chatId ->
-                    navController.navigate(route = Screen.Chat(chatId = chatId)) {
-                        launchSingleTop = true
-                    }
-                },
-                onStartNewChatClick = {
-                    navController.navigate(route = Screen.Chat()) { launchSingleTop = true }
-                }
-            )
-        }
-
-        composable<Screen.PcSpecs> {
-            // PcSpecsScreen(onBackClick = { navController.popBackStack() })
+        composable<Screen.Preferences> {
+            PcSpecsScreen(onBackClick = { navController.popBackStack() })
         }
 
         composable<Screen.Settings> {

@@ -2,6 +2,15 @@ package com.marwanisawi.specpc.data
 
 import com.marwanisawi.specpc.network.GpuSearchItem
 import com.marwanisawi.specpc.network.PredictResponse
+import android.content.Context
+import android.content.SharedPreferences
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.encodeToString
+import kotlinx.serialization.json.Json
+import java.util.UUID
 
 sealed interface ChatMessage {
     val id: String
@@ -52,6 +61,7 @@ object SpecOptions {
 
     val ramOptionsGb = listOf(4, 8, 16, 32, 64)
 }
+
 enum class ServerStatus { CONNECTING, READY, UPDATING, OFFLINE }
 data class ChatUiState(
     val messages: List<ChatMessage> = emptyList(),
@@ -62,5 +72,83 @@ data class ChatUiState(
     val targetInput: String = "",
     val cpuSuggestions: List<String> = emptyList(),
     val gpuSuggestions: List<GpuSearchItem> = emptyList(),
-    val gameSuggestions: List<String> = emptyList()
+    val gameSuggestions: List<String> = emptyList(),
+    val savedPcs: List<SavedPcSpec> = emptyList(),
+    val selectedSavedPcId: String? = null
 )
+
+@Serializable
+data class SavedPcSpec(
+    val id: String = UUID.randomUUID().toString(),
+    val name: String,
+    val cpu: String,
+    val gpu: String,
+    val vramGb: Int,
+    val ramGb: Int,
+    val isDefault: Boolean = false
+)
+
+object SavedPcRepository {
+    private const val PREFS_NAME = "specpc_local_storage"
+    private const val KEY_SAVED_PCS = "saved_pcs_json"
+
+    private val json = Json { ignoreUnknownKeys = true }
+    private var prefs: SharedPreferences? = null
+
+    private val _savedPcs = MutableStateFlow<List<SavedPcSpec>>(value = emptyList())
+    val savedPcs: StateFlow<List<SavedPcSpec>> = _savedPcs.asStateFlow()
+
+    fun init(context: Context) {
+        if (prefs != null) return
+        prefs = context.applicationContext.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
+        _savedPcs.value = loadFromPrefs()
+    }
+
+    fun savePc(spec: SavedPcSpec) {
+        val current = _savedPcs.value.toMutableList()
+        val existingIndex = current.indexOfFirst { it.id == spec.id }
+
+        val shouldBeDefault = spec.isDefault || current.isEmpty()
+        val normalized = spec.copy(isDefault = shouldBeDefault)
+
+        val updated = current.map {
+            if (shouldBeDefault) it.copy(isDefault = false) else it
+        }.toMutableList()
+
+        if (existingIndex >= 0) {
+            updated[existingIndex] = normalized
+        } else {
+            updated.add(index = 0, element = normalized)
+        }
+
+        if (updated.isNotEmpty() && updated.none { it.isDefault }) {
+            updated[0] = updated[0].copy(isDefault = true)
+        }
+
+        persist(list = updated)
+    }
+
+    fun deletePc(id: String) {
+        val updated = _savedPcs.value.filterNot { it.id == id }.toMutableList()
+        if (updated.isNotEmpty() && updated.none { it.isDefault }) {
+            updated[0] = updated[0].copy(isDefault = true)
+        }
+        persist(list = updated)
+    }
+
+    fun setDefault(id: String) {
+        val updated = _savedPcs.value.map { it.copy(isDefault = it.id == id) }
+        persist(list = updated)
+    }
+
+    private fun persist(list: List<SavedPcSpec>) {
+        _savedPcs.value = list
+        prefs?.edit()?.putString(KEY_SAVED_PCS, json.encodeToString(list))?.apply()
+    }
+
+    private fun loadFromPrefs(): List<SavedPcSpec> {
+        val raw = prefs?.getString(KEY_SAVED_PCS, null) ?: return emptyList()
+        return runCatching { json.decodeFromString<List<SavedPcSpec>>(raw) }
+            .getOrDefault(defaultValue = emptyList())
+    }
+}

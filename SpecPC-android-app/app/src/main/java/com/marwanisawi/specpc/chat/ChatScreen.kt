@@ -80,12 +80,19 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import com.marwanisawi.specpc.data.ChatMessage
 import com.marwanisawi.specpc.data.ChatUiState
 import com.marwanisawi.specpc.data.PcSpec
+import com.marwanisawi.specpc.data.SavedPcSpec
 import com.marwanisawi.specpc.data.ServerStatus
 import com.marwanisawi.specpc.data.SpecOptions
 import com.marwanisawi.specpc.network.GpuSearchItem
 import com.marwanisawi.specpc.ui.theme.SpecPCTheme
 import kotlinx.coroutines.launch
 import kotlin.math.roundToInt
+import androidx.compose.material.icons.filled.Check
+import androidx.compose.material.icons.filled.Computer
+import androidx.compose.material.icons.filled.KeyboardArrowDown
+import androidx.compose.material.icons.filled.KeyboardArrowUp
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
 
 @Composable
 fun ChatScreen(chatViewModel: ChatViewModel = viewModel()) {
@@ -102,7 +109,8 @@ fun ChatScreen(chatViewModel: ChatViewModel = viewModel()) {
         onRamSelected = chatViewModel::onRamSelected,
         onTargetInputChanged = chatViewModel::onTargetInputChanged,
         onGameSelected = chatViewModel::onGameSelected,
-        onSpecSubmitted = chatViewModel::onSpecSubmitted
+        onSpecSubmitted = chatViewModel::onSpecSubmitted,
+        onSavedPcSelected = chatViewModel::onSavedPcSelected,
     )
 }
 
@@ -118,7 +126,8 @@ fun ChatUI(
     onRamSelected: (Int) -> Unit,
     onTargetInputChanged: (String) -> Unit,
     onGameSelected: (String) -> Unit,
-    onSpecSubmitted: () -> Unit
+    onSpecSubmitted: () -> Unit,
+    onSavedPcSelected: (SavedPcSpec) -> Unit
 ) {
     Box(
         modifier = Modifier
@@ -148,7 +157,8 @@ fun ChatUI(
             onTargetInputChanged = onTargetInputChanged,
             onGameSelected = onGameSelected,
             onDismissed = onSheetDismissed,
-            onSubmitted = onSpecSubmitted
+            onSubmitted = onSpecSubmitted,
+            onSavedPcSelected = onSavedPcSelected
         )
     }
 }
@@ -195,7 +205,8 @@ fun ChatPreview() {
             onRamSelected = {},
             onTargetInputChanged = {},
             onGameSelected = {},
-            onSpecSubmitted = {}
+            onSpecSubmitted = {},
+            onSavedPcSelected = {}
         )
     }
 }
@@ -673,7 +684,8 @@ private fun SpecBottomSheet(
     onTargetInputChanged: (String) -> Unit,
     onGameSelected: (String) -> Unit,
     onDismissed: () -> Unit,
-    onSubmitted: () -> Unit
+    onSubmitted: () -> Unit,
+    onSavedPcSelected: (SavedPcSpec) -> Unit
 ) {
     if (!state.isSpecSheetVisible) return
 
@@ -742,7 +754,8 @@ private fun SpecBottomSheet(
                 onTargetInputChanged = onTargetInputChanged,
                 onGameSelected = onGameSelected,
                 onClose = { closeThenRun(after = onDismissed) },
-                onSend = { closeThenRun(after = onSubmitted) }
+                onSend = { closeThenRun(after = onSubmitted) },
+                onSavedPcSelected = onSavedPcSelected
             )
         }
     }
@@ -759,7 +772,8 @@ private fun SpecSheetContent(
     onTargetInputChanged: (String) -> Unit,
     onGameSelected: (String) -> Unit,
     onClose: () -> Unit,
-    onSend: () -> Unit
+    onSend: () -> Unit,
+    onSavedPcSelected: (SavedPcSpec) -> Unit
 ) {
     val draftSpec = state.draftSpec
     val canSend = draftSpec.cpu.isNotBlank() &&
@@ -804,8 +818,14 @@ private fun SpecSheetContent(
                 )
             }
         }
+        Spacer(Modifier.height(height = 12.dp))
+        SavedPcPickerButton(
+            savedPcs = state.savedPcs,
+            selectedPcId = state.selectedSavedPcId,
+            onPcSelected = onSavedPcSelected
+        )
+        Spacer(Modifier.height(height = 12.dp))
 
-        Spacer(Modifier.height(height = 14.dp))
         SearchableSpecField(
             label = "CPU",
             placeholder = "Search e.g. i5-12400, Ryzen 5 5600",
@@ -823,12 +843,12 @@ private fun SpecSheetContent(
             suggestions = state.gpuSuggestions.map { it.name },
             onValueChange = onGpuQueryChanged,
             onOptionSelected = { selectedName ->
-                state.gpuSuggestions.find { it.name == selectedName }?.let(onGpuSelected)
+                state.gpuSuggestions.find { it.name == selectedName }?.let(block = onGpuSelected)
             }
         )
 
         if (draftSpec.gpu.isNotBlank() && draftSpec.vramGb != null) {
-            Spacer(Modifier.height(8.dp))
+            Spacer(Modifier.height(height = 8.dp))
             Surface(
                 shape = RoundedCornerShape(size = 10.dp),
                 color = MaterialTheme.colorScheme.secondaryContainer,
@@ -1019,4 +1039,131 @@ private fun SpecChip(label: String, selected: Boolean, onClick: () -> Unit) {
             selectedBorderColor = MaterialTheme.colorScheme.primary
         )
     )
+}
+
+@Composable
+private fun SavedPcPickerButton(
+    savedPcs: List<SavedPcSpec>,
+    selectedPcId: String?,
+    onPcSelected: (SavedPcSpec) -> Unit
+) {
+    var expanded by remember { mutableStateOf(value = false) }
+    val selectedPc = savedPcs.find { it.id == selectedPcId }
+
+    Box(modifier = Modifier.fillMaxWidth()) {
+        Surface(
+            onClick = { expanded = true },
+            shape = RoundedCornerShape(size = 14.dp),
+            color = if (selectedPc != null)
+                MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.55f)
+            else
+                MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.6f),
+            border = BorderStroke(
+                width = 1.dp,
+                color = if (selectedPc != null)
+                    MaterialTheme.colorScheme.primary
+                else
+                    MaterialTheme.colorScheme.outlineVariant
+            ),
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            Row(
+                modifier = Modifier.padding(horizontal = 14.dp, vertical = 12.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Icon(
+                    imageVector = Icons.Default.Computer,
+                    contentDescription = null,
+                    tint = MaterialTheme.colorScheme.primary,
+                    modifier = Modifier.size(size = 20.dp)
+                )
+                Spacer(Modifier.width(width = 10.dp))
+                Column(modifier = Modifier.weight(weight = 1f)) {
+                    Text(
+                        text = selectedPc?.name ?: "Choose Saved PC",
+                        color = MaterialTheme.colorScheme.onSurface,
+                        fontWeight = FontWeight.SemiBold,
+                        fontSize = 13.5.sp,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                    Text(
+                        text = if (selectedPc != null) {
+                            "${selectedPc.cpu} • ${selectedPc.gpu} • ${selectedPc.ramGb} GB"
+                        } else if (savedPcs.isEmpty()) {
+                            "No saved PCs yet — add one in Saved PCs"
+                        } else {
+                            "Auto-fill CPU, GPU & RAM in one tap"
+                        },
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        fontSize = 11.5.sp,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                }
+                Icon(
+                    imageVector = if (expanded) Icons.Default.KeyboardArrowUp else Icons.Default.KeyboardArrowDown,
+                    contentDescription = null,
+                    tint = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+            }
+        }
+
+        DropdownMenu(
+            expanded = expanded,
+            onDismissRequest = { expanded = false },
+            modifier = Modifier.fillMaxWidth(fraction = 0.88f)
+        ) {
+            if (savedPcs.isEmpty()) {
+                DropdownMenuItem(
+                    text = {
+                        Text(
+                            text = "No saved PCs found",
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            fontSize = 13.sp
+                        )
+                    },
+                    onClick = { expanded = false }
+                )
+            } else {
+                savedPcs.forEach { pc ->
+                    val isSelected = pc.id == selectedPcId
+                    DropdownMenuItem(
+                        text = {
+                            Column {
+                                Text(
+                                    text = if (pc.isDefault) "${pc.name} (Default)" else pc.name,
+                                    fontWeight = FontWeight.SemiBold,
+                                    fontSize = 14.sp,
+                                    color = if (isSelected) MaterialTheme.colorScheme.primary
+                                    else MaterialTheme.colorScheme.onSurface
+                                )
+                                Text(
+                                    text = "${pc.cpu} • ${pc.gpu} (${pc.vramGb}GB) • ${pc.ramGb}GB RAM",
+                                    fontSize = 11.5.sp,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                    maxLines = 1,
+                                    overflow = TextOverflow.Ellipsis
+                                )
+                            }
+                        },
+                        trailingIcon = if (isSelected) {
+                            {
+                                Icon(
+                                    imageVector = Icons.Default.Check,
+                                    contentDescription = "Selected",
+                                    tint = MaterialTheme.colorScheme.primary,
+                                    modifier = Modifier.size(size = 18.dp)
+                                )
+                            }
+                        } else null,
+                        onClick = {
+                            onPcSelected(pc)
+                            expanded = false
+                        }
+                    )
+                }
+            }
+        }
+    }
 }

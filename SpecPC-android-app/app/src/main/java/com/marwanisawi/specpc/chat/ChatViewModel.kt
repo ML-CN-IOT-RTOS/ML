@@ -1,6 +1,5 @@
 package com.marwanisawi.specpc.chat
 
-import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.marwanisawi.specpc.data.ChatMessage
 import com.marwanisawi.specpc.data.ChatUiState
@@ -8,7 +7,6 @@ import com.marwanisawi.specpc.data.PcSpec
 import com.marwanisawi.specpc.data.ServerStatus
 import com.marwanisawi.specpc.network.GpuSearchItem
 import com.marwanisawi.specpc.network.PredictRequest
-import com.marwanisawi.specpc.network.PredictResponse
 import com.marwanisawi.specpc.network.SpecPcApiClient
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
@@ -20,8 +18,12 @@ import kotlinx.coroutines.launch
 import retrofit2.HttpException
 import java.util.UUID
 import kotlin.math.roundToInt
+import android.app.Application
+import androidx.lifecycle.AndroidViewModel
+import com.marwanisawi.specpc.data.SavedPcRepository
+import com.marwanisawi.specpc.data.SavedPcSpec
 
-class ChatViewModel : ViewModel() {
+class ChatViewModel(application: Application) : AndroidViewModel(application) {
     private val api = SpecPcApiClient.service
 
     private val _uiState = MutableStateFlow(value = ChatUiState())
@@ -32,8 +34,36 @@ class ChatViewModel : ViewModel() {
     private var gameSearchJob: Job? = null
 
     init {
+        SavedPcRepository.init(context = application)
+        observeSavedPcs()
         checkServerAndPreload()
         startStatusPolling()
+    }
+
+    private fun observeSavedPcs() {
+        viewModelScope.launch {
+            SavedPcRepository.savedPcs.collect { pcs ->
+                _uiState.update { state ->
+                    val shouldAutoFill = state.selectedSavedPcId == null &&
+                            state.draftSpec.cpu.isBlank() &&
+                            state.draftSpec.gpu.isBlank()
+                    val defaultPc = pcs.firstOrNull { it.isDefault } ?: pcs.firstOrNull()
+
+                    if (shouldAutoFill && defaultPc != null) {
+                        state.copy(
+                            savedPcs = pcs,
+                            selectedSavedPcId = defaultPc.id,
+                            draftSpec = PcSpec(
+                                cpu = defaultPc.cpu,
+                                gpu = defaultPc.gpu,
+                                vramGb = defaultPc.vramGb,
+                                ramGb = defaultPc.ramGb
+                            )
+                        )
+                    } else state.copy(savedPcs = pcs)
+                }
+            }
+        }
     }
 
     private fun checkServerAndPreload() {
@@ -59,8 +89,27 @@ class ChatViewModel : ViewModel() {
     fun onBannerClick() = _uiState.update { it.copy(isSpecSheetVisible = true) }
     fun onSheetDismissed() = _uiState.update { it.copy(isSpecSheetVisible = false) }
 
+    fun onSavedPcSelected(pc: SavedPcSpec) {
+        _uiState.update {
+            it.copy(
+                selectedSavedPcId = pc.id,
+                draftSpec = it.draftSpec.copy(
+                    cpu = pc.cpu,
+                    gpu = pc.gpu,
+                    vramGb = pc.vramGb,
+                    ramGb = pc.ramGb
+                )
+            )
+        }
+    }
+
     fun onCpuQueryChanged(query: String) {
-        _uiState.update { it.copy(draftSpec = it.draftSpec.copy(cpu = query)) }
+        _uiState.update {
+            it.copy(
+                selectedSavedPcId = null,
+                draftSpec = it.draftSpec.copy(cpu = query)
+            )
+        }
         cpuSearchJob?.cancel()
         cpuSearchJob = viewModelScope.launch {
             delay(timeMillis = 250)
@@ -74,7 +123,12 @@ class ChatViewModel : ViewModel() {
     }
 
     fun onGpuQueryChanged(query: String) {
-        _uiState.update { it.copy(draftSpec = it.draftSpec.copy(gpu = query, vramGb = null)) }
+        _uiState.update {
+            it.copy(
+                selectedSavedPcId = null,
+                draftSpec = it.draftSpec.copy(gpu = query, vramGb = null)
+            )
+        }
         gpuSearchJob?.cancel()
         gpuSearchJob = viewModelScope.launch {
             delay(timeMillis = 250)
@@ -95,7 +149,12 @@ class ChatViewModel : ViewModel() {
     }
 
     fun onRamSelected(ramGb: Int) {
-        _uiState.update { it.copy(draftSpec = it.draftSpec.copy(ramGb = ramGb)) }
+        _uiState.update {
+            it.copy(
+                selectedSavedPcId = null,
+                draftSpec = it.draftSpec.copy(ramGb = ramGb)
+            )
+        }
     }
 
     fun onTargetInputChanged(query: String) {
@@ -131,7 +190,9 @@ class ChatViewModel : ViewModel() {
                 isSpecSheetVisible = false,
                 messages = it.messages + userMessage,
                 isAiTyping = true,
-                draftSpec = PcSpec(),
+                draftSpec =
+                    if (it.selectedSavedPcId != null) it.draftSpec.copy(targetTitle = "")
+                    else PcSpec(),
                 targetInput = ""
             )
         }
