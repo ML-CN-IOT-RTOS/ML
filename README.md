@@ -344,14 +344,39 @@ ML/
 
 ## 📚 Documentation
 
-- 📄 [Full project report (PDF)](Docs/SpecPc_ML_Report.pdf)
+- 📄 [Full project report (PDF)](Docs/SpecPc_Report.pdf)
 - 📊 [Presentation slides (PPTX)](Docs/SpecPC_Presentation.pptx)
 
 ## 👥 Contributors
 
-<a href="https://github.com/ML-CN-IOT-RTOS/ML/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=ML-CN-IOT-RTOS/ML" alt="Contributors"/>
-</a>
+<table>
+  <tr>    
+    <td align="center">
+      <a href="https://github.com/joe02692">
+        <img src="https://github.com/joe02692.png?size=100" width="80px;" alt="Youssef Elbasiouny"/><br/>
+        <sub><b>Youssef Elbasiouny</b></sub>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/PHILOPATEER09">
+        <img src="https://github.com/PHILOPATEER09.png?size=100" width="80px;" alt="PHILOPATEER09"/><br/>
+        <sub><b>PHILOPATEER09</b></sub>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/dodo33264-prog">
+        <img src="https://github.com/dodo33264-prog.png?size=100" width="80px;" alt="Kirollos Michel Amin"/><br/>
+        <sub><b>Kirollos Michel Amin</b></sub>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/marwanisawi5">
+        <img src="https://github.com/marwanisawi5.png?size=100" width="80px;" alt="Marwan Amr Isawi"/><br/>
+        <sub><b>Marwan Amr Isawi</b></sub>
+      </a>
+    </td>
+  </tr>
+</table>
 
 <div align="center">
   <br/>
